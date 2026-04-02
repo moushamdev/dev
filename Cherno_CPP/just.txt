@@ -1,0 +1,4 @@
+1. segmentation fault/error
+
+2. 	char a = 10;
+	std::cout << *(int *)(&a + 1) << std::endl;

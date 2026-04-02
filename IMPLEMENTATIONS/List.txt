@@ -1,0 +1,27 @@
+1. Segment Tree (iteratuve)
+2. Lazy Segment Tree (recursive)
+3. Mo's offline algorithm
+4. Heavy light decomposition
+5. Centroid decomposition
+6. Fenwick Tree
+7. Sparse table and RMQ
+
+1. DFS
+2. BFS
+3. 0-1 BFS
+4. Multi Source BFS
+5. Dijsktra
+6. Floyd Warshall
+7. Cycle Detection
+8. Flood fill
+9. Tree diameter
+10. Topological sort
+
+1. Kruskal MST algorithm
+2. Prims MST algorithm
+
+1. Binary Lifting
+2. Tarjan's offline LCA algorithm
+
+1. Disjoint Set Union
+2. Tarjan's SCC algorithm

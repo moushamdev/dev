@@ -1,0 +1,1379 @@
+I was going through data science courses, like I expected them to be atleast quite similar, like after all, all of them are data science but their content seems to be widely diff., help me like what are the contents of data science actually what is adata science as a course, like say for other topic like any programming lkang, we have fixed set of topics to do, or for dsa also fixed set e it from any course, similarly what for tdata science
+
+
+
+
+
+
+
+1. COURSE 1 (https://www.youtube.com/watch?v=LHBE6Q9XlzI)
+
+⭐️ Course Contents ⭐️
+⌨️ (0:00:00) Introduction to the Course and Outline
+⌨️ (0:03:53) The Basics of Programming
+⌨️ (1:11:35) Why Python
+⌨️ (1:33:09) How to Install Anaconda and Python
+⌨️ (1:37:25) How to Launch a Jupyter Notebook
+⌨️ (1:46:28) How to Code in the iPython Shell
+⌨️ (1:53:33) Variables and Operators in Python
+⌨️ (2:27:45) Booleans and Comparisons in Python
+⌨️ (2:55:37) Other Useful Python Functions
+⌨️ (3:20:04) Control Flow in Python
+⌨️ (5:11:52) Functions in Python
+⌨️ (6:41:47) Modules in Python
+⌨️ (7:30:04) Strings in Python
+⌨️ (8:23:57) Other Important Python Data Structures: Lists, Tuples, Sets, and Dictionaries
+⌨️ (9:36:10) The NumPy Python Data Science Library
+⌨️ (11:04:12) The Pandas Python Data Science Python Library
+⌨️ (12:01:31) The Matplotlib Python Data Science Library
+⌨️ (12:09:00) Example Project: A COVID19 Trend Analysis Data Analysis Tool Built with Python Libraries
+
+
+
+
+
+
+
+2. COURSE 2 (https://www.youtube.com/playlist?list=PL9jefoqM2f-N0_007irt9JO3j0idC-khL)
+
+1
+true
+7:55
+Now playing
+Types of Data: Nominal, Ordinal, Discrete, Continuous with examples | Applied Data Science Playlist
+At A Glance!
+•
+1.6k views • 2 years ago
+
+2
+true
+7:32
+Now playing
+Properties of Data: Accuracy, Completeness, Reliable, Relevance, Timeliness | Applied Data Science
+At A Glance!
+•
+647 views • 2 years ago
+
+3
+true
+19:40
+Now playing
+Measure of Central Tendency - Mean, Median & Mode | Applied Data Science Playlist | At A Glance! #ai
+At A Glance!
+•
+302 views • 2 years ago
+
+4
+true
+24:36
+Now playing
+Range, Variance, Standard Deviation, Quartiles - Measures of Spread | Statistics | Data Science #ai
+At A Glance!
+•
+237 views • 2 years ago
+
+5
+true
+12:05
+Now playing
+Skewness - Right, Left & Symmetric Distribution with Examples | Data Science Playlist | Statistics
+At A Glance!
+•
+361 views • 2 years ago
+
+6
+true
+29:47
+Now playing
+Karl Pearson's Coefficient of Skewness (Measure of Skewness) | Applied Data Science | Statistics #ai
+At A Glance!
+•
+948 views • 2 years ago
+
+7
+true
+18:54
+Now playing
+Bowley's Coefficient of Skewness (Measure of Skewness) | Applied Data Science | Statistics #ai
+At A Glance!
+•
+588 views • 1 year ago
+
+8
+true
+19:54
+Now playing
+Correlation & Types of Correlation | Applied Data Science Playlist | At A Glance! #datascience #ai
+At A Glance!
+•
+234 views • 1 year ago
+
+9
+true
+11:36
+Now playing
+Karl Pearson Coefficient of Correlation | At A Glance! | Data Science | Correlation Coefficient #ai
+At A Glance!
+•
+345 views • 1 year ago
+
+10
+true
+23:16
+Now playing
+Poisson Distribution Solved Examples | Data Science | Statistics | Probability | At A Glance! #ai
+At A Glance!
+•
+170 views • 1 year ago
+
+11
+true
+18:18
+Now playing
+Z-Test in Statistics Explained | Hypothesis Testing with Numerical Example - Applied Data Science
+At A Glance!
+•
+56 views • 1 month ago
+
+12
+true
+17:01
+Now playing
+t-Test in Statistics Explained | One-Sample, Two-Sample & Paired t-Test with Examples #datascience
+At A Glance!
+•
+75 views • 1 month ago
+
+13
+true
+8:53
+Now playing
+Z-Test vs T-Test in Statistics | When to Use Which? Complete Comparison Applied Data Science Course
+At A Glance!
+•
+18 views • 1 month ago
+
+14
+true
+18:53
+Now playing
+Type I and Type II Errors Explained | Hypothesis Testing with Examples - Statistics & Data Science
+At A Glance!
+•
+25 views • 1 month ago
+
+15
+true
+25:41
+Now playing
+Cross Validation Explained | Hold-Out, K-Fold, LOOCV & Bootstrapping Statistics & Data Science #ai
+At A Glance!
+•
+65 views • 1 month ago
+
+16
+true
+32:49
+Now playing
+Univariate Visualization | Histogram, Box Plot & Distribution Plot - Statistics & Data Science #ai
+At A Glance!
+•
+79 views • 1 month ago
+
+17
+true
+18:03
+Now playing
+Multivariate Visualization Explained | Scatter Plot, Pair Plot, Bubble Chart & Density Plot - AI
+At A Glance!
+•
+123 views • 1 month ago
+
+18
+true
+26:53
+Now playing
+ANOVA Explained Step-by-Step | Analysis of Variance with Numericals - Statistics & Data Science #ai
+At A Glance!
+•
+20 views • 1 month ago
+
+19
+true
+18:39
+Now playing
+Outliers Explained in Statistics & Data Science | Causes, Types & Impact with Examples #ai
+At A Glance!
+•
+31 views • 1 month ago
+
+20
+true
+14:08
+Now playing
+Interquartile Range (IQR) Explained | Outlier Detection with Step-by-Step Numerical Example - AI
+At A Glance!
+•
+45 views • 1 month ago
+
+21
+true
+17:02
+Now playing
+Z-Score Method for Outlier Detection | Statistics & Data Science | Step-by-Step Example | AI & Data
+At A Glance!
+•
+63 views • 1 month ago
+
+22
+true
+25:34
+Now playing
+DB(p, D) Outlier Detection Explained | Distance-Based Method with Numerical Example | Data Science
+At A Glance!
+•
+59 views • 1 month ago
+
+23
+true
+20:12
+Now playing
+Data Exploration Roadmap in Data Science | Step-by-Step EDA Guide with Examples #datascience #ai
+At A Glance!
+•
+32 views • 1 month ago
+
+24
+true
+24:11
+Now playing
+KNN-Based Outlier Detection Explained | Distance-Based Anomaly Detection with Numerical Example #ai
+At A Glance!
+•
+26 views • 1 month ago
+
+25
+true
+20:40
+Now playing
+Density-Based Outlier Detection Explained | DBSCAN & LOF with Numerical Example #dbscan #lof #ai
+At A Glance!
+•
+27 views • 1 month ago
+
+26
+true
+17:30
+Now playing
+SMOTE Explained with Example | Handling Imbalanced Data in Data Science | Oversampling Technique #ai
+At A Glance!
+•
+97 views • 1 month ago
+
+27
+true
+21:20
+Now playing
+Taxonomy of Time Series Forecasting Methods | End-to-End Guide on Time Series Analysis #datascience
+At A Glance!
+•
+62 views • 1 month ago
+
+28
+true
+17:07
+Now playing
+Time Series Decomposition Explained | Additive vs Multiplicative Models in Data Science #datascience
+At A Glance!
+•
+89 views • 1 month ago
+
+29
+true
+19:32
+Now playing
+Smoothing Methods in Time Series | Average Method & Moving Average Explained with Example #ai
+At A Glance!
+•
+14 views • 1 month ago
+
+30
+true
+16:05
+Now playing
+Time Series Analysis Using Linear Regression | Trend Forecasting Explained with Detailed Numerical
+At A Glance!
+•
+35 views • 3 weeks ago
+
+31
+true
+23:32
+Now playing
+ARIMA Model Explained from Scratch | ARIMA(p,d,q) with Numerical Example (Time Series Forecasting)
+At A Glance!
+•
+81 views • 3 weeks ago
+
+32
+true
+22:49
+Now playing
+SARIMA Model Explained in Data Science | Seasonal ARIMA with Examples (Step-by-Step) #datascience
+At A Glance!
+•
+87 views • 3 weeks ago
+
+33
+true
+21:21
+Now playing
+Performance Evaluation in Forecasting | MAE, RMSE, MAPE & MASE Explained with Examples #datascience
+At A Glance!
+•
+18 views • 3 weeks ago
+
+
+
+
+
+
+
+3. COURSE 3 (https://www.youtube.com/playlist?list=PLvcbYUQ5t0UH2MS_B6maLNJhK0jNyPJUY)
+
+1
+true
+15:00
+Now playing
+Regularization : Data Science Basics
+ritvikmath
+•
+3.3k views • 1 month ago
+
+2
+true
+10:57
+Now playing
+Contextual Bandits : Data Science Concepts
+ritvikmath
+•
+12k views • 10 months ago
+
+3
+true
+8:05
+Now playing
+The Unspoken Effectiveness of L3 Regularization
+ritvikmath
+•
+8.6k views • 1 year ago
+
+4
+true
+13:28
+Now playing
+Elastic Net Regularization : Data Science Concepts
+ritvikmath
+•
+3.5k views • 1 year ago
+
+5
+true
+8:12
+Now playing
+Retrieval Augmented Generation (RAG) Explained in 8 Minutes!
+ritvikmath
+•
+16k views • 1 year ago
+
+6
+true
+15:00
+Now playing
+All The Math You Need For Attention In 15 Minutes
+ritvikmath
+•
+10k views • 1 year ago
+
+7
+true
+21:17
+Now playing
+Every Ranking Metric : MRR, MAP, NDCG
+ritvikmath
+•
+6.9k views • 1 year ago
+
+8
+true
+9:06
+Now playing
+Interrupted Time Series : Data Science Concepts
+ritvikmath
+•
+11k views • 1 year ago
+
+9
+true
+24:47
+Now playing
+Gaussian Processes : Data Science Concepts
+ritvikmath
+•
+37k views • 1 year ago
+
+10
+true
+13:59
+Now playing
+The Most Important Integral in Data Science
+ritvikmath
+•
+7.4k views • 1 year ago
+
+11
+true
+16:07
+Now playing
+Why You Shouldn't Trust Your ML Models (...too much)
+ritvikmath
+•
+6.1k views • 1 year ago
+
+12
+true
+25:52
+Now playing
+Kernel Density Estimation : Data Science Concepts
+ritvikmath
+•
+59k views • 2 years ago
+
+13
+true
+31:34
+Now playing
+This is the Math You Need to Master Reinforcement Learning
+
+14
+true
+18:12
+Now playing
+BM25 : The Most Important Text Metric in Data Science
+ritvikmath
+•
+21k views • 2 years ago
+
+15
+true
+9:33
+Now playing
+Detecting Phrases with Data Science : Natural Language Processing
+ritvikmath
+•
+2.9k views • 2 years ago
+
+16
+true
+11:06
+Now playing
+Can You Solve the Two Radio Problem?
+ritvikmath
+•
+2.2k views • 2 years ago
+
+17
+true
+25:49
+Now playing
+t-SNE Simply Explained
+ritvikmath
+•
+23k views • 2 years ago
+
+18
+true
+13:38
+Now playing
+Why is the Formula for F1-Score Unnecessarily Complicated?
+
+19
+true
+11:22
+Now playing
+The Unbelievable Reality of Simpson's Paradox
+ritvikmath
+•
+7.9k views • 2 years ago
+
+20
+true
+8:27
+Now playing
+The 5 Must-Know Distributions for Data Scientists (not what you think)
+ritvikmath
+•
+15k views • 2 years ago
+
+21
+true
+4:43
+Now playing
+The Biggest Misconception about Embeddings
+ritvikmath
+•
+33k views • 2 years ago
+
+22
+true
+8:16
+Now playing
+How this Little Matrix Sharpens your Images
+ritvikmath
+•
+4.8k views • 2 years ago
+
+23
+true
+12:06
+Now playing
+I Beat the Market Using LSTM to Trade $1000 of Stocks ... kind of
+ritvikmath
+•
+11k views • 2 years ago
+
+24
+true
+16:07
+Now playing
+I Day Traded $1000 of Stocks using the LSTM Model
+ritvikmath
+•
+19k views • 2 years ago
+
+25
+true
+34:48
+Now playing
+LSTM Networks: Explained Step by Step!
+ritvikmath
+•
+40k views • 2 years ago
+
+26
+true
+23:14
+Now playing
+I Day Traded $500 of Stocks using ARMA .. This is What Happened
+ritvikmath
+•
+10k views • 2 years ago
+
+27
+true
+18:29
+Now playing
+I Day Traded $500 of Stocks using the ARMA Model
+ritvikmath
+•
+12k views • 2 years ago
+
+28
+true
+13:38
+Now playing
+If You Give a Mouse (two) Loss Functions : Multi Objective Optimization
+ritvikmath
+•
+8.8k views • 3 years ago
+
+29
+true
+24:08
+Now playing
+EM Algorithm : Data Science Concepts
+ritvikmath
+•
+99k views • 3 years ago
+
+30
+true
+27:17
+Now playing
+Recurrent Neural Networks : Data Science Concepts
+ritvikmath
+•
+38k views • 3 years ago
+
+31
+true
+20:11
+Now playing
+Conditional Random Fields : Data Science Concepts
+ritvikmath
+•
+49k views • 4 years ago
+
+32
+true
+12:48
+Now playing
+The Surprisingly Effective Magic of Partial Pooling
+ritvikmath
+•
+10k views • 4 years ago
+
+33
+true
+6:33
+Now playing
+covid is a counterfactual.
+ritvikmath
+•
+6.6k views • 4 years ago
+
+34
+true
+17:13
+Now playing
+Does Model Performance Even Matter?
+ritvikmath
+•
+5.8k views • 4 years ago
+
+35
+true
+19:34
+Now playing
+The Fundamental Problem with Neural Networks - Vanishing Gradients
+ritvikmath
+•
+16k views • 4 years ago
+
+36
+true
+15:03
+Now playing
+The Unreasonable Effectiveness of Bayesian Prediction
+ritvikmath
+•
+26k views • 4 years ago
+
+37
+true
+6:43
+Now playing
+This is the math that can save you when you mess up.
+ritvikmath
+•
+4.2k views • 4 years ago
+
+38
+true
+2:48
+Now playing
+Linear Regression + Decision Trees = Linear Trees
+ritvikmath
+•
+9.2k views • 4 years ago
+
+39
+true
+2:43
+Now playing
+The problem with percentages ... and the simple equation to solve it
+ritvikmath
+•
+3.7k views • 4 years ago
+
+40
+true
+15:05
+Now playing
+Approximate Nearest Neighbors : Data Science Concepts
+ritvikmath
+•
+36k views • 4 years ago
+
+41
+true
+13:09
+Now playing
+The First Piece of Code I Wrote
+ritvikmath
+•
+4.1k views • 4 years ago
+
+42
+true
+15:48
+Now playing
+Gradient Boosting : Data Science's Silver Bullet
+ritvikmath
+•
+126k views • 4 years ago
+
+43
+true
+10:44
+Now playing
+This is why you should care about unbalanced data .. as a data scientist
+ritvikmath
+•
+21k views • 4 years ago
+
+44
+true
+10:23
+Now playing
+Probability Calibration : Data Science Concepts
+ritvikmath
+•
+44k views • 4 years ago
+
+45
+true
+9:12
+Now playing
+What does it mean to subtract one distribution from another?
+ritvikmath
+•
+10k views • 4 years ago
+
+46
+true
+15:03
+Now playing
+Shapley Values : Data Science Concepts
+ritvikmath
+•
+63k views • 4 years ago
+
+47
+true
+6:32
+Now playing
+Difference in Difference : Data Science Concepts
+ritvikmath
+•
+15k views • 4 years ago
+
+48
+true
+10:48
+Now playing
+This is how to take your ML models from great to GOAT
+ritvikmath
+•
+7.6k views • 4 years ago
+
+49
+true
+6:04
+Now playing
+Dimensionality Reduction : Data Science Concepts
+ritvikmath
+•
+21k views • 4 years ago
+
+50
+true
+8:16
+Now playing
+nDCG: the evaluation metric you've (probably) never heard of
+ritvikmath
+•
+23k views • 4 years ago
+
+51
+true
+11:22
+Now playing
+Which would you buy?
+ritvikmath
+•
+8.6k views • 4 years ago
+
+52
+true
+11:55
+Now playing
+Ranking Methods : Data Science Concepts
+ritvikmath
+•
+25k views • 4 years ago
+
+53
+true
+10:54
+Now playing
+Partial Dependence Plots (Opening the Black Box)
+ritvikmath
+•
+20k views • 4 years ago
+
+54
+true
+11:03
+Now playing
+Gradient Descent : Data Science Concepts
+ritvikmath
+•
+39k views • 4 years ago
+
+55
+true
+13:17
+Now playing
+Word2Vec : Natural Language Processing
+ritvikmath
+•
+46k views • 4 years ago
+
+56
+true
+13:16
+Now playing
+Thompson Sampling : Data Science Concepts
+ritvikmath
+•
+49k views • 4 years ago
+
+57
+true
+14:34
+Now playing
+How do you figure out the *ideal* sample size ... as a data scientist?
+ritvikmath
+•
+18k views • 4 years ago
+
+58
+true
+8:13
+Now playing
+Capture - Recapture : Data Science Concepts
+ritvikmath
+•
+2.9k views • 4 years ago
+
+59
+true
+12:59
+Now playing
+Can You Solve the Google Problem?
+ritvikmath
+•
+3.1k views • 4 years ago
+
+60
+true
+11:15
+Now playing
+Can You Solve the Ratings Problem?
+ritvikmath
+•
+5.3k views • 4 years ago
+
+61
+true
+6:29
+Now playing
+Learning to Rank - The ML Problem You've Probably Never Heard Of
+ritvikmath
+•
+39k views • 4 years ago
+
+62
+true
+12:57
+Now playing
+Community Detection : Data Science Concepts
+ritvikmath
+•
+32k views • 4 years ago
+
+63
+true
+19:29
+Now playing
+Backpropagation : Data Science Concepts
+ritvikmath
+•
+60k views • 4 years ago
+
+64
+true
+11:28
+Now playing
+Who's the most important in a social network?
+ritvikmath
+•
+2.9k views • 4 years ago
+
+65
+true
+13:14
+Now playing
+Intro to Neural Networks : Data Science Concepts
+ritvikmath
+•
+24k views • 4 years ago
+
+66
+true
+16:28
+Now playing
+Bayesian Linear Regression : Data Science Concepts
+ritvikmath
+•
+113k views • 4 years ago
+
+67
+true
+7:57
+Now playing
+Radial Basis Function Kernel : Data Science Concepts
+ritvikmath
+•
+41k views • 5 years ago
+
+68
+true
+12:02
+Now playing
+SVM Kernels : Data Science Concepts
+ritvikmath
+•
+96k views • 5 years ago
+
+69
+true
+15:32
+Now playing
+SVM Dual : Data Science Concepts
+ritvikmath
+•
+69k views • 5 years ago
+
+70
+true
+8:20
+Now playing
+Making a Board Game using MCMC!
+ritvikmath
+•
+12k views • 5 years ago
+
+71
+true
+18:15
+Now playing
+Metropolis - Hastings : Data Science Concepts
+ritvikmath
+•
+141k views • 5 years ago
+
+72
+true
+8:49
+Now playing
+Gibbs Sampling : Data Science Concepts
+ritvikmath
+•
+96k views • 5 years ago
+
+73
+true
+12:11
+Now playing
+Markov Chain Monte Carlo (MCMC) : Data Science Concepts
+ritvikmath
+•
+305k views • 5 years ago
+
+74
+true
+17:49
+Now playing
+Accept-Reject Sampling : Data Science Concepts
+ritvikmath
+•
+91k views • 5 years ago
+
+75
+true
+17:33
+Now playing
+Markov Chain Stationary Distribution : Data Science Concepts
+ritvikmath
+•
+55k views • 5 years ago
+
+76
+true
+7:57
+Now playing
+Should You Scale Your Data ??? : Data Science Concepts
+ritvikmath
+•
+14k views • 4 years ago
+
+77
+true
+20:45
+Now playing
+Maximum Likelihood : Data Science Concepts
+ritvikmath
+•
+44k views • 4 years ago
+
+78
+true
+13:35
+Now playing
+Multiclass Classification : Data Science Concepts
+ritvikmath
+•
+16k views • 4 years ago
+
+79
+true
+12:29
+Now playing
+Soft Margin SVM : Data Science Concepts
+ritvikmath
+•
+69k views • 5 years ago
+
+80
+true
+10:19
+Now playing
+SVM (The Math) : Data Science Concepts
+ritvikmath
+•
+152k views • 5 years ago
+
+81
+true
+8:07
+Now playing
+Support Vector Machines : Data Science Concepts
+ritvikmath
+•
+94k views • 5 years ago
+
+82
+true
+12:26
+Now playing
+AdaBoost : Data Science Concepts
+ritvikmath
+•
+23k views • 5 years ago
+
+83
+true
+7:55
+Now playing
+TFIDF : Data Science Concepts
+ritvikmath
+•
+35k views • 5 years ago
+
+84
+true
+12:03
+Now playing
+Collaborative Filtering : Data Science Concepts
+ritvikmath
+•
+81k views • 5 years ago
+
+85
+true
+17:19
+Now playing
+The ROC Curve : Data Science Concepts
+ritvikmath
+•
+43k views • 5 years ago
+
+86
+true
+15:56
+Now playing
+Random Forests : Data Science Concepts
+ritvikmath
+•
+57k views • 5 years ago
+
+87
+true
+10:12
+Now playing
+Cross Validation : Data Science Concepts
+ritvikmath
+•
+43k views • 5 years ago
+
+88
+true
+11:35
+Now playing
+Low Pass Filters & High Pass Filters : Data Science Concepts
+ritvikmath
+•
+51k views • 5 years ago
+
+89
+true
+14:39
+Now playing
+Moran's I : Data Science Concepts
+ritvikmath
+•
+23k views • 5 years ago
+
+90
+true
+14:13
+Now playing
+Best Multi-Armed Bandit Strategy? (feat: UCB Method)
+ritvikmath
+•
+54k views • 5 years ago
+
+91
+true
+11:44
+Now playing
+Multi-Armed Bandit : Data Science Concepts
+ritvikmath
+•
+132k views • 5 years ago
+
+92
+true
+20:33
+Now playing
+The SIR Model : Data Science Concepts
+ritvikmath
+•
+7.8k views • 5 years ago
+
+93
+true
+13:52
+Now playing
+Hidden Markov Model : Data Science Concepts
+ritvikmath
+•
+176k views • 5 years ago
+
+94
+true
+6:01
+Now playing
+Basics of PCA (Principal Component Analysis) : Data Science Concepts
+ritvikmath
+•
+117k views • 6 years ago
+
+95
+true
+13:59
+Now playing
+Principal Component Analysis (The Math) : Data Science Concepts
+ritvikmath
+•
+116k views • 6 years ago
+
+96
+true
+10:54
+Now playing
+Inverse Transform Sampling : Data Science Concepts
+ritvikmath
+•
+74k views • 6 years ago
+
+
+
+
+
+
+
+4. COURSE 4 (https://www.youtube.com/watch?v=ua-CiDNNj30)
+
+⭐️ Course Contents ⭐️
+⌨️ Part 1: Data Science: An Introduction: Foundations of Data Science
+Welcome (1.1)
+Demand for Data Science (2.1)
+The Data Science Venn Diagram (2.2)
+The Data Science Pathway (2.3)
+Roles in Data Science (2.4)
+Teams in Data Science (2.5)
+Big Data (3.1)
+Coding (3.2)
+Statistics (3.3)
+Business Intelligence (3.4)
+Do No Harm (4.1)
+Methods Overview (5.1)
+Sourcing Overview (5.2)
+Coding Overview (5.3)
+Math Overview (5.4)
+Statistics Overview (5.5)
+Machine Learning Overview (5.6)
+Interpretability (6.1)
+Actionable Insights (6.2)
+Presentation Graphics (6.3)
+Reproducible Research (6.4)
+Next Steps (7.1)
+    
+⌨️ Part 2: Data Sourcing: Foundations of Data Science (1:39:46)
+Welcome (1.1) 
+Metrics (2.1)
+Accuracy (2.2)
+Social Context of Measurement (2.3)
+Existing Data (3.1)
+APIs (3.2)
+Scraping (3.3)
+New Data (4.1)
+Interviews (4.2)
+Surveys (4.3)
+Card Sorting (4.4)
+Lab Experiments (4.5)
+A/B Testing (4.6)
+Next Steps (5.1)
+
+⌨️ Part 3: Coding (2:32:42)
+Welcome (1.1)
+Spreadsheets (2.1)
+Tableau Public (2.2)
+SPSS (2.3)
+JASP (2.4)
+Other Software (2.5)
+HTML (3.1)
+XML (3.2)
+JSON (3.3)
+R (4.1)
+Python (4.2)
+SQL (4.3)
+C, C++, & Java (4.4)
+Bash (4.5)
+Regex (5.1)
+Next Steps (6.1)
+         
+⌨️ Part 4: Mathematics (4:01:09)
+Welcome (1.1)
+Elementary Algebra (2.1)
+Linear Algebra (2.2)
+Systems of Linear Equations (2.3)
+Calculus (2.4)
+Calculus & Optimization (2.5)
+Big O (3.1)
+Probability (3.2)
+          
+⌨️ Part 5: Statistics (4:44:03)
+Welcome (1.1)
+Exploration Overview (2.1)
+Exploratory Graphics (2.2)
+Exploratory Statistics (2.3)
+Descriptive Statistics (2.4)
+Inferential Statistics (3.1)
+Hypothesis Testing (3.2)
+Estimation (3.3)
+Estimators (4.1)
+Measures of Fit (4.2)
+Feature Selection (4.3)
+Problems in Modeling (4.4)
+Model Validation (4.5)
+DIY (4.6)
+Next Step (5.1)
+
+--
+
+
+
+
+
+
+
+5. COURSE 5 (https://www.youtube.com/watch?v=CMEWVn1uZpQ&t=220s)
+
+⭐️ Contents ⭐️
+⌨️ (0:00:00) Installation and Setup
+⌨️ (0:27:23) Python Basics
+⌨️ (1:41:41) Introduction to Pandas and Numpy
+⌨️ (3:26:15) Project #1 - Web Scraping with Pandas
+⌨️ (4:05:36) Filtering Data
+⌨️ (5:34:46) Data Extraction 
+⌨️ (7:31:57) Reshaping and Pivoting Dataframes
+⌨️ (7:50:59) Project #2: Making Data Visualizations
+⌨️ (8:56:39) GroupBy and Aggregate Function
+⌨️ (10:07:41) Merging and Concatenating Dataframes
+⌨️ (11:49:12) Regular Expressions
+⌨️ (12:45:45) Project #3: Data Cleaning with Pandas
+⌨️ (14:17:45) Machine Learning with Python
+⌨️ (14:43:45) Project #4: Text Classification with scikit-learn
+
+
+
+
+
+
+
+6. COURSE 6 (https://www.youtube.com/watch?v=xPh5ihBWang)
+
+00:00:00 Introduction
+00:01:31 What is Data Science?
+00:03:26 Who is a Data Scientist?
+00:35:36 Top 10 Reasons to Learn Data Science
+00:40:12 Data Science Basics 
+01:33:28 Data Life Cycle
+01:37:03 Statistics and Probability
+03:09:33 Hypothesis Testing Statistics
+04:02:26 What is Machine Learning?
+04:19:21 Linear Regression
+04:45:59 Logistic Regression
+05:34:29 Decision Tree Algorithm
+06:19:50 Random Forest
+06:47:02 KNN Algorithm
+07:19:27 Naive Bayes Classifier
+07:39:45 Support Vector Machine
+08:05:14 K- Means Clustering Algorithm
+08:25:22 Apriori Algorithm Explained
+08:55:04 Reinforcement Learning
+09:16:30 What is Deep Learning?
+09:40:24 Introduction to Keras
+10:11:51 Data Science Roadmap
+10:21:05 Data Science vs Data Analytics
+10:31:05 Data Science for Non Programmers
+10:59:00 Data Science Interview Questions
+
+
+
+
+
+
+
+7. COURSE 7 (https://www.youtube.com/watch?v=XU5pw3QRYjQ)
+
+⭐️ Course Contents ⭐️
+⌨️ (00:00) Introduction
+⌨️ (03:06) Setup
+⌨️ (04:29) Linear regression (theory)
+⌨️ (09:29) Linear regression (Python)
+⌨️ (20:59) Classification (theory)
+⌨️ (30:16) Classifiaction (Python)
+⌨️ (49:30) Resampling & regularization (theory)
+⌨️ (56:09) Resampling and regularization (Python)
+⌨️ (1:05:17) Decision trees (theory)
+⌨️ (1:13:12) Decision trees (Python)
+⌨️ (1:24:50) SVM (theory)
+⌨️ (1:28:17) SVM (Python)
+⌨️ (1:58:24) Unsupervised learning (theory)
+⌨️ (2:06:54) Unsupervised learning (Python)
+⌨️ (2:20:55) Conclusion

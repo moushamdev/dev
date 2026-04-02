@@ -1,0 +1,12 @@
+1. Key Procedure for diphantine eqn (find max k s.t. Xx + Yy = k and k <= M for non negative integer x and y): -> NOTE: For just integer x, y we have k = floor(M / gcd(X, Y)) * gcd(X, Y)
+    a. Any value of form Xy + Yy must be multiple of g
+    b. So best possible ans is k = floor(M/g) * g
+    c. Now we need to check if this k can be written as: Xx + Yy = k with x, y >= 0
+    d. Reduce eqn by g: X'x + Y'y = k' where X' = X/g, Y' = Y/g, k' = k/g
+    e. Solve modular eqn: Y'y = k' (mod X') gives a vlid residue class for y
+    f. General solution: y = y0 + tX'
+    g. We need: y0 >= 0 and x >= 0 i.e. y0 <= k/Y -> If we succesfully get then return k
+    h. If not valid, decrease k by g and repeat (only multiples of k are achievable so we do k then we do k-g and so on)
+
+2. Position comparison (Lets say there are K ranking lists): -> (e.g. "CowGymnastics" in Bronze Basic Complete Search)
+      Create pos[k][elt] = ind i.e. for k <= K, the index of elt in the kth ranking list ind = pos[k][elt]

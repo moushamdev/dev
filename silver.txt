@@ -1,0 +1,293 @@
+INTRODUCTION TO PREFIX SUMS
+
+https://judge.yosupo.jp/problem/static_range_sum
+http://www.usaco.org/index.php?page=viewproblem2&cpid=572
+http://www.usaco.org/index.php?page=viewproblem2&cpid=595 (Subsequences Summing to Sevens - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=691
+https://cses.fi/problemset/task/1661
+https://cses.fi/problemset/task/1662
+http://www.usaco.org/index.php?page=viewproblem2&cpid=715
+https://codeforces.com/contest/1398/problem/C
+https://atcoder.jp/contests/abc125/tasks/abc125_c
+https://codeforces.com/contest/1826/problem/D (Running Miles - Starred by USACO)
+https://codeforces.com/contest/1291/problem/D
+https://usaco.org/index.php?page=viewproblem2&cpid=1471 (Farmer John's Favorite Operation - Starred by USACO)
+https://atcoder.jp/contests/abc164/tasks/abc164_d
+
+
+MORE ON PREFIX SUMS
+
+https://cses.fi/problemset/task/1643
+https://cses.fi/problemset/task/1652
+https://codeforces.com/gym/104114/problem/N
+https://codeforces.com/contest/245/problem/H
+http://www.usaco.org/index.php?page=viewproblem2&cpid=416
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1063
+https://atcoder.jp/contests/agc015/tasks/agc015_c (Nuske vs Phantom Thnook - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=744
+https://codeforces.com/contest/295/problem/A
+https://codeforces.com/contest/816/problem/B
+https://codeforces.com/contest/276/problem/C
+https://codeforces.com/contest/2030/problem/D
+https://www.spoj.com/problems/HAYBALE/ (Haybale Stacking - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=919
+http://www.usaco.org/index.php?page=viewproblem2&cpid=923 (Painting the Barn - Starred by USACO)
+
+
+TWO POINTERS
+
+https://cses.fi/problemset/task/1640
+https://codeforces.com/contest/279/problem/B
+https://cses.fi/problemset/task/1660
+https://cses.fi/problemset/task/1641 (Sum of Three Values - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=738
+https://codeforces.com/contest/702/problem/C
+https://codeforces.com/problemset/problem/701/C
+https://codeforces.com/contest/1777/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=643 (Diamond Collector - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=918
+https://codeforces.com/problemset/problem/814/C
+https://usaco.org/index.php?page=viewproblem2&cpid=1470
+https://oj.uz/problem/view/CEOI10_tower
+https://codeforces.com/contest/1744/problem/F
+
+
+BINARY SEARCH ON A SORTED ARRAY
+
+http://www.usaco.org/index.php?page=viewproblem2&cpid=666
+https://codeforces.com/contest/702/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1303
+
+
+BINARY SEARCH
+
+https://codeforces.com/contest/1201/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=690
+http://www.usaco.org/index.php?page=viewproblem2&cpid=858
+http://www.usaco.org/index.php?page=viewproblem2&cpid=594
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1038
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1302
+http://www.usaco.org/index.php?page=viewproblem2&cpid=597 (Angry Cows - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=991
+https://usaco.org/index.php?page=viewproblem2&cpid=1449
+http://www.usaco.org/index.php?page=viewproblem2&cpid=624
+https://cses.fi/problemset/task/1620
+https://cses.fi/problemset/task/1085 (Array Division - Starred by USACO)
+https://codeforces.com/contest/1520/problem/F1
+https://codeforces.com/contest/862/problem/E
+https://www.codechef.com/problems/TRPTSTIC
+https://cses.fi/problemset/task/2422
+https://codeforces.com/problemset/problem/1117/C (Edu C: Magic Ship - Starred by USACO)
+https://codeforces.com/contest/782/problem/B (The Meeting Place Cannot be Changed - Starred by USACO)
+https://codeforces.com/contest/847/problem/B
+https://codeforces.com/contest/1244/problem/E
+https://codeforces.com/gym/104468/problem/H
+https://atcoder.jp/contests/abc149/tasks/abc149_e
+https://codeforces.com/problemset/problem/1486/D
+https://codeforces.com/contest/1866/problem/G
+https://codeforces.com/contest/847/problem/E
+https://codeforces.com/problemset/problem/818/F
+https://oj.uz/problem/view/BOI12_mobile
+
+
+CUSTOM COMPARATORS AND COORDINATE COMPRESSION
+
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1063
+https://codeforces.com/gym/102951/problem/D
+https://cses.fi/problemset/task/1619
+https://codeforces.com/problemset/problem/1000/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=786
+http://www.usaco.org/index.php?page=viewproblem2&cpid=787 (Rental Service - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=896 (Mountain View - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1064
+http://www.usaco.org/index.php?page=viewproblem2&cpid=645 (Splitting the Field - Starred by USACO)
+https://codeforces.com/problemset/problem/632/C
+https://codeforces.com/problemset/problem/1478/C
+https://codeforces.com/problemset/problem/1472/E
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1015
+http://www.usaco.org/index.php?page=viewproblem2&cpid=834
+http://www.usaco.org/index.php?page=viewproblem2&cpid=967
+
+
+GREEDY ALGORITHMS WITH SORTING
+
+https://codeforces.com/gym/102951/problem/B
+https://cses.fi/problemset/task/1629
+https://cses.fi/problemset/task/1074
+https://cses.fi/problemset/task/1084
+https://cses.fi/problemset/task/1090
+https://cses.fi/problemset/task/1630 (Tasks & Deadlines - Starred by USACO)
+https://codeforces.com/contest/762/problem/B
+http://www.usaco.org/index.php?page=viewproblem2&cpid=835
+http://www.usaco.org/index.php?page=viewproblem2&cpid=571
+http://www.usaco.org/index.php?page=viewproblem2&cpid=573 (High Card and Low Card - Starred by USACO)
+https://codeforces.com/problemset/problem/1158/A
+https://usaco.org/index.php?page=viewproblem2&cpid=1350
+http://www.usaco.org/index.php?page=viewproblem2&cpid=810
+http://www.usaco.org/index.php?page=viewproblem2&cpid=990
+https://codeforces.com/contest/321/problem/B
+https://codeforces.com/contest/1783/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1158
+
+
+PRIORITY QUEUE
+
+https://cses.fi/problemset/task/1164
+http://www.usaco.org/index.php?page=viewproblem2&cpid=859 (Convention II - Starred by USACO)
+https://codeforces.com/gym/104002/problem/E
+https://atcoder.jp/contests/abc214/tasks/abc214_e (Packing Under Range Regulations - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=714
+https://leetcode.com/problems/ipo
+http://www.usaco.org/index.php?page=viewproblem2&cpid=763
+https://cses.fi/problemset/task/3152/
+https://usaco.org/index.php?page=viewproblem2&cpid=1447 (Deforestation - Starred  by USACO)
+https://usaco.org/index.php?page=viewproblem2&cpid=1451
+https://cses.fi/problemset/task/1161
+https://codeforces.com/problemset/problem/1805/F1 (Survical Weakest (easy version) - Starred by USACO)
+https://codeforces.com/contest/2085/problem/D (Serval and Kaitenzushi Buffet)
+
+
+GRAPH TRAVERSAL
+
+https://cses.fi/problemset/task/1666
+https://cses.fi/problemset/task/1668
+http://www.usaco.org/index.php?page=viewproblem2&cpid=644
+http://www.usaco.org/index.php?page=viewproblem2&cpid=668 (Moocast - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=944 (Fence Painting - Starred by USACO)
+https://open.kattis.com/problems/birthday
+https://dmoj.ca/problem/acsl1p4
+https://cses.fi/problemset/task/1682(Flight Routes Check - Starred by USACO)
+https://csacademy.com/contest/archive/task/bfs-dfs
+http://www.usaco.org/index.php?page=viewproblem2&cpid=669
+http://www.usaco.org/index.php?page=viewproblem2&cpid=992 (Wormhole Sort - Starred by USACO)
+https://usaco.org/index.php?page=viewproblem2&cpid=1304
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1159
+http://usaco.org/index.php?page=viewproblem2&cpid=1206
+https://codeforces.com/contest/1833/problem/E
+https://cses.fi/problemset/task/3294
+https://codeforces.com/problemset/problem/920/E
+https://open.kattis.com/problems/laneswitching
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1184
+https://codeforces.com/contest/862/problem/B
+http://www.usaco.org/index.php?page=viewproblem2&cpid=920 (The Great Revegetation - Starred by USACO)
+https://codeforces.com/problemset/problem/1176/E
+https://codeforces.com/contest/1387/problem/A
+https://www.codechef.com/INOIPRAC/problems/AMONGUS2
+https://codeforces.com/contest/1991/problem/E
+https://codeforces.com/contest/2154/problem/D
+https://dmoj.ca/problem/apio11p1
+
+
+FLOOD FILL
+
+https://cses.fi/problemset/task/1192
+http://www.usaco.org/index.php?page=viewproblem2&cpid=895 (Icy Perimeter - Starred by USACO)
+https://codeforces.com/contest/1365/problem/D
+https://open.kattis.com/problems/sverigekartan
+http://www.usaco.org/index.php?page=viewproblem2&cpid=380 (Cross Country Skiing - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=570
+http://www.usaco.org/index.php?page=viewproblem2&cpid=596
+http://www.usaco.org/index.php?page=viewproblem2&cpid=620
+http://www.usaco.org/index.php?page=viewproblem2&cpid=740 (Where's Bessie? - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=716 (Why Did the Cow Cross the Road III - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=860
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1110
+http://www.usaco.org/index.php?page=viewproblem2&cpid=811
+https://usaco.org/index.php?page=viewproblem2&cpid=1448
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1134
+http://www.usaco.org/index.php?page=viewproblem2&cpid=836
+
+
+INTRODUCTION TO TREE ALGORITHMS
+
+https://cses.fi/problemset/task/1674
+https://codeforces.com/contest/755/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=788 (Mootube - Starred by USACO)
+https://codeforces.com/contest/839/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=968 (Milk Visits - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1062
+http://www.usaco.org/index.php?page=viewproblem2&cpid=894 (Grass Planting - Starred by USACO)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=833
+https://cses.fi/problemset/task/1131(Tree Diameter - Starred by USACO)
+https://codeforces.com/gym/104536/problem/F
+https://cses.fi/problemset/task/1132
+https://cses.fi/problemset/task/1133
+https://usaco.org/index.php?page=viewproblem2&cpid=1520
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1016
+https://cses.fi/problemset/task/2179 (Even Outdegree Edges - Starred by USACO)
+https://codeforces.com/contest/860/problem/D
+
+
+INTRODUCTION TO FUNCTIONAL GRAPHS
+
+https://codeforces.com/contest/1137/problem/D
+https://codeforces.com/contest/1020/problem/B
+http://www.usaco.org/index.php?page=viewproblem2&cpid=764
+https://cses.fi/problemset/task/1751 (Planets Cycles - Starred by USACO)
+http://usaco.org/index.php?page=viewproblem2&cpid=1230
+http://usaco.org/index.php?page=viewproblem2&cpid=284
+https://oj.uz/problem/view/IOI11_garden
+https://usaco.guide/gold/dp-trees
+
+
+INTRO TO BITWISE OPERATORS
+
+https://codeforces.com/contest/1556/problem/D
+https://atcoder.jp/contests/abc365/tasks/abc365_e
+https://codeforces.com/contest/1338/problem/A
+https://codeforces.com/contest/1872/problem/E
+https://codeforces.com/contest/1017/problem/D
+https://atcoder.jp/contests/abc295/tasks/abc295_d (Three Days Ago - Starred by USACO)
+https://codeforces.com/contest/1851/problem/F
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1182
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1327
+https://codeforces.com/problemset/problem/1732/C1
+https://codeforces.com/contest/1879/problem/D
+https://cses.fi/problemset/task/2185 (Prime Multiples - Starred by USACO)
+https://codeforces.com/contest/1368/problem/D
+https://usaco.org/index.php?page=viewproblem2&cpid=1518
+http://usaco.org/index.php?page=viewproblem2&cpid=1544
+https://codeforces.com/contest/1088/problem/D
+
+
+ADDITIONAL PRACTICES FOR USACO SILVER
+
+https://cses.fi/problemset/task/1650
+https://codeforces.com/problemset/problem/1359/C
+https://oj.uz/problem/view/CEOI12_jobs
+https://codeforces.com/contest/803/problem/D
+https://codeforces.com/contest/1077/problem/D
+https://codeforces.com/contest/2060/problem/E
+https://codeforces.com/contest/404/problem/C
+https://codeforces.com/contest/1873/problem/E
+https://codeforces.com/problemset/problem/1223/C
+https://atcoder.jp/contests/abc203/tasks/abc203_d?lang=en
+https://dmoj.ca/problem/ccc10s3
+http://usaco.org/index.php?page=viewproblem2&cpid=1255
+http://usaco.org/index.php?page=viewproblem2&cpid=419
+https://codeforces.com/contest/1468/problem/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1112
+https://codeforces.com/contest/1792/problem/C
+https://codeforces.com/contest/51/problem/C
+https://codeforces.com/contest/1856/problem/C
+https://codeforces.com/contest/1638/problem/D
+https://codeforces.com/contest/1620/problem/E
+https://codeforces.com/contest/1775/problem/D
+https://codeforces.com/problemset/problem/1722/E
+https://codeforces.com/problemset/problem/1690/G
+https://codeforces.com/contest/1108/problem/E2
+https://codeforces.com/contest/1622/problem/C
+https://codeforces.com/problemset/problem/2021/C2
+https://codeforces.com/contest/2044/problem/G2
+https://codeforces.com/contest/2044/problem/G1
+https://codeforces.com/contest/2181/problem/M
+https://codeforces.com/gym/105822/problem/B
+https://codeforces.com/contest/700/problem/B
+https://codeforces.com/contest/1288/problem/D
+https://atcoder.jp/contests/arc078/tasks/arc078_b
+https://codeforces.com/contest/412/problem/D
+https://codeforces.com/problemset/problem/2064/D
+https://oj.uz/problem/view/IOI13_dreaming
+https://usaco.org/index.php?page=viewproblem2&cpid=1523
+https://codeforces.com/contest/1943/problem/C
+https://codeforces.com/contest/1428/problem/E

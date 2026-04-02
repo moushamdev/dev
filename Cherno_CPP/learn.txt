@@ -1,0 +1,53 @@
+NOTE: how many iterations (for loop iterting through i = 0 to n in proper time) in order of 10 (10^k)
+
+
+
+Week1:
+1. zero padding  --------> Strings (setfill) >>>> also lean abt manipulators (setw, etc...)
+2. Collatz conjecture ------> Discrete Mathematics    >>> is collatz step taken as int alwyas fine even for edge cases
+3. >= in return like return (a ^ b) >= 0; -----> Binary operators
+
+**Problem 5 and 6 imp..
+
+
+
+Week2:
+1. Macros: #define
+2. Reading input from user and rest (ignore/clear/numeric limits)
+3. sstream: separating getline into tokens
+4. substr, stoi, find..... understand strings and sstream
+5. if() {} or if();
+6. std::transform, ::tolower.... and what do each of the functions return other than side effect
+7. constexpr doesn't go with std::string
+8. switching on an indeterminate value is undefined behavior
+9. Array passed by value vs reference (to array pointer)
+10. delete meaning
+11. long long *&x
+12. Handling negative char values into ::tolower
+13. auto only_spaces = std::all_of(line.begin(), line.end(), [](char c){
+    return std::isspace(static_cast<unsigned char>(c));
+});
+AUTO
+14. llabs can't handle LL_MIN
+
+**NOTE:
+delete p;
+p = nullptr;   // deleting nullptr is safe
+delete p;      // does nothing
+(write after memory: heap/stack, new / delete)
+
+
+***
+a = a ^ b;
+b = a ^ b;
+a = a ^ b;
+
+
+
+Code with harry:
+1. ambiguty resolution inheritence
+2. Virtual Base class
+3. New and delete (memory: heap and stack)
+4. Pointer to object and pointer to derived class
+STL (Standard Template Library) C++ STL for CP, containers, vectors, lists, maps,
+Function objects - functors

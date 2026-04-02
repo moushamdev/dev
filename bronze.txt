@@ -1,0 +1,323 @@
+﻿SIMULATION:
+
+http://www.usaco.org/index.php?page=viewproblem2&cpid=891
+http://www.usaco.org/index.php?page=viewproblem2&cpid=855
+http://www.usaco.org/index.php?page=viewproblem2&cpid=665
+http://www.usaco.org/index.php?page=viewproblem2&cpid=568 (Speeding Ticket - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=735
+http://www.usaco.org/index.php?page=viewproblem2&cpid=760
+http://www.usaco.org/index.php?page=viewproblem2&cpid=856
+http://www.usaco.org/index.php?page=viewproblem2&cpid=917
+http://www.usaco.org/index.php?page=viewproblem2&cpid=616
+http://www.usaco.org/index.php?page=viewproblem2&cpid=664 (Block Game - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=831
+http://www.usaco.org/index.php?page=viewproblem2&cpid=593
+https://usaco.org/index.php?page=viewproblem2&cpid=1491
+http://www.usaco.org/index.php?page=viewproblem2&cpid=526
+http://www.usaco.org/index.php?page=viewproblem2&cpid=761
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1061
+
+
+
+
+
+
+BASIC COMPLETE SEARCH:
+
+https://codeforces.com/gym/102951/problem/A
+http://www.usaco.org/index.php?page=viewproblem2&cpid=615
+http://www.usaco.org/index.php?page=viewproblem2&cpid=639
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1060
+http://usaco.org/index.php?page=viewproblem2&cpid=1228
+http://www.usaco.org/index.php?page=viewproblem2&cpid=963 (Cow Gymnastics - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=736 (Bovine Genomics (Bronze) - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1011
+http://www.usaco.org/index.php?page=viewproblem2&cpid=784
+http://www.usaco.org/index.php?page=viewproblem2&cpid=712 (Why Did the Cow Cross the Road II - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=893
+http://www.usaco.org/index.php?page=viewproblem2&cpid=739 (Bovine Genomics (Silver) - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=617 (Load Balancing -  Starred by USACO)
+http://usaco.org/index.php?page=viewproblem2&cpid=1203 (Sleeping in Class - Starred by USACO) 
+https://usaco.org/index.php?page=viewproblem2&cpid=1469 (Cow Checkups - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=569
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1037 (Cowntact Tracing - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=640
+http://www.usaco.org/index.php?page=viewproblem2&cpid=619
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1324
+
+
+
+
+
+
+COMPLETE SEARCH WITH RECURSION:
+
+https://cses.fi/problemset/task/1623
+https://cses.fi/problemset/task/1622
+https://cses.fi/problemset/task/1624
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1276 (Air Cownditioning 2 - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=965 (Livestock Lineup - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=857
+https://dmoj.ca/problem/ccc08s4
+https://cses.fi/problemset/task/3175
+https://codeforces.com/problemset/problem/581/D (Three logos - Starred by USACO) 
+https://usaco.org/index.php?page=viewproblem2&cpid=1493
+
+
+
+
+
+
+INTRODUCTION TO SORTING
+
+https://www.hackerrank.com/challenges/ctci-bubble-sort/problem
+https://cses.fi/problemset/task/1621 (Distinct Numbers - Starred by USACO) 
+https://codeforces.com/contest/1808/problem/B
+https://codeforces.com/contest/863/problem/B (Kayaking - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=713
+http://usaco.org/index.php?page=viewproblem2&cpid=1251
+http://www.usaco.org/index.php?page=viewproblem2&cpid=592
+https://codeforces.com/gym/104520/problem/H
+
+
+
+
+
+
+INTRODUCTION TO SETS AND MAPS
+
+https://cses.fi/problemset/task/1621
+https://judge.yosupo.jp/problem/associative_array
+https://cses.fi/problemset/task/1640
+http://www.usaco.org/index.php?page=viewproblem2&cpid=964 (Where Am I - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=831
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1107
+http://www.usaco.org/index.php?page=viewproblem2&cpid=687 (Don't be Last - Starred by USACO) 
+https://usaco.org/index.php?page=viewproblem2&cpid=1468
+http://www.usaco.org/index.php?page=viewproblem2&cpid=667
+https://codeforces.com/contest/831/problem/C
+https://usaco.org/index.php?page=viewproblem2&cpid=1445
+https://atcoder.jp/contests/abc202/tasks/abc202_c?lang=en
+https://codeforces.com/contest/1209/problem/G1
+
+
+
+
+
+
+CASEWORK
+
+https://usaco.org/index.php?page=viewproblem2&cpid=915
+https://codeforces.com/problemset/problem/581/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=567
+https://usaco.org/index.php?page=viewproblem2&cpid=1035
+https://usaco.org/index.php?page=viewproblem2&cpid=1515
+https://usaco.org/index.php?page=viewproblem2&cpid=1275
+
+
+
+
+
+
+INTRODUCTION TO GREEDY ALGORITHMS
+
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1012
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1301
+http://www.usaco.org/index.php?page=viewproblem2&cpid=689
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1084
+http://www.usaco.org/index.php?page=viewproblem2&cpid=785 (Out of place - Starred by USACO) 
+https://usaco.org/index.php?page=viewproblem2&cpid=1467
+http://www.usaco.org/index.php?page=viewproblem2&cpid=832 
+http://usaco.org/index.php?page=viewproblem2&cpid=1227 ((Photoshoot - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1323
+http://www.usaco.org/index.php?page=viewproblem2&cpid=989 (Race - Starred by USACO)
+
+
+
+
+
+
+INTRODUCTION TO GRAPHS
+
+http://www.usaco.org/index.php?page=viewproblem2&cpid=965
+http://www.usaco.org/index.php?page=viewproblem2&cpid=916
+http://www.usaco.org/index.php?page=viewproblem2&cpid=940 (Milk factory - Starred by USACO) 
+http://www.usaco.org/index.php?page=viewproblem2&cpid=808
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1013
+http://www.usaco.org/index.php?page=viewproblem2&cpid=941
+http://www.usaco.org/index.php?page=viewproblem2&cpid=833
+
+
+
+
+
+
+RECTANGLE GEOMETRY
+
+http://www.usaco.org/index.php?page=viewproblem2&cpid=567
+http://www.usaco.org/index.php?page=viewproblem2&cpid=759
+http://www.usaco.org/index.php?page=viewproblem2&cpid=663
+http://www.usaco.org/index.php?page=viewproblem2&cpid=783 (Blocked Billboard 2 - Starred by USACO) 
+https://codeforces.com/contest/1216/problem/C
+https://codeforces.com/problemset/problem/1555/B
+
+
+
+
+
+
+AD HOC PROBLEMS
+
+https://usaco.org/index.php?page=viewproblem2&cpid=1204
+http://www.usaco.org/index.php?page=viewproblem2&cpid=591
+http://www.usaco.org/index.php?page=viewproblem2&cpid=892
+http://www.usaco.org/index.php?page=viewproblem2&cpid=809
+http://www.usaco.org/index.php?page=viewproblem2&cpid=737
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1088
+
+
+
+
+
+
+UNCATEGORIZED PROBLEMS FOR ADDITIONAL PRACTICE
+
+https://codeforces.com/contest/1846/problem/D
+https://codeforces.com/problemset/problem/1914/C
+https://codeforces.com/gym/104417/problem/G
+http://www.usaco.org/index.php?page=viewproblem2&cpid=642
+https://codeforces.com/problemset/problem/1624/D
+https://codeforces.com/contest/1772/problem/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=509
+https://codeforces.com/problemset/problem/1873/G
+https://cses.fi/problemset/task/3399
+http://usaco.org/index.php?page=viewproblem2&cpid=1181
+https://dmoj.ca/problem/coci17c5p2
+https://codeforces.com/problemset/problem/358/C
+https://cses.fi/problemset/task/2431/SIMULATION (6)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Speeding Ticket — interval simulation + scanning; careful merging of ranges.
+
+Block Game — constructive simulation with counting / greedy placement.
+
+Shell Game — simulate possible states for uncertain start; small-case enumeration.
+
+The Bovine Shuffle — inverse permutation / simulation of repeated shuffles.
+
+Measuring Traffic — piecewise-constant interval merging and min/max tracking.
+
+Stuck in a Rut — 2D movement simulation + collision resolution (geometry+simulation).
+
+BASIC COMPLETE SEARCH (7)
+
+Milk Pails — bounded search over combinations; pruning on small caps.
+
+Cow Gymnastics — pairwise ordering consistency (order checks / counting).
+
+Bovine Genomics — string-window comparison; pattern elimination via sets.
+
+Triangles — O(N²) geometric search with axis-parallel constraints.
+
+Why Did the Cow Cross the Road II — crossing pairs / counting with index tracking.
+
+Load Balancing — split-point brute force with prefix/suffix precomputation.
+
+Cowntact Tracing — simulate infection propagation; iterate K and patient-zero candidates.
+
+COMPLETE SEARCH + RECURSION (5)
+
+Air Cownditioning II — recursion/DP over small N + interval covering (starred).
+
+Printing Sequences — recursion/constructive on limited PRINT usage; pattern decomposition.
+
+Three Logos (Codeforces) — recursive / brute-force geometry / partitioning idea (starred).
+
+REP/PRINT style sequence problems (from list) — practice nested repetition decomposition (printing sequences family).
+
+SORTING & ORDERING (3)
+
+Why Did the Cow Cross the Road III — queue/scheduling reasoning; ordering and wait-time computation.
+
+Out of Place — minimal-change sorting trick / inversion count mindset.
+
+Kayaking (CF 863B) — greedy pairing after sorting.
+
+SETS & MAPS (4)
+
+Where Am I — shortest unique prefix detection with hash/set or trie.
+
+Don't Be Last! — frequency map plus tie rules; careful edge cases.
+
+Cities and States — pair counting with hashing of prefixes (stretch into Silver thought).
+
+G1-style associative array / frequency tasks (from list) — associative-array style mapping practice.
+
+CASEWORK (3)
+
+(USACO) casework problems — e.g., problem 915 — careful splitting into disjoint cases; exhaustive logic.
+
+(USACO) problem 1035 style — case partitioning with small constraints.
+
+(USACO) problem 1515 / 1275 family — multi-branch condition handling.
+
+GREEDY (3)
+
+Greedy scheduling / selection problems — e.g., cpID 1012 — prove-local optimality patterns.
+
+Photoshoot — constructive greedy placement with reasoning (starred).
+
+Race — greedy + math/ordering (harder greedy, push toward Silver).
+
+GRAPHS (2)
+
+Milk Factory — reachability on directed tree-like graph; find universal sink.
+
+(USACO) problem 916 family — small graph modeling and traversal.
+
+RECTANGLE / GEOMETRY (1 heavy)
+
+Blocked Billboard 2 — rectangle overlap casework; coordinate geometry edge cases (starred).
+
+
+
+
+
+ad hoc
+
+
+cpid=1204
+
+cpid=892
+
+cpid=809
+
+CF 1873G

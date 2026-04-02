@@ -1,0 +1,86 @@
+GRAPH                                  WEIGHTS              ALGORIHTM NAME                         RUNNING TIME
+
+General                                Unweighted           BFS (Breadth First Search)             |V| + |E|
+DAG (Directed Acyclic Graph)           Any                  DAG Relaxation                         |V| + |E|
+General                                Any                  Bellman-Ford                           |V|.|E|
+General                                Non-negative         Dijkstra                               |V| log|V| + |E|
+
+
+BFS (Breadth First Search):
+    Since we traverse the graph in levels in ascending order,
+    we always get the shortest path from source
+
+0-1 BFS (Breadth First search on graph with edges having only 2 possible consecutive weights):
+    a. Note that BFS queue always has exactly 2 consecutive levels at once
+    b. So any weight 0 edge makes the vertex go to previous level, and weight 1 gets to current level
+    c. Then we apply normal BFS
+
+
+DAG (Direceted Acyclic Graph) Relaxation:
+    1. IDEA:
+        a. Say source is s and we wanna reach vertex v shortest path, and d(i, j) represents estimated shortest distance between i and j and w(i, j) is weight of edge between i and j
+        b. Maintains estimates d(s, v) initiazlied at infinity
+        c. Triangle inequality d(s, v) > d(s, u) + w(u, v) for some u
+        d. But if there exists (u, v) s.t. d(s, v) > d(s, u) + w(u, v) then relax by loweing d(s, v) to ewual d(s, u) + w(u, v)
+    2. ALGORIHTM:
+        a. Set d(s, v) =  INF, then set d(s, s) = 0
+        b. Process each vertex u in topological sort ordr (exists as it is a DAG),
+                For each v ∈ Adj⁺(u):
+                    if d(s, v) > s(s, u) + w(u, v):
+                        relax (u, v) i.e. set d(s, v) = d(s, u) + w(u, v)
+        c. At end, d(s, v) = shortest distance (as otherwise it would be relaxed)
+
+
+Bellman Ford:
+    1. PRE-UNDERSTANDINGS/FACTS:
+        a. For undirected graph we can use djikstra as all edges must be non negative or even fi one edge is negative then it makes a negative cycle resulting in -INF shortest distance, so we care abt directed graph here
+        b. We get an algorithm in O(|V|(|V| + |E|)) but for connected graph |V| is atmost |E| + 1 so it is equivalent to O(|V|.|E|)
+        c. For multigraphs (not simple), ofc always avoid self loops, and for multiple edges between 2 vertices simply take the smallest weight one
+    2. IDEA:
+        a. Shortest path is always simple as any cycle or so forming can entirely be skipped, and simple paths have |V| - 1 edges where |V| is total no. of vertices is the graph
+        b. So, we can somehow limit the no. of edges we go through and check them only
+        c. k-edge distance dₖ(s, v) : shortest path from s to v using <= k edges
+        d. If dᵥ(s, v) < dᵥ₋₁(s, v), then d(s, v) = -INF
+    3. ALGORITHM:
+        a. We form a layered graph from the original graph,
+                with |V| levels each having a copy of the vertices, like for vertex a, we have aᵢ which is iᵗʰ level copy where 0 <= i <= |V|, we will have 0 wegiht edges between any aᵢ and aᵢ₊₁ which basically implies stay on the same vertex which justifies we don't need to meet all vertices, and apart from that all the edges in the original graph will have their copies between any to consecutive levels
+        b. For each vertex v: set d(s, v) = ∂(s₀, vᵥ₋₁)
+        c. For each witness u ∈ V (∂(s₀, vᵥ)< ∂(s₀, vᵥ₋₁))
+               for each v reachable from u, set d(s, v) = -INF
+            NOTE: Not just all u but also all v reachable from u, as for example a → b → c → d
+                                                                                         ↑ ← ↓   (consider the cycle to be of negative weight)
+                  Here although we have (∂(a, bᵥ) >= ∂(a, bᵥ₋₁)) as it doesn't involve the negative weight cycle, but still we could go a if such edge would exist directed downstream from b to a
+
+
+Dijkstra
+    1. IDEA:
+        a. If weights >= 0, then distance increase along shortest path
+        b. We can easily solve single source shortest path if given order of vertices in increasing distance
+           thus we use changeable priority_queue => built, delete_min, decrease_key(id, k)
+           -> this decrease_key is not in normal priority_queue, so we instead use priority_queue X link w/ unordered_map (hashmap)
+              although we can also use priority_queue X array (be it static or dynamic) but only if each vertex is its index too
+        c. Thus we need to relax edges to accomplish our target
+    2. ALGORITHM:
+        a. Set d(s, u) = INF for all v ∈ V, set d(s, s) = 0
+        b. Build changeable priority queue Q with an item (v, d(s, v)) for each v ∈ V
+        c. While Q not empty, delete (u, d(s, u)) from Q that has min. distance,
+              For v ∈ Adj⁺(u) : if d(s, v) > d(s, u) + w(u, v):
+                 Relax edge (u, v) : d(s, v) = d(s, u) + w(u, v)
+
+
+Floyd Warshall APSP Algorithm
+    1. ALGORITHM:
+        a. We make levels of using vertices, where kth level signifies using vertices 1, 2, ....., k
+        b. So we use dynamic programming of invariant,
+                d[i][j][k] is the shortest path from i to j via k level .e. we can only pass through vertices 1, 2, ....., k (not necesarrily all, but none other than this)
+        c. The transition is,
+                d[i][j][k+1] = min(d[i][j][k], d[i][k+1][k] + d[k+1][j][k])
+            The shortest distance from i to j in k+1 level is either that from i to j in k level itself or need to surely include k+1 i.e. i to k+1 then k+1 to j and both ofc in k levels
+    2. IMPORTANT POINTS:
+        a. Handles negative weight edges
+        b. Doesn't handle negative weighted cycles -> as it doesn't give a defined shortest path, it becomes -INF
+        c. Needs dist matrix as input (not adj_list but adj_matrix)
+        d. Build on the principle that the distance estimates always become better as the level k increases
+
+
+Johnson's APSP Algorithm

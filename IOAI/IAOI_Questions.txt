@@ -1,0 +1,950 @@
+Stage 1 - INAIO Sample Problems
+
+Note:
+1. Problems are either multiple choice questions with a single correct option or require numeric answers
+in the range 0 to 99.
+2. In case of numeric answers, round the final answer downward to the nearest integer.
+3. Use of Google, free version of ChatGPT, code execution, Python notebooks, calculators is permitted
+but the problems can be solved even without these tools and in fact, might often be faster and accurate.
+Problem 1 [2pts]
+A student is involved in three activities on a typical day: Robotics Club, Debate Team, and Sports Team.
+The chances of attending each activity on any single day are:
+• Probability of attending Robotics Club is 50%
+• Probability of attending Debate Team is 40%
+• Probability of attending Sports Team is 60%
+On any given day, the probabilities of attending pairs or all three activities together are:
+• Probability of attending both Robotics and Debate: 30%
+• Probability of attending both Robotics and Sports: 35%
+• Probability of attending both Debate and Sports: 25%
+• Probability of attending all three activities: 20%
+
+Assume that the probability of attending each activity on a given day is the same for each day and is inde-
+pendent of attendance on other days.
+
+Question: If the student did not attend Robotics on any of the four days from Monday to Thursday,
+what is the probability p that they still participated in the Sports Team on at least two of those days? Find
+⌊100p⌋, the largest integer less than or equal to 100p.
+Problem 2 [2pts]
+Four friends (Alice, Bob, Charlie, and David) are playing a coin exchange game where each player starts with
+100 virtual coins. They exchange coins over several rounds, following a wealth distribution matrix below
+that determines how much each player keeps for themselves and how much they give to others.
+Wealth Distribution Matrix:
+
+1
+
+To Alice To Bob To Charlie To David
+From Alice 0.5 0.3 0.1 0.1
+From Bob 0.2 0.6 0.2 0
+From Charlie 0.1 0.2 0.5 0.2
+From David 0 0.1 0.3 0.6
+
+Each row represents how a player distributes their coins, including how much they keep for themselves (di-
+agonal values). For example, the first row indicates that Alice keeps 50% of her coins, gives 30% to Bob,
+
+10% to Charlie, and David each. Note: fractional coin exchanges are allowed.
+Question: How many coins will the least wealthy person have after 2 rounds of exchanging coins? [Round
+downwards to closest integer]
+Problem 3 [2pts]
+Alex, Ben, and Cathy have discovered a treasure chest filled with coins. The treasure comes with three clues
+that will help them figure out how many coins each person should receive.
+Clues:
+1. If Alex gives 1 coin to Ben and 2 coins to Cathy, all three will have the same number of coins.
+2. If Ben gives 1 coin to Alex and 5 coins to Cathy, Ben will have half as many coins as Cathy.
+3. If Cathy gives 2 coins to Alex and 2 coins to Ben, Cathy will have half as many coins as Alex.
+Question: How many coins does Ben receive?
+Problem 4 [2pts]
+You are a potion master trying to create a bottle of the weakest possible potion using two magical ingredients:
+Elf Dust and Dragon Powder. Both ingredients contribute to the potion’s magic potency in a quadratic way.
+Ingredient Contributions:
+• Elf Dust contributes 2 points of strength per 1ml, 8 points per 2 ml and so on.
+• Dragon Powder contributes 3 points of strength per ml, 12 points per 2 ml and so on.
+Question: If the total volume of the potion has to be 100 ml, how much Elf Dust (in ml) should be there
+in the potion to minimize the potion’s total magic strength? [Round downwards to closest integer]
+Problem 5 [2pts]
+Five friends—Alice, Ben, Chloe, David, and Emma—are each wearing a hat. The hats come in four colors:
+green, blue, yellow, and red. Each friend can see the hats of the others, but not their own. However, some
+friends have unique types of color blindness, which affects how they perceive certain colors.
+Each friend’s color blindness affects their statements. They can see the rest of colors clearly.
+1. Alice: Can’t distinguish green from blue (she sees both as ”blue”).
+2. Ben: Can’t distinguish red from yellow (he sees both as ”red”).
+3. Chloe: Can’t distinguish blue from yellow (she sees both as ”yellow”).
+4. David: Can’t distinguish green from red (he sees both as ”red”).
+
+2
+
+5. Emma: Can see all colors clearly.
+The friends make the following observations based on what they can see:
+1. Alice says: ”I see one blue hat.”
+2. Ben says: ”I see three red hats.”
+3. Chloe says: ”I see two yellow hats.”
+4. David says: ”Ben is wearing a blue hat and I see only one red hat.”
+5. Emma says: ”Everyone is wearing a different color.”
+Question: Assuming all of them are truthful, what is the color of their hats in the order Alice, Ben, Chloe,
+David and Emma?
+Options:
+1. Blue, Green, Yellow, Red, Yellow
+2. Blue, Green, Red, Yellow, Red
+3. Green, Blue, Yellow, Red, Yellow
+4. Green, Blue, Red, Yellow, Red
+5. Red, Blue, Yellow, Green, Yellow
+6. Yellow, Blue, Red, Green, Red
+Problem 6 [2pts]
+A player rolls a fair six-sided die repeatedly until they roll three 3’s (not necessarily contiguously).
+Question: What is the expected number of rolls required to get to the third 3?
+Problem 7 [2pts]
+
+Figure 1: Variation of Marks M(x) with Effort x
+
+The plot above shows how the marks M(x) achieved by a student vary with the number of hours of effort
+x. The function 1[P ]
+
+is defined as:
+1[P ] =
+(
+1 if the condition P is true,
+0 otherwise.
+3
+
+Question: Which of the following equations best describes M(x)?
+Options:
+1. M(x) = 100 
+1 −
+1
+1+x2
+
+2. M(x) = 100 
+1 −
+1
+1+x2
+
++ (x − 10)2 1[x>10]
+
+3. M(x) = 100 
+1 −
+1
+1+x2
+
+− 0.5(x − 10)2 1[x>10]
+
+4. M(x) = 100 − x
+2
+5. M(x) = 100 
+1 −
+x
+1+x2
+
+− 0.3(x − 8)3 1[x>8]
+
+6. M(x) = 50 
+1 −
+1
+1+x2
+
+− x + 0.2(x − 12)2 1[x>12]
+
+Problem 8 [2pts]
+Background: TF-IDF Ranking
+
+TF-IDF (Term Frequency-Inverse Document Frequency) is a widely used method for retrieving rele-
+vant documents for a given query. It measures the relevance of terms by combining two key factors:
+
+1. Term Frequency (TF): This measures how often a term (i.e., word) appears in a document,
+relative to the total number of words in the document. It is calculated as:
+TF(term) = Number of occurrences of the term in the document
+Total number of words in the document
+
+2. Inverse Document Frequency (IDF): This assesses how unique or significant a term is
+across all documents in a collection. It is computed using the formula:
+
+IDF(term) = log10 
+
+Total number of documents
+Number of documents containing the term
+
+3. TF-IDF Score: The TF-IDF score of a term in a document is the product of its term frequency
+and inverse document frequency:
+
+TF-IDF(term) = TF(term) · IDF(term)
+
+The overall TF-IDF score of a document is the sum of the TF-IDF scores of all query terms within
+that document. This score helps rank documents by their relevance to a given query.
+You are tasked with determining the most relevant document for a given query, “artificial intelligence data”
+based on the table below. The relevance is measured using TF-IDF (Term Frequency-Inverse Document
+Frequency) scores.
+
+Term Document 1 Document 2 Document 3 Document 4
+artificial 3 0 2 1
+intelligence 1 2 0 1
+data 2 1 3 5
+Question: Calculate the TF-IDF scores for all documents and determine the score s of the highest-ranked
+document. Find ⌊100s⌋, the largest integer less than or equal to 100s.
+
+4
+
+Problem 9 [15 pts]
+Background: Binary Classification Metrics
+The performance of binary classification (positive class vs. negative class) is commonly measured
+using the following metrics:
+Confusion Matrix:
+
+Predicted Positive Predicted Negative
+Actual Positive True Positive (TP) False Negative (FN)
+Actual Negative False Positive (FP) True Negative (TN)
+
+Key Metrics:
+• Precision: The fraction of correctly predicted positive instances among all predicted positive
+instances:
+
+Precision = TP
+TP + FP
+
+• Recall: The fraction of correctly predicted positive instances among all actual positive in-
+stances:
+
+Recall = TP
+TP + FN
+• F1-Score: The harmonic mean of precision and recall:
+F1-Score = 2 ·
+
+Precision · Recall
+Precision + Recall
+
+The average utility of classifier is often computed by multiplying costs/gains associated with each cell
+of confusion matrix with the corresponding fraction.
+
+A robot is designed to classify rubies from regular stones in various areas. While operating in a given
+area called Stone Valley where the Ruby-to-Stone Ratio is 1:4, it is observed that the robot has a Precision
+of 80% (0.8) and Recall of 75% (0.75). Further, for every input instances (stone), the mining robot makes
+gains (in INR) as per the following cost matrix:
+
+Predicted Ruby Predicted Stone
+Actual Ruby 10 -3
+Actual Stone -1 0
+
+Questions:
+Note: Round final numeric answers downward to the nearest integer.
+1. Calculate the F1-Score for ruby detection in Stone Valley (in %). [1 pt]
+2. Compute the Confusion Matrix for Stone Valley (in %): [4 pts - 1 pt each]
+(a) Calculate the fraction of True Positives (TP).
+(b) Calculate the fraction of False Positives (FP).
+(c) Calculate the fraction of True Negatives (TN).
+(d) Calculate the fraction of False Negatives (FN).
+5
+
+3. Using the confusion and cost matrices, calculate the average utility for 10 instances in Stone Valley. [1
+pt]
+4. A new area, Ruby Ridge, has a Ruby-to-Stone ratio of 1:2. Using the same robot classifier and cost
+matrix, calculate the average utility per 10 instances in this area. [4 pts]
+5. For a third area, the classifier must achieve a total cost of 28 INR per 10 stones. What should be
+the minimal fraction of rubies in this area to meet this requirement? [5 pts]
+Options:
+1. 10%
+2. 20%
+3. 30%
+4. 40%
+5. 50%
+6. 60%
+
+6
+
+Problem 10 [15 pts]
+Background: Linear Regression and Regularization
+Regression is a statistical method for modeling the relationship between a dependent variable (Y )
+and independent variables (X1, X2, . . . , Xn) by estimating coefficients β that best explain the data.
+Key Terms:
+• X: Represents all input features, including a column of ones for the intercept term. For m data
+points and n features:
+
+X =
+
+
+
+
+
+1 X1,1 X2,1 · · · Xn,1
+1 X1,2 X2,2 · · · Xn,2
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+1 X1,m X2,m · · · Xn,m
+
+
+
+
+
+• Y: Actual outputs (dependent variable), expressed as:
+
+Y =
+
+Y1 Y2 · · · Ym
+T
+
+• β: Coefficients, expressed as a vector:
+β =
+
+β0 β1 β2 · · · βn
+T
+
+Regression Methods:
+1. Linear Regression: Minimize the Sum of Squared Errors (SSE):
+
+J(β) = Xm
+i=1
+(Yi − (β0 + β1X1i + β2X2i + · · · + βnXni))2
+
+The closed-form solution is:
+
+β = (XT X)
+−1XT Y
+
+2. Ridge Regression: An extension of previous method with an additional penalty term:
+
+J(β) = Xm
+i=1
+(Yi − (β0 + β1X1i + β2X2i + · · · + βnXni))2 + λ
+Xn
+j=1
+β
+2
+j
+
+The closed-form solution for Ridge Regression is:
+β = (XT X + λI)
+−1XT Y
+
+where λ is the regularization parameter, and I is the identity matrix with top right entry as
+zero.
+You are tasked with predicting students’ Final Exam Scores (Y ) based on two features:
+• X1: Hours Studied
+• X2: Practice Tests Taken
+
+7
+
+The table below shows observations from multiple students.
+
+Hours Studied (X1) Practice Tests (X2) Final Exam Score (Y )
+1 2 50
+2 4 60
+3 5 65
+4 6 70
+5 8 75
+6 9 80
+
+Questions
+Note: Round final numeric answers downward to the nearest integer.
+1. Using only X1 as the predictor in Linear Regression, compute: [2 pts]
+(a) Coefficient (β1)
+(b) Intercept (β0)
+2. Using both X1 and X2 as predictors in Linear Regression, compute: [3 pts]
+(a) Coefficient (β1)
+(b) Coefficient (β2)
+(c) Intercept (β0)
+3. Compute the SSE using both X1 and X2 as predictors in the Linear Regression model. [2 pts]
+4. Predict the likely score when X1 = 2.5 and X2 = 3.5 using the Linear Regression model with both
+predictors. [ 1 pts]
+5. Assume X2 values are changed to be exactly the same as X1 for all rows. Use Ridge Regression
+with a regularization parameter λ = 10 and compute: [3 pts]
+(a) Coefficient (β1)
+(b) Coefficient (β2)
+(c) the intercept (β0).
+6. In the Ridge Regression problem of Q5, if the X2 values are changed to be −X1, which of the following
+is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will both decrease in magnitude, moving closer to zero.
+2. The coefficient (β2) will become zero.
+3. Only the intercept will change.
+4. All the coefficients will remain unchanged.
+5. The coefficient (β1) will double in magnitude and coefficient (β2) will be zero.
+6. The intercept will remain unchanged and the new coefficient (β2) will be negative of the previous
+value.
+7. In the Ridge Regression problem of Q5, if the X2 values are changed to be all zero, which of the
+following is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will both decrease in magnitude, moving closer to zero.
+2. The coefficient (β2) will become zero but the coefficient (β1) will be less than double the previous
+magnitude.
+
+8
+
+3. Only the intercept will change.
+4. All the coefficients will remain unchanged.
+5. The coefficient (β1) will double in magnitude and coefficient (β2) will be zero.
+6. The intercept will remain unchanged.
+8. In the Ridge Regression problem of Q5, if the X2 values are changed to be 2X1, which of the following
+is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will both decrease in magnitude, moving closer to zero.
+2. New coefficients β1 =2 β2 and the intercept decreases
+3. New coefficients β2 =2 β1 and intercept decreases.
+4. Only the intercept will change.
+5. All the coefficients will remain unchanged.
+6. New coefficients β2 =2 β1 and the intercept remains unchanged.
+9. In the Ridge Regression problem of Q5, if only the regularization parameter λ is increased to 20, which
+of the following is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will decrease in magnitude, moving closer to zero while the intercept
+increases.
+2. The coefficients (β1) and (β2) will increase in magnitude, moving further from zero.
+3. Only the intercept will change.
+4. All the coefficients will remain unchanged.
+5. The coefficients (β1) and (β2) and intercept will all double in magnitude.
+6. The coefficients (β1) and (β2) and intercept will all halve in magnitude.
+
+9
+
+Solutions
+1. 68
+2. 75
+3. 16
+4. 60
+5. Option 3
+6. 18
+7. Option 3
+8. 44
+9. (1) 77
+(2) a) 15
+b)
+3
+c) 76
+d)
+5
+(3) 13
+(4) 23
+(5) Option 4
+10 (1) (a)
+5
+(b) 46
+(2) (a)
+1
+(b)
+2
+(c) 44
+(3)
+8
+(4) 58
+(5) (a)
+2
+(b)
+2
+(c) 51
+(6) Option 6
+(7) Option 2
+(8) Option 3
+(9) Option 1
+
+
+
+
+
+
+
+
+
+
+
+
+Stage 1 - INAIO Sample Problems
+
+Note:
+1. Problems are either multiple choice questions with a single correct option or require numeric answers
+in the range 0 to 99.
+2. In case of numeric answers, round the final answer downward to the nearest integer.
+3. Use of Google, free version of ChatGPT, code execution, Python notebooks, calculators is permitted
+but the problems can be solved even without these tools and in fact, might often be faster and accurate.
+Problem 1 [2pts]
+A student is involved in three activities on a typical day: Robotics Club, Debate Team, and Sports Team.
+The chances of attending each activity on any single day are:
+• Probability of attending Robotics Club is 50%
+• Probability of attending Debate Team is 40%
+• Probability of attending Sports Team is 60%
+On any given day, the probabilities of attending pairs or all three activities together are:
+• Probability of attending both Robotics and Debate: 30%
+• Probability of attending both Robotics and Sports: 35%
+• Probability of attending both Debate and Sports: 25%
+• Probability of attending all three activities: 20%
+
+Assume that the probability of attending each activity on a given day is the same for each day and is inde-
+pendent of attendance on other days.
+
+Question: If the student did not attend Robotics on any of the four days from Monday to Thursday,
+what is the probability p that they still participated in the Sports Team on at least two of those days? Find
+⌊100p⌋, the largest integer less than or equal to 100p.
+Problem 2 [2pts]
+Four friends (Alice, Bob, Charlie, and David) are playing a coin exchange game where each player starts with
+100 virtual coins. They exchange coins over several rounds, following a wealth distribution matrix below
+that determines how much each player keeps for themselves and how much they give to others.
+Wealth Distribution Matrix:
+
+1
+
+To Alice To Bob To Charlie To David
+From Alice 0.5 0.3 0.1 0.1
+From Bob 0.2 0.6 0.2 0
+From Charlie 0.1 0.2 0.5 0.2
+From David 0 0.1 0.3 0.6
+
+Each row represents how a player distributes their coins, including how much they keep for themselves (di-
+agonal values). For example, the first row indicates that Alice keeps 50% of her coins, gives 30% to Bob,
+
+10% to Charlie, and David each. Note: fractional coin exchanges are allowed.
+Question: How many coins will the least wealthy person have after 2 rounds of exchanging coins? [Round
+downwards to closest integer]
+Problem 3 [2pts]
+Alex, Ben, and Cathy have discovered a treasure chest filled with coins. The treasure comes with three clues
+that will help them figure out how many coins each person should receive.
+Clues:
+1. If Alex gives 1 coin to Ben and 2 coins to Cathy, all three will have the same number of coins.
+2. If Ben gives 1 coin to Alex and 5 coins to Cathy, Ben will have half as many coins as Cathy.
+3. If Cathy gives 2 coins to Alex and 2 coins to Ben, Cathy will have half as many coins as Alex.
+Question: How many coins does Ben receive?
+Problem 4 [2pts]
+You are a potion master trying to create a bottle of the weakest possible potion using two magical ingredients:
+Elf Dust and Dragon Powder. Both ingredients contribute to the potion’s magic potency in a quadratic way.
+Ingredient Contributions:
+• Elf Dust contributes 2 points of strength per 1ml, 8 points per 2 ml and so on.
+• Dragon Powder contributes 3 points of strength per ml, 12 points per 2 ml and so on.
+Question: If the total volume of the potion has to be 100 ml, how much Elf Dust (in ml) should be there
+in the potion to minimize the potion’s total magic strength? [Round downwards to closest integer]
+Problem 5 [2pts]
+Five friends—Alice, Ben, Chloe, David, and Emma—are each wearing a hat. The hats come in four colors:
+green, blue, yellow, and red. Each friend can see the hats of the others, but not their own. However, some
+friends have unique types of color blindness, which affects how they perceive certain colors.
+Each friend’s color blindness affects their statements. They can see the rest of colors clearly.
+1. Alice: Can’t distinguish green from blue (she sees both as ”blue”).
+2. Ben: Can’t distinguish red from yellow (he sees both as ”red”).
+3. Chloe: Can’t distinguish blue from yellow (she sees both as ”yellow”).
+4. David: Can’t distinguish green from red (he sees both as ”red”).
+
+2
+
+5. Emma: Can see all colors clearly.
+The friends make the following observations based on what they can see:
+1. Alice says: ”I see one blue hat.”
+2. Ben says: ”I see three red hats.”
+3. Chloe says: ”I see two yellow hats.”
+4. David says: ”Ben is wearing a blue hat and I see only one red hat.”
+5. Emma says: ”Everyone is wearing a different color.”
+Question: Assuming all of them are truthful, what is the color of their hats in the order Alice, Ben, Chloe,
+David and Emma?
+Options:
+1. Blue, Green, Yellow, Red, Yellow
+2. Blue, Green, Red, Yellow, Red
+3. Green, Blue, Yellow, Red, Yellow
+4. Green, Blue, Red, Yellow, Red
+5. Red, Blue, Yellow, Green, Yellow
+6. Yellow, Blue, Red, Green, Red
+Problem 6 [2pts]
+A player rolls a fair six-sided die repeatedly until they roll three 3’s (not necessarily contiguously).
+Question: What is the expected number of rolls required to get to the third 3?
+Problem 7 [2pts]
+
+Figure 1: Variation of Marks M(x) with Effort x
+
+The plot above shows how the marks M(x) achieved by a student vary with the number of hours of effort
+x. The function 1[P ]
+
+is defined as:
+1[P ] =
+(
+1 if the condition P is true,
+0 otherwise.
+3
+
+Question: Which of the following equations best describes M(x)?
+Options:
+1. M(x) = 100 
+1 −
+1
+1+x2
+
+2. M(x) = 100 
+1 −
+1
+1+x2
+
++ (x − 10)2 1[x>10]
+
+3. M(x) = 100 
+1 −
+1
+1+x2
+
+− 0.5(x − 10)2 1[x>10]
+
+4. M(x) = 100 − x
+2
+5. M(x) = 100 
+1 −
+x
+1+x2
+
+− 0.3(x − 8)3 1[x>8]
+
+6. M(x) = 50 
+1 −
+1
+1+x2
+
+− x + 0.2(x − 12)2 1[x>12]
+
+Problem 8 [2pts]
+Background: TF-IDF Ranking
+
+TF-IDF (Term Frequency-Inverse Document Frequency) is a widely used method for retrieving rele-
+vant documents for a given query. It measures the relevance of terms by combining two key factors:
+
+1. Term Frequency (TF): This measures how often a term (i.e., word) appears in a document,
+relative to the total number of words in the document. It is calculated as:
+TF(term) = Number of occurrences of the term in the document
+Total number of words in the document
+
+2. Inverse Document Frequency (IDF): This assesses how unique or significant a term is
+across all documents in a collection. It is computed using the formula:
+
+IDF(term) = log10 
+
+Total number of documents
+Number of documents containing the term
+
+3. TF-IDF Score: The TF-IDF score of a term in a document is the product of its term frequency
+and inverse document frequency:
+
+TF-IDF(term) = TF(term) · IDF(term)
+
+The overall TF-IDF score of a document is the sum of the TF-IDF scores of all query terms within
+that document. This score helps rank documents by their relevance to a given query.
+You are tasked with determining the most relevant document for a given query, “artificial intelligence data”
+based on the table below. The relevance is measured using TF-IDF (Term Frequency-Inverse Document
+Frequency) scores.
+
+Term Document 1 Document 2 Document 3 Document 4
+artificial 3 0 2 1
+intelligence 1 2 0 1
+data 2 1 3 5
+Question: Calculate the TF-IDF scores for all documents and determine the score s of the highest-ranked
+document. Find ⌊100s⌋, the largest integer less than or equal to 100s.
+
+4
+
+Problem 9 [15 pts]
+Background: Binary Classification Metrics
+The performance of binary classification (positive class vs. negative class) is commonly measured
+using the following metrics:
+Confusion Matrix:
+
+Predicted Positive Predicted Negative
+Actual Positive True Positive (TP) False Negative (FN)
+Actual Negative False Positive (FP) True Negative (TN)
+
+Key Metrics:
+• Precision: The fraction of correctly predicted positive instances among all predicted positive
+instances:
+
+Precision = TP
+TP + FP
+
+• Recall: The fraction of correctly predicted positive instances among all actual positive in-
+stances:
+
+Recall = TP
+TP + FN
+• F1-Score: The harmonic mean of precision and recall:
+F1-Score = 2 ·
+
+Precision · Recall
+Precision + Recall
+
+The average utility of classifier is often computed by multiplying costs/gains associated with each cell
+of confusion matrix with the corresponding fraction.
+
+A robot is designed to classify rubies from regular stones in various areas. While operating in a given
+area called Stone Valley where the Ruby-to-Stone Ratio is 1:4, it is observed that the robot has a Precision
+of 80% (0.8) and Recall of 75% (0.75). Further, for every input instances (stone), the mining robot makes
+gains (in INR) as per the following cost matrix:
+
+Predicted Ruby Predicted Stone
+Actual Ruby 10 -3
+Actual Stone -1 0
+
+Questions:
+Note: Round final numeric answers downward to the nearest integer.
+1. Calculate the F1-Score for ruby detection in Stone Valley (in %). [1 pt]
+2. Compute the Confusion Matrix for Stone Valley (in %): [4 pts - 1 pt each]
+(a) Calculate the fraction of True Positives (TP).
+(b) Calculate the fraction of False Positives (FP).
+(c) Calculate the fraction of True Negatives (TN).
+(d) Calculate the fraction of False Negatives (FN).
+5
+
+3. Using the confusion and cost matrices, calculate the average utility for 10 instances in Stone Valley. [1
+pt]
+4. A new area, Ruby Ridge, has a Ruby-to-Stone ratio of 1:2. Using the same robot classifier and cost
+matrix, calculate the average utility per 10 instances in this area. [4 pts]
+5. For a third area, the classifier must achieve a total cost of 28 INR per 10 stones. What should be
+the minimal fraction of rubies in this area to meet this requirement? [5 pts]
+Options:
+1. 10%
+2. 20%
+3. 30%
+4. 40%
+5. 50%
+6. 60%
+
+6
+
+Problem 10 [15 pts]
+Background: Linear Regression and Regularization
+Regression is a statistical method for modeling the relationship between a dependent variable (Y )
+and independent variables (X1, X2, . . . , Xn) by estimating coefficients β that best explain the data.
+Key Terms:
+• X: Represents all input features, including a column of ones for the intercept term. For m data
+points and n features:
+
+X =
+
+
+
+
+
+1 X1,1 X2,1 · · · Xn,1
+1 X1,2 X2,2 · · · Xn,2
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+1 X1,m X2,m · · · Xn,m
+
+
+
+
+
+• Y: Actual outputs (dependent variable), expressed as:
+
+Y =
+
+Y1 Y2 · · · Ym
+T
+
+• β: Coefficients, expressed as a vector:
+β =
+
+β0 β1 β2 · · · βn
+T
+
+Regression Methods:
+1. Linear Regression: Minimize the Sum of Squared Errors (SSE):
+
+J(β) = Xm
+i=1
+(Yi − (β0 + β1X1i + β2X2i + · · · + βnXni))2
+
+The closed-form solution is:
+
+β = (XT X)
+−1XT Y
+
+2. Ridge Regression: An extension of previous method with an additional penalty term:
+
+J(β) = Xm
+i=1
+(Yi − (β0 + β1X1i + β2X2i + · · · + βnXni))2 + λ
+Xn
+j=1
+β
+2
+j
+
+The closed-form solution for Ridge Regression is:
+β = (XT X + λI)
+−1XT Y
+
+where λ is the regularization parameter, and I is the identity matrix with top right entry as
+zero.
+You are tasked with predicting students’ Final Exam Scores (Y ) based on two features:
+• X1: Hours Studied
+• X2: Practice Tests Taken
+
+7
+
+The table below shows observations from multiple students.
+
+Hours Studied (X1) Practice Tests (X2) Final Exam Score (Y )
+1 2 50
+2 4 60
+3 5 65
+4 6 70
+5 8 75
+6 9 80
+
+Questions
+Note: Round final numeric answers downward to the nearest integer.
+1. Using only X1 as the predictor in Linear Regression, compute: [2 pts]
+(a) Coefficient (β1)
+(b) Intercept (β0)
+2. Using both X1 and X2 as predictors in Linear Regression, compute: [3 pts]
+(a) Coefficient (β1)
+(b) Coefficient (β2)
+(c) Intercept (β0)
+3. Compute the SSE using both X1 and X2 as predictors in the Linear Regression model. [2 pts]
+4. Predict the likely score when X1 = 2.5 and X2 = 3.5 using the Linear Regression model with both
+predictors. [ 1 pts]
+5. Assume X2 values are changed to be exactly the same as X1 for all rows. Use Ridge Regression
+with a regularization parameter λ = 10 and compute: [3 pts]
+(a) Coefficient (β1)
+(b) Coefficient (β2)
+(c) the intercept (β0).
+6. In the Ridge Regression problem of Q5, if the X2 values are changed to be −X1, which of the following
+is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will both decrease in magnitude, moving closer to zero.
+2. The coefficient (β2) will become zero.
+3. Only the intercept will change.
+4. All the coefficients will remain unchanged.
+5. The coefficient (β1) will double in magnitude and coefficient (β2) will be zero.
+6. The intercept will remain unchanged and the new coefficient (β2) will be negative of the previous
+value.
+7. In the Ridge Regression problem of Q5, if the X2 values are changed to be all zero, which of the
+following is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will both decrease in magnitude, moving closer to zero.
+2. The coefficient (β2) will become zero but the coefficient (β1) will be less than double the previous
+magnitude.
+
+8
+
+3. Only the intercept will change.
+4. All the coefficients will remain unchanged.
+5. The coefficient (β1) will double in magnitude and coefficient (β2) will be zero.
+6. The intercept will remain unchanged.
+8. In the Ridge Regression problem of Q5, if the X2 values are changed to be 2X1, which of the following
+is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will both decrease in magnitude, moving closer to zero.
+2. New coefficients β1 =2 β2 and the intercept decreases
+3. New coefficients β2 =2 β1 and intercept decreases.
+4. Only the intercept will change.
+5. All the coefficients will remain unchanged.
+6. New coefficients β2 =2 β1 and the intercept remains unchanged.
+9. In the Ridge Regression problem of Q5, if only the regularization parameter λ is increased to 20, which
+of the following is true about the new coefficients? [1 pt]
+Options:
+1. The coefficients (β1) and (β2) will decrease in magnitude, moving closer to zero while the intercept
+increases.
+2. The coefficients (β1) and (β2) will increase in magnitude, moving further from zero.
+3. Only the intercept will change.
+4. All the coefficients will remain unchanged.
+5. The coefficients (β1) and (β2) and intercept will all double in magnitude.
+6. The coefficients (β1) and (β2) and intercept will all halve in magnitude.
+
+9
+
+Solutions
+1. 68
+2. 75
+3. 16
+4. 60
+5. Option 3
+6. 18
+7. Option 3
+8. 44
+9. (1) 77
+(2) a) 15
+b)
+3
+c) 76
+d)
+5
+(3) 13
+(4) 23
+(5) Option 4
+10 (1) (a)
+5
+(b) 46
+(2) (a)
+1
+(b)
+2
+(c) 44
+(3)
+8
+(4) 58
+(5) (a)
+2
+(b)
+2
+(c) 51
+(6) Option 6
+(7) Option 2
+(8) Option 3
+(9) Option 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Stage 2 - INAIO Sample ML Theory ProblemsNote:1. Each problem consists o multiple sub-questions which can be o three types.2. Type 1 questions require a Yes/No response or choosing a single option rom multiple choices alongwith the reasoning. Separate points will be awarded or the objective response and the reasoning.3. Type 2 questions require a numeric answer, which is either an integer in the range 0 to 99 or a decimalnumber between 0 and 1. In the rst case, the response is deemed correct i it matches the answerkey when rounded down to the nearest integer, while in the second case, we require a match up to twodecimal places.4. Type 3 questions require writing out a simple mathematical expression or mathematical rules. Theresponse can be provided as a brie description in English, Latex expression, or a math expressionwritten in the most intuitive way. For example, the cosine similarity between two vectors x and ygiven bycosine similarity(x,y) =ni=1xiyi ni=1x2i · ni=1y2ican be expressed as:• Plain English description: The element-wise product o two vectors normalized by the producto their L2 norms.• Intuitive Expression:(x1 * y1 + x2 * y2 + ... + xn * yn) / (sqrt(x1^2 + x2^2 + .. + xn^2) *sqrt(y1^2 + y2^2 + ... + yn^2))• LaTeX Expression:\frac{\sum_{i=1}^{n} x_i y_i}{\sqrt{\sum_{i=1}^{n} x_i^2} \sqrt{\sum_{i=1}^{n} y_i^2}}Given the likely ambiguity, the evaluation will be based on the most generous interpretation o theresponse, but students are encouraged to as precise as possible. You can use ChatGPT to convert yourexpressions to Latex i you wish.5. Use o Google, free version o ChatGPT, Gemini, Python notebooks, calculators is permitted butthe problems can be solved even without these tools and in act, might oten be aster and accurate.1
+
+
+ad
+Download to read ad-free
+
+ 1 Beyond K-Means: Adapting Clustering or Diverse DistancesBackground: K-means AlgorithmThe K-means clustering algorithm is a widely-used unsupervised learning technique that parti-tions a set o  n data points {x1,x2,...,xn} inRminto k clusters. The algorithm iteratively optimizesa clustering objective based on a distance unction.Notation• k: the number o clusters• {c1,c2,...,ck}: the cluster representatives or centroids• D(x,y) = ∥x−y∥22 =mi=1(xi −yi)2, squared Euclidean distance between x and y in Rm• C j: the set o points assigned to cluster j.Algorithm StepsThe traditional K-means algorithm can be summarized as ollows:1. Initialization: Randomly initialize k centroids {c1,c2,...,ck}.2. Repeat: Perorm the ollowing steps until convergence:(a) Assignment Step: Assign each point xi to the nearest cluster based on the distance:C j = {xi : D(xi,cj) ≤ D(xi,cl) ∀ l ̸= j}.(b) Update Step: Update each cluster representative to be the mean o points in the cluster:cj = 1|C j|xi∈Cjxi.Properties o K-meansThe algorithm minimizes the objective unction:J  =kj=1xi∈CjD(xi,cj) =kj=1xi∈Cj∥xi −cj∥22In each iteration, the ollowing two key steps occur:• In the assignment step, each point is assigned to the cluster whose representative minimizes thedistance to the point. This decreases the objective unction J .• In the update step, the representatives are updated by taking the mean o points assigned toeach cluster, which also decreases J  or keeps it unchanged.Since there are only a nite number o possible cluster assignments, the algorithm converges to alocal minimum o the objective unction.2
+
+
+ad
+Download to read ad-free
+
+ Alice is working with datasets rom various domains, each requiring a diferent distance unction to suitits characteristics. She wishes to cluster her datasets to understand them better and wants to modiy theK-means algorithm to handle these diferent distances.Q1: Generalized K-means Variant 1 (GKMV1)Alice creates a new variant o K-means GKMV1 by modiying only the assignment step to use a new distanceunction D(x,y). Specically, each point xi is assigned to the nearest cluster using D(.,.) instead o squaredEuclidean distance.(a) Does GKMV1 converge to a local minimum or all distance unctions that satisy D(x,x) = 0 andD(x,y) > 0 or x ̸= y? Explain your reasoning. [1 pt](b) Does GKMV1 converge to a local minimum or all distance unctions that additionally satisy symmetry,i.e., D(x,y) = D(y,x)? Explain your reasoning. [1 pt](c) Give an example o a distance unction (other than squared Euclidean distance) where GKMV1 convergesto a local minimum. [0.5 pt](d) Under what conditions on the distance unction will GKMV1 converge to a local minimum? [1.5 pt]Q2: Generalized K-means Variant 2 (GKMV2)Alice creates a new variant GKMV2, where in addition to the assignment step, she also modies the clusterrepresentative update step based on the new distance unction D(·,·).(a) Give an example o a distance unction where GKMV1 could ail to converge to a local minimum butGKMV2 converges. [0.5 pt](b) Under what conditions on the distance unction will GKMV2 converge to a local minimum? [1.5 pt]Q3: Adaptation or Specifc Distance FunctionsFor each o the datasets and distance unctions below, determine the appropriate variant to be used.(a) Given a dataset comprising positive vectors or which the appropriate distance unction is dened as:D(x,y) =mi=1xiyi− log xiyi− 1,wherex,y ∈Rm>0, which choice (GKMV2 or GKMV1 or neither) results in convergence to a local minimum?[0.5 pt](b) What is the cluster representative update step or item (a)? In case your answer o item (a) is neither,answer ”none”. [0.5 pt](c) Given a dataset comprising unit vectors on a sphere or which the appropriate distance unction iscosine similarity, dened as:D(x,y) = 1 − x·y∥x∥∥y∥,where x,y ∈Rmand ∥x∥ = ∥y∥ = 1, which choice (GKMV2 or GKMV1 or neither) results in convergenceto a local minimum? [0.5 pt](d) What is the cluster representative update step or item (c) ? In case your answer o item (c) is neither,answer ”none”. [0.5 pt]3
+
+
+ad
+Download to read ad-free
+
+ 2 Marine Species Distribution: Understanding GaussianMixturesBackground: Multivariate Gaussian and Gaussian Mixture ModelMultivariate Gaussian Distribution: A multivariate normal distribution or a random vectorx ∈Rdis dened as: N (x|µ,Σ) = 1(2π)d/2|Σ|1/2 exp−12(x−µ)⊤Σ−1(x−µ)where:• µ ∈Rdis the mean vector.• Σ ∈Rd×dis the covariance matrix.For an isotropic covariance matrix, i.e., diagonal matrix with equal entries:Σ = σ2Idthen the multivariate Gaussian simplies to: N (x|µ,σ2) = 1(2πσ2)d/2 exp−∥x−µ∥22σ2where σ2is the variance shared across all dimensions.Gaussian Mixture Model (GMM): A Gaussian Mixture Model (GMM) represents a probabilitydistribution as a weighted sum o multiple Gaussian components: p(x) =K k=1αk N (x|µk,Σk)where:• K  is the number o Gaussian components.• αk are the mixture weights, satisyingK k=1αk = 1.• Each component N (x|µk,Σk) is a multivariate normal distribution.In case o isotropic covariance, Σk = σ2Id, the GMM simplies to: p(x) =K k=1αk N (x|µk,σ2)Practical Use: In the absence o labeled data, GMMs are commonly used to model the jointdistribution o labels and eatures, with each class represented by one or more mixture components,while additional inormation helps dene classication boundaries.4
+
+
+ad
+Download to read ad-free
+
+ You are a marine researcher studying three species o organisms in their natural habitat: A (Aqua Finsh),B (Blue Striker), C (Coral Swimmer), which can be characterized by two continuous eatures (x) : length and body temperature .You are tasked with classiying organisms along the three species in their natural habitat. However, you donot have direct access to data rom the natural habitat. Instead, you only know the relative class ractions:(β A,β B,β C ), where β A +β B +β C  = 1.Fortunately, you have access to ndings rom other researchers who studied pairs o species in controlledmarine parks (with potentially diferent class ratios) and estimated pairwise joint distributions:Park with A and B: p(x|park with A,B) = α0AB N (x|µ0AB,σ20) +α1AB N (x|µ1AB,σ21)Park with B and C: p(x|park with B,C ) = α0BC  N (x|µ0BC ,σ21) +α1BC  N (x|µ1BC ,σ22)Park with A and C: p(x|park with A,C ) = α0CA N (x|µ0CA,σ22) +α1CA N (x|µ1CA,σ20)Q1: Equal Mixture Weights Matching Empirical distribution +Mean CorrespondenceAssume that all the mixing coecients α are equal to 0.5, and each controlled marine park had equalpopulations o the species pairs. Additionally, the observed means satisy the correspondences:µ0AB = µ1CA = µA, µ1AB = µ0BC  = µB, µ1BC  = µ0CA = µC .(a) What is the distribution o species A alone, i.e., p(x|A)? [0.5 pt](b) In the natural habitat with relative species ratios (β A,β B,β C ), what is the overall distribution p(x)?[0.5 pt]Q2: Unequal Mixture Weights with Mean CorrespondenceConsider the case without constraints on the mixture weights where the mean correspondence still holds:µ0AB = µ1CA = µA, µ1AB = µ0BC  = µB, µ1BC  = µ0CA = µC .Let δ denote the empirical species ractions in each controlled park. Specically, the ractions o speciesA and B in park AB are given by δ AAB and δ BAB, representing their relative proportions within the park.Similarly, or parks BC  and CA, we dene δ BBC ,δ C BC  and δ ACA,δ C CA, respectively.(a) I the empirical species ractions (δ) in the controlled marine parks are unknown, is it possible toestimate the individual species distribution p(x|A), p(x|B), p(x|C )? Provide reasoning or why orwhy not. [0.5 pt](b) Suppose the mixing weights o each park distribution match the empirical species ractions in therespective parks, i.e.,α0AB = δ AAB, α1AB = δ BAB. α0BC  = δ BBC , α1BC  = δ C BC , α1CA = δ ACA, α0CA = δ C CA.What is the overall distribution p(x) in the natural habitat? [0.5 pt](c) Consider the case where the empirical species ractions (δ ’s) do not match the mixing weights (α’s) asbeore. Derive an expression or the individual distribution p(x|A) in terms o the empirical ractions(δ) and controlled park mixture distributions. [1 pt]5
+
+ad
+Download to read ad-free
+
+ (d) Let the mixture weights in the controlled parks be:α0AB = 0.60, α1AB = 0.40, α0BC  = 0.50, α1BC  = 0.50, α0CA = 0.70, α1CA = 0.30.Assume the empirical species ractions in the controlled parks are:δ AAB = 0.55, δ BAB = 0.45, δ BBC  = 0.50, δ C BC  = 0.50, δ ACA = 0.65, δ C CA = 0.35.The species ratios in the natural habitat are:β A = 0.40, β B = 0.35, β C  = 0.25.I the overall eature distribution in the natural habitat has the orm: p(x) = γ A N (µA,σ2A) +γ B N (µB,σ2B) +γ C  N (µC ,σ2C ),determine the values o  γ A, γ B, and γ C . [1 pts]Q3: General Mixture Weights and MeansConsider the case without constraints on the mixture weights and means Let δ denote the empirical speciesractions in each controlled parks as in Q2.(a) Derive an expression or the individual distribution p(x|A) in terms o the empirical ractions (δ) andcontrolled park mixture distributions. [1.5 pts]Q4: Building a Generative ClassiferLet y represent the species label (A,B,C ) and x denote the observed eatures. The classication problemcan be ormulated by estimating the posterior probability p(y|x).Assume the conditions o Q2(b), where the mixture weights align with empirical distributions and meancorrespondences hold. [1.5](a) Derive the expression or p(y|x) or each species label y. [1.5 pts](b) I the variances are equal, σ2A = σ2B = σ2C , describe the shape o the classication boundaries. [0.5 pt](c) How does increasing σ2A, while keeping σ2B and σ2C  constant, afect the classication boundary? [0.5pt]

@@ -1,0 +1,1910 @@
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Informatics Olympiad 2002, Part B
+Question Paper
+
+IARCS home > OLYMPIAD
+Instructions:
+
+The test consists of two problems. You have three hours to work out and submit the solutions.
+
+Solutions must be in Pascal, C or C++. Use only standard features of language. For evaluation, you will submit source code that we will compile to test for correctness.
+
+Save the source code of your solution to the two problems in separate files. When you submit your solutions, you will be asked to supply the file names of the source files.
+
+Questions:
+
+Write a program that reads an integer n as input and prints out the decimal representation of 1/n. If 1/n is a recurring decimal, print out two copies of the recurring portion. You may assume that n is between 1 and 10000.
+
+Here are some sample inputs and outputs for this problem:
+
+Input: 2
+Output: 0.50 or 0.5
+
+Input: 3
+Output: 0.33
+
+Input: 5
+Output: 0.20 or 0.2
+
+Input: 7
+Output: 0.142857142857
+
+Input: 11
+Output: 0.0909
+
+Write a program that reads the following sequence of inputs:
+
+An integer n between 1 and 10000
+
+n values of type real/float, to be stored in an array a with index values in the range [0..n-1]
+
+n integer values, to be stored in an array p
+
+The n integer values stored in p represent a rearrangement (permutation) of the integers from 0 to n-1. In other words, p contains each integer from 0 to n-1 exactly once, but not in any particular order.
+The problem is to rearrange the elements of a according to the rearrangement specified in p. For instance if n = 3, a = [2.1, 3.5, 7.6] and p = [2,1,0], then a should be rearranged as [7.6, 3.5, 2.1]. In other words, a[0] is replaced by a[2] because p[0]=2, a[1] remains a[1] because p[1]=1 and a[2] is replaced by a[0] because p[2]=0.
+After rearranging the elements in a according to p, your program should print out the contents of a from a[0] to a[n-1].
+Important restriction: Your program should not use any arrays other than a and p.
+
+Note: You must store the rearranged values in a. It is not sufficient to just print out the rearrangement. The output should be printed using a simple loop that runs through the rearranged version of a from position 0 to position n-1.
+
+Here are some sample inputs and outputs for this problem:
+Input:
+
+3
+2.0
+3.5
+7.0
+2
+0
+1
+Output
+7.0, 2.0, 3.5
+Input:
+
+5
+2.0
+3.5
+7.0
+10.5
+13.0
+2
+4
+3
+1
+0
+Output
+7.0, 13.0, 10.5, 3.5, 2.0
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 4 April, 2002
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2009, 20 Dec 2008
+10:00 am-1:00 pm IST
+Problem 1 : Grid game
+You are given a square grid of positive and negative numbers. You have to start at the top left corner of the grid and find a path to the bottom-right corner. In each step, you are only allowed to move one position to the right or one position down. As a special bonus, you are allowed at most one move that can be either to the left or up. Note that you are allowed to visit a position more than once as a result of this special move.
+
+Your aim is to find such a path that has the maximum weight, where the weight of a path is the sum of all the numbers visited along the path.
+
+Input format
+The first line of the input contains one integer N, the number of rows and columns in the grid. Lines 2 to N+1 describe the N rows of the grid. Each of these N lines of input consists of N space separated integers, corresponding to the numbers in one row.
+
+Notes
+In all cases, N ≤ 2000. Each number in the grid is guaranteed to be less than 1000.
+
+Output format
+Your output should be a single line consisting of one integer, the sum of the values on the path of maximum weight.
+
+Sample Input
+4
+12 -16 10 -12
+-16 13 -14 7
+7 -4 16 -15
+-7 16 -9 8 
+Sample Output
+32
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 01 Dec 2009
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2009, 20 Dec 2008
+10:00 am-1:00 pm IST
+Problem 2 : Choosing chocolates
+Santa Claus has lined up a row of bowls, each containing some chocolates. Nikhil has been told that he can pick up as many of these bowls as he wants, provided that he never picks two consecutive bowls.
+
+Your aim is to help Nikhil choose a set of bowls so that he maximizes the number of chocolates that he picks up.
+
+Input format
+The first line of the input contains one integer N, the number of bowls. This is followed by a line containing N integers, describing the number of chocolates in each of the N bowls.
+
+Notes
+In all cases, N ≤ 100,000.
+
+Output format
+Your output should be a single line consisting of one integer, the maximum number of chocolates that Nikhil can collect.
+
+Sample Input
+10
+30 10 8 20 11 12 25 13 20 19
+Sample Output
+95
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 01 Dec 2009
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2009, 20 Dec 2008
+2:00 pm-5:00 pm IST
+Problem 1 : Grid game
+You are given a square grid of positive and negative numbers. You have to start at the top left corner of the grid and find a path to the bottom-right corner. In each step, you are only allowed to move one position to the right or one position down. As a special bonus, you are allowed at most one move in which you can jump and skip over one position, either when going right or when going down. When you skip poisitions. you are not allowed to go beyond the grid boundary. Also, you are not allowed to skip over the starting position, the top left square, or the ending position, the bottom right square.
+
+Your aim is to find such a path that has the maximum weight, where the weight of a path is the sum of all the numbers visited along the path.
+
+Input format
+The first line of the input contains one integer N, the number of rows and columns in the grid. Lines 2 to N+1 describe the N rows of the grid. Each of these N lines of input consists of N space separated integers, corresponding to the numbers in one row.
+
+Notes
+In all cases, N ≤ 2000. Each number in the grid is guaranteed to be less than 1000.
+
+Output format
+Your output should be a single line consisting of one integer, the sum of the values on the path of maximum weight.
+
+Sample Input
+4
+12 -16 10 -12
+-16 13 -14 7
+7 -4 16 -15
+-7 16 -9 8 
+Sample Output
+30
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 01 Dec 2009
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2009, 20 Dec 2008
+2:00 pm-5:00 pm IST
+Problem 2 : Choosing chocolates
+Santa Claus has lined up a row of bowls, each containing some chocolates. Nikhil has been told that he can pick up as many of these bowls as he wants, provided that he never picks three consecutive bowls.
+
+Your aim is to help Nikhil choose a set of bowls so that he maximizes the number of chocolates that he picks up.
+
+Input format
+The first line of the input contains one integer N, the number of bowls. This is followed by a line containing N integers, describing the number of chocolates in each of the N bowls.
+
+Notes
+In all cases, N ≤ 100,000.
+
+Output format
+Your output should be a single line consisting of one integer, the maximum number of chocolates that Nikhil can collect.
+
+Sample Input
+10
+30 10 8 20 11 12 25 13 20 19
+Sample Output
+136
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 01 Dec 2009
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2010, 12 Dec 2009
+10:00 am–1:00 pm IST
+Problem 1 : Sequence game
+You are given a sequence of N positive integers i1, i2, …, iN. In addition, you are given a starting integer b and lower and upper integer limits min and max, respectively. Note that 0 ≤ min ≤ b ≤ max always.
+
+The sequence game is played as follows. Initially, your score is b. In step 1, you can either add i1 to b or subtract i1 from b to get a new score b1. In step 2, you update b1 by adding or subtracting i2 to get a new score b2. Proceeding in this way, in step j, you update bj-1 by adding or subtracting ij to get a new score bj. The rule is that each score bj should always lie between min and max, inclusive: that is, for each j, 1  ≤  j  ≤  N, it should be the case that min  ≤  bj  ≤  max. Your final score is bN, after using the last number in the sequence.
+
+Your aim is to maximise your final score while playing according to the rules. If there is no way to complete all N steps without going outside the bounds min and max, your score is -1.
+
+For example, suppose the sequence of numbers you have is [2,3,4], b is 5, min is 0 and max is 8. After step 1, the score can be 3 or 7. After step 2, the score can be 0, 4, or 6. A score of 10 is not allowed since max is 8. After step 3, the score can be 0, 2, 4, or 8. Thus, in this game, the maximum score you can obtain at the end of the sequence is 8.
+
+Input format
+The first line of the input contains four integers N, b, min and max, whose meaning is as explained above. The second line of input contains N space separated integers, the sequence over which the game is played.
+
+Output format
+Your output should be a single line consisting of one integer, the maximum final score that you can achieve.
+
+Testdata
+In all cases, N ≤ 103 and 0 ≤ min ≤ b ≤ max ≤ 103.
+
+Sample Input
+3 5 0 8
+2 3 4
+Sample Output
+8
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 10 Sep 2010
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2010, 12 Dec 2009
+10:00 am–1:00 pm IST
+Problem 2 : Library Committee
+The Siruseri Public Library has a Library Committee with three members. The financial year is coming to an end and there is a mad rush to spend this year's budget. Each committee member has independently drawn up a list of books that he wants to order for the library.
+
+For simplicity, each book is identified by a unique number, so each committee member's recommendation is a list of numbers, in some arbitrary order. It is possible that two or more committee members have recommended the same book. The numbers have the same meaning across lists, so if the same number appears in multiple lists, it denotes the same book.
+
+For example, the three lists may be as follows:
+
+Member 1: [12,387,15,162,5]
+
+Member 2: [14,162,92,387,7,748]
+
+Member 3: [14,5,12,387]
+
+In this case, all three members have recommended book 387, only member 1 has recommended book 15, two members have recommended book 162 and so on.
+
+There is enough money to buy all the books that have been recommended, but only one copy of each book may be purchased. Your task is to to calculate how many books, overall, are to be bought, given the three lists of recommended books. In this example, the answer is 9: the list of books to be ordered overall is [12,387,15,162,5,14,92,7,748]
+
+Input format
+The first line of the input contains three integers N1, N2 and N3, where Nj is the number of books recommended by committee member j, 1 ≤ j ≤ 3. This is followed by three lines of space separated integers.
+
+Line 2 of the input has N1 integers representing the recommendations of Member 1.
+Line 3 of the input has N2 integers representing the recommendations of Member 2.
+Line 4 of the input has N3 integers representing the recommendations of Member 3.
+Output format
+Your output should be a single line consisting of one integer, the total number of books to be ordered for the library.
+
+Testdata
+In all cases, 1 ≤ N1, N2, N3 ≤ 106. Also, each individual list is guaranteed to be free of duplicate entries.
+
+Sample Input
+5 6 4
+12 387 15 162 5
+14 162 92 387 7 748
+14 5 12 387
+Sample Output
+9
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 10 Sep 2010
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2010, 12 Dec 2009
+1:00 pm–4:00 pm IST
+Problem 1 : Cheapest Path in a Grid
+You are given an N × N grid of numbers. You start at the top left corner of the grid. Your goal is to move to the bottom right corner, constrained by the rules below.
+
+At each step you are allowed to perform one of the following moves, provided you stay within the grid:
+
+Move right one step to the next column in the grid.
+
+Move down one step to the next row in the grid.
+
+One of the columns from 2 to N is special. Let this column be K. If you are currently in row i on column K-1, you can move right to any row j on column K in one step.
+
+The cost of your path is calculated as follows:
+
+Add each number that you visit on the grid to your cost.
+
+When you make a special move from row i on column K-1 to row j on column K, you incur an additional cost equal to the absolute value of i-j.
+
+Your aim is to compute the minimum cost required to reach the bottom right corner of the grid.
+
+For instance, suppose you have the following grid, where column 3 is the special column.
+
+2	4	-5	4
+1	-3	1	-3
+-3	2	1	4
+9	8	2	1
+In this grid, the cheapest path has cost -1. To achieve this, move as follows:
+
+Start at top left corner, cost 2.
+Move down one row, add 1, current cost 3.
+Move right one column, add -3, current cost 0.
+Jump to top row on column 3 (special move), add -5 + 1, current cost -4.
+Move down one row, add 1, current cost -3.
+Move right one column, add -3, current cost -6.
+Move down one row, add 4, current cost -2.
+Move down one row to bottom right corner, add 1, final cost -1.
+Input format
+The first line of the input contains two integers N and K, where N is the number of rows and columns in the grid and K, 2 &le K ≤ N, is the special column. This is followed by N lines of input, each containing N space separated integers. Line i+1 of the input describes the numbers in row i of the grid.
+
+Output format
+Your output should be a single line consisting of one integer, the cost of cheapest path from the top left corner to the bottom right corner.
+
+Testdata
+In all cases, N ≤ 103.
+
+Sample Input
+4 3
+2 4 -5 4
+1 -3 1 -3
+-3 2 1 4
+9 8 2 1
+Sample Output
+-1
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 10 Sep 2010
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2010, 12 Dec 2009
+1:00 pm–4:00 pm IST
+Problem 2 : Voting
+Elections are on for the Siruseri Town Council. Elections in Siruseri work in a rather odd manner. Each candidate is assigned a unique identification number. The town is divided into five zones and each zone proposes a list of candidates, in some arbitrary order, that it would like to nominate to the Council. Any candidate who is proposed by three or more zones is elected. There is no lower limit or upper limit on the size of the Council.
+
+Your task is to to calculate how many candidates are elected to the Council, given the lists proposed by the five zones.
+
+For example, suppose the candidates proposed by the five zones are as follows:
+
+Zone 1: [12,387,15,162,5]
+
+Zone 2: [14,162,92,387,7,748]
+
+Zone 3: [14,5,12,387]
+
+Zone 4: [17,952,12,92,398,849]
+
+Zone 5: [14,5,92,12,387]
+
+In this example, 5 candidates are elected: these are [12,387,5,14,92].
+
+Input format
+The first line of the input contains five integers N1, N2 N3, N4 and N5, where Nj is the number of candidates proposed by zone j, 1 ≤ j ≤ 5. This is followed by five lines of space separated integers. For 1 ≤ j ≤ 5, line j+1 of the input has Nj integers representing the list of candidates proposed by zone j.
+
+Output format
+Your output should be a single line consisting of one integer, the total number of candidates elected to the Town Council.
+
+Testdata
+In all cases, 1 ≤ N1, N2, N3, N4, N5 ≤ 106. Also, each individual list is guaranteed to be free of duplicate entries.
+
+Sample Input
+5 6 4 6 5
+12 387 15 162 5
+14 162 92 387 7 748
+14 5 12 387
+17 952 12 92 398 849
+14 5 92 12 387
+Sample Output
+5
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 10 Sep 2010
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2011, 4 Dec 2010
+10:00 am–1:00 pm IST
+Problem 1 : Hyper Mall
+There are M shoppers, numbered 1,2,…,M at the Siruseri HyperMall today. We have information on the precise time at which each shopper will complete his/her shopping and arrive at the billing centre. No two shoppers arrive at the billing centre at the same time. At the billing centre they enter at the rear end of a queue.
+
+There are C counters, numbered 1,2,…,C at the billing centre. When a shopper reaches the head of the queue he waits for some counter to be available and then moves to such a counter. If multiple counters are available he chooses the one with lowest number. We also have information on the amount of time each shopper takes at the billing counter.
+
+Let ti be the time at which shopper i finishes his/her shopping and arrives at the billing centre and let bi be the amount of time he/she will take at the billing counter, where both ti and bi are integers. Your task is to determine the time at which the last shopper leaves the HyperMall.
+
+Here is an example with 4 shoppers and 2 counters. The table below lists the values ti and bi for the 4 shoppers.
+
+i	1	2	3	4
+ti	9	7	8	10
+bi	20	14	12	11
+The first to arrive at the billing center is shopper 2, who goes to counter 1. The next to arrive is shopper 3, who immediately goes to counter 2. When the next shopper, shopper 1, arrives, both the counters are occupied and hence he stands in the queue. Subsequently, shopper 4 arrives and finds both counters occupied, and hence stands behind 1 in the queue. At time 20, shopper 3 finishes and so shopper 1 moves to counter 2. At time 21, shopper 2 finishes his billing and shopper 4 moves to counter 1. Shopper 4 leaves at time 32 and, finally, shopper 1 leaves at time 40.
+
+Input format
+The first line of input contains two integers giving the number of shoppers N and the number of counters C. This is followed by N lines each containing two integers, the values ti and bi for the N shoppers.
+
+Output format
+A single line with a single integer indicating the time at which the last shopper leaves the HyperMall.
+
+Testdata
+You may assume that 1 ≤ N ≤ 100 and 1 ≤ C ≤ 50. You may assume that all input data and the final answer can be stored in variables of type int.
+
+Sample Input
+4 2
+9 20
+7 14
+8 12
+10 11
+Sample Output
+40
+Time and memory limits
+The time limit for this task is 1 second. The memory limit is 32MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 28 Oct 2011
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2011, 4 Dec 2010
+10:00 am–1:00 pm IST
+Problem 2 : Number Game
+Here is a game that you play against a friend. You are given a list of numbers. You move first and pick either the first or the last number from the list, which is then removed from the list. Your friend moves next and again picks either the first or the last number from the list that remains. You move alternately in this manner till all the numbers in the list have been picked.
+
+Your score at the end of the game is the sum of numbers that you have picked. Your friend is a master of the game and will always play to ensure that your total score is as small as possible. Your aim is to compute your maximum score under these circumstances.
+
+For instance, suppose that the sequence of numbers is the following.
+
+2,5,3,3,2,1
+In this case, the maximum score you can obtain is 9. To achieve this, you pick 1 in the first round. This forces your opponent to pick one of the 2's. Depending on which 2 he picks, you can either pick 5 in the second round and 3 in the third round or 3 in the second round and 5 in the third round.
+
+Input format
+The first line of input is an integer N, the length of the sequence. The second line contains N integers, the sequence on which the game is played.
+
+Output format
+A single line with a single integer indicating the maximum score you can achieve.
+
+Testdata
+You may assume that 1 ≤ N ≤ 2000. Each number in the sequence is in the range [-2000,2000].
+
+Sample Input
+6
+2 5 3 3 2 1
+Sample Output
+9
+Time and memory limits
+The time limit for this task is 2 seconds. The memory limit is 64MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 28 Oct 2011
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2011, 4 Dec 2010
+2:00 pm–5:00 pm IST
+Problem 1 : Suitcase swappers
+Tπ, the all new international terminal at Siruseri's international airport, has recently been opened for service. One of its marvels is its baggage delivery system.
+
+There are N conveyor belts that run in parallel from the plane's parking position into the building, carrying bags from the plane to the baggage delivery hall. The loaders place one bag on each of these N belts at the plane and these bags move along the belt at the same rate and eventually emerge in the baggage hall at the same time.
+
+Unfortunately, there are some mischievous monkeys who have sneaked into the airport and positioned themselves in between some of the conveyor belts. When a monkey sees bags pass by on the two belts on either side of it, it swaps the bags. As a result, the order in which the bags reach the end of the line is different from the order in which they were placed originally. That is, if bj is the bag that was originally placed on conveyor belt j, it may arrive at the other end on a different belt k, where k ≠ j.
+
+There are a number of such monkeys positioned at various places along the route. Each monkey swaps bags between a pair of adjacent belts, but no two monkeys are at the same distance along the route from the plane to the baggage hall.
+
+Here is picture showing 5 conveyor belts and 5 monkeys positioned along the route, and the effect that they have on the flow of the bags. The belts move from left to right. The monkeys are M1, M2, M3, M4 and M5, located at distances 10, 20, 30, 40 and 50, respectively. Monkey M1 swaps bags 2 and 3. Monkey M2 swaps bags 4 and 5. Monkey M3 swaps bags 1 and 3. Monkey M4 swaps bags 2 and 5 and Monkey M5 swaps the same two bags back.
+
+
+You will be given information about the locations of the monkeys along the conveyor belts. Assume that the bags placed on the N belts are originally numbered 1,2,…,N, with bag j placed on belt j. Your task is to compute the order of the bags in the output. For instance, in the example above, the final order of the bags is 3 1 2 5 4.
+
+Input format
+The first line of input contains two integers N and M, where N is the number of conveyor belts and M is the number of monkeys. The next M lines describe the location of the monkeys. Each of the lines has two integers D and B where D is the distance in metres of the monkey from the start of the belts and 1 ≤ B ≤ N-1 is a belt number, indicating that this monkey is standing between belts B and B+1. The monkeys need not be listed in the same order as their distance from the start of the belts.
+
+Output format
+A single line with N numbers, describing the order in which bags 1,2,…N emerge in the baggage hall.
+
+Testdata
+You may assume that 1 ≤ M ≤ 1000, 1 ≤ N ≤ 20000 and for each monkey, its distance D is is in the range [1,109]. No two monkeys are located at the same distance D.
+
+Sample Input
+5 5
+50 3
+30 1
+20 4
+40 3
+10 2
+Sample Output
+3 1 2 5 4
+Time and memory limits
+The time limit for this task is 1 second. The memory limit is 32MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 28 Oct 2011
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2011, 4 Dec 2010
+2:00 pm–5:00 pm IST
+Problem 2 : Balancing Act
+Your team is playing a chess tournament against a visiting team. Your opponents have arrived with a team of M players, numbered 1,2,…,M. You have N players, numbered 1,2,…,N from which to choose your team, where N ≥ M.
+
+Each of the M players from the visiting team must be paired up with one of your N players. The tournament rules insist that the pairings must respect the order that has been fixed for both teams. That is, when you pick players i1, i2,…,iM, to play against opponents numbered 1,2,…,M, it must be the case that i1<i2<…<iM, in terms of the order 1,2,…,N in which your players are listed.
+
+You want to ensure a good fight, so you plan to pick your team so that the teams are as evenly balanced as possible. Each player j on your team has a numerical score YS(j) that represents his or her playing ability. Likewise, each player i in the opponent team has a playing ability indicated by a numerical score OS(i). The difference in strength between a player ij from your team and his or her opponent j on the visiting team is the absolute value |YS(ij) - OS(j)|. The imbalance of a pairing is the sum of these differences across all M match-ups in the pairing. Your aim is to minimize this imbalance.
+
+For instance suppose you have six players, whose strengths are as follows.
+
+Home Team
+i	1	2	3	4	5	6
+YS(i)	2	3	4	1	5	7
+Also, suppose that the visiting team has three players, whose strengths are as follows.
+
+Visiting Team
+i	1	2	3
+OS(i)	2	9	2
+In this situation, the most balanced pairing is (1,1), (3,2) and (4,3), which yields an imbalance of |YS(1)-OS(1)|+|YS(3)-OS(2)|+|YS(4)-OS(3)|= |2-2|+|4-9|+|1-2| = 6.
+
+Your task is to read a description of the two teams and calculate the overall imbalance in the most balanced pairing.
+
+Input format
+The first line of input contains two integers N and M, N ≥ M, the number of players on the home team and the visiting team, respectively. The second line of input contains N positive integers, the strengths of the home team players in the order 1,2,…,N. The third line of input contains M integers, the strengths of the visiting team players in the order 1,2,…,M.
+
+Output format
+A single line with a single integer indicating the sum of the differences in strengths in the most balanced pairing.
+
+Testdata
+You may assume that 1 ≤ M ≤ N ≤ 2000. All players' strengths are in the range [1,2000].
+
+Sample Input
+6 3
+2 3 4 1 5 7
+2 9 2
+Sample Output
+6
+Time and memory limits
+The time limit for this task is 2 seconds. The memory limit is 64MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 28 Oct 2011
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2012, 26 Nov 2011
+2:00 pm-5:00 pm IST
+Problem 1 : Matched Brackets
+We consider sequences of opening and closing brackets with two types of brackets, () and []. A bracket sequence is well-bracketed if we can pair up each opening bracket with a matching closing bracket in the usual sense. For instance, the sequences (), [] ([]) and []([]) are well-bracketed, while (, ()], (], )( and [(]) are not well-bracketed. In the last case, each opening bracket has a matching closing bracket and vice versa, but the intervals spanned by the different types of brackets intersect each other instead of being contained one within the other.
+
+The alternating depth of a well-bracketed sequence tells us the maximum number of times we switch between the two types of brackets when we have inner matched brackets enclosed within outer matched brackets. For instance, the alternating depth of (), [[[]]] and ()[][] is 1, the alternating depth of [()] and ()([]) is 2, the alternating depth of ([()]) and [()][(([]))] is 3, and so on.
+
+Given a well-bracketed sequence, we are interested in computing three quantities.
+
+The alternating depth of the sequence.
+
+The maximum number of symbols between any pair of matched brackets of the type ( and ), including both the outer brackets.
+
+The maximum number of symbols between any pair of matched brackets of the type [ and ], including both the outer brackets.
+
+For instance, the alternating depth of (([]))[[[()]]] is 2, the maximum number of symbols between a matched pair () is 6 and the maximum number of symbols between a matched pair [] is 8.
+
+Input format
+The input consists of two lines. The first line is a single integer N, the length of the bracket sequence. Positions in the sequence are numbered 1,2,…,N. The second line is a sequence of N space-separated integers that encode the bracket expression as follows: 1 denotes an opening bracket (, 2 denotes a closing bracket ), 3 denotes an opening bracket [ and 4 denotes a closing bracket ]. Nothing other than 1, 2, 3 or 4 appears in the second line of input and the corresponding expression is guaranteed to be well-bracketed.
+
+Output format
+Your program should print 3 space-separated integers in a line, denoting the three quantities asked for in the following order: alternating depth, length of the maximum sequence between matching () brackets and length of the maximum sequence between matching [] brackets.
+
+Testdata
+You may assume that 2 ≤ N ≤ 105. In 30% of the test cases, 2 ≤ N ≤ 103.
+
+Sample Input
+14
+1 1 3 4 2 2 3 3 3 1 2 4 4 4
+Sample Output
+2 6 8
+Time and memory limits
+The time limit for this task is 1 second. The memory limit is 32MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 23 Sep 2012
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2012, 26 Nov 2011
+2:00 pm-5:00 pm IST
+Problem 2 : Round Table
+It's dinner time in Castle Camelot, and the fearsome Knights of the Round Table are clamouring for dessert. You, the chef, are in a soup. There are N knights, including King Arthur, each with a different preference for dessert, but you cannot afford to make desserts for all of them.
+
+You are given the cost of manufacturing each Knight's preferred dessert–since it is a round table, the list starts with the cost of King Arthur's dessert, and goes counter-clockwise.
+
+You decide to pick the cheapest desserts to make, such that for every pair of adjacent Knights, at least one gets his dessert. This will ensure that the Knights do not protest.
+
+What is the minimum cost of tonight's dinner, given this condition?
+
+For instance, suppose there are 5 Knights and their desserts cost 1, 2, 1, 2 and 2. In this case, the minimum cost is 4, which you can achieve by feeding the first, third and fourth (or fifth) Knights.
+
+Input format
+There are 2 lines of input. The first line contains a single integer N, the number of seats at the table. The next line contains N space separated integers, each being the cost of the dessert of a Knight, listed in counterclockwise order around the table, starting with King Arthur.
+
+Output format
+The output should be a single line containing a single integer, the minimum possible cost for you, the chef.
+
+Testdata
+Each Knight's dessert costs strictly more than 0 and strictly less than 1000. You may assume that 1 ≤ N ≤ 106. In 30% of the test cases, 1 ≤ N ≤ 103.
+
+Sample Input
+5
+1 2 1 2 2
+Sample Output
+4
+Time and memory limits
+The time limit for this task is 1 second. The memory limit is 32MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 23 Sep 2012
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2012, 26 Nov 2011
+10:00 am-1:00 pm IST
+Problem 1 : Matched Brackets
+A sequence of opening and closing brackets is well-bracketed if we can pair up each opening bracket with a matching closing bracket in the usual sense. For instance, the sequences (), (()) and ()(()) are well-bracketed, while (, ()), (()(), and )( are not well-bracketed.
+
+The nesting depth of a well-bracketed sequence tells us the maximum number of levels of inner matched brackets enclosed within outer matched brackets. For instance, the nesting depth of () and ()()() is 1, the nesting depth of (()) and ()(()) is 2, the nesting depth of ((())) is 3, and so on.
+
+Given a well-bracketed sequence, we are interested in computing the following:
+
+The nesting depth, and the first position where it occurs–this will be the position of the first opening bracket at this nesting depth, where the positions are numbered starting with 1.
+
+The maximum number of symbols between any pair of matched brackets, including both the outer brackets, and the first position where this occurs–that is, the position of the first opening bracket of this segment.
+
+
+For instance, the nesting depth of ()(())()(()())(()()) is 2 and the first position where this occurs is 4. The opening bracket at position 10 is also at nesting depth 2 but we have to report the first position where this occurs, which is 4.
+
+In this sequence, the maximum number of symbols between a pair of matched bracket is 6, starting at position 9. There is another such sequence of length 6 starting at position 15, but this is not the first such position.
+
+Input format
+The input consists of two lines. The first line is a single integer N, the length of the bracket sequence. Positions in the sequence are numbered 1,2,…,N. The second line is a sequence of N space-separated integers that encode the bracket expression as follows: 1 denotes an opening bracket ( and 2 denotes a closing bracket ). Nothing other than 1 or 2 appears in the second line of input and the corresponding expression is guaranteed to be well-bracketed.
+
+Output format
+Your program should print 4 space-separated integers in a line, denoting the four quantities asked for in the following order: nesting depth, first position that achieves the nesting depth, length of the maximum sequence between matching brackets and the first position where such a maximum length sequence occurs.
+
+Testdata
+You may assume that 2 ≤ N ≤ 105. In 30% of the test cases, 2 ≤ N ≤ 103.
+
+Sample Input
+20
+1 2 1 1 2 2 1 2 1 1 2 1 2 2 1 1 2 1 2 2
+Sample Output
+2 4 6 9
+Time and memory limits
+The time limit for this task is 1 second. The memory limit is 32MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 23 Sep 2012
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2012, 26 Nov 2011
+10:00 am-1:00 pm IST
+Problem 2 : Wormholes
+The year is 2102 and today is the day of ZCO. This year there are N contests and the starting and ending times of each contest is known to you. You have to participate in exactly one of these contests. Different contests may overlap. The duration of different contests might be different.
+
+There is only one examination centre. There is a wormhole V that transports you from your house to the examination centre and another wormhole W that transports you from the examination centre back to your house. Obviously, transportation through a wormhole does not take any time; it is instantaneous. But the wormholes can be used at only certain fixed times, and these are known to you.
+
+So, you use a V wormhole to reach the exam centre, possibly wait for some time before the next contest begins, take part in the contest, possibly wait for some more time and then use a W wormhole to return back home. If you leave through a V wormhole at time t1 and come back through a W wormhole at time t2, then the total time you have spent is (t2 - t1 + 1). Your aim is to spend as little time as possible overall while ensuring that you take part in one of the contests.
+
+You can reach the centre exactly at the starting time of the contest, if possible. And you can leave the examination centre the very second the contest ends, if possible. You can assume that you will always be able to attend at least one contest–that is, there will always be a contest such that there is a V wormhole before it and a W wormhole after it.
+
+For instance, suppose there are 3 contests with (start,end) times (15,21), (5,10), and (7,25), respectively. Suppose the V wormhole is available at times 4, 14, 25, 2 and the W wormhole is available at times 13 and 21. In this case, you can leave by the V wormhole at time 14, take part in the contest from time 15 to 21, and then use the W wormhole at time 21 to get back home. Therefore the time you have spent is (21 - 14 + 1) = 8. You can check that you cannot do better than this.
+
+Input format
+The first line contains 3 space separated integers N, X, and Y, where N is the number of contests, X is the number of time instances when wormhole V can be used and Y is the number of time instances when wormhole W can be used. The next N lines describe each contest. Each of these N lines contains two space separated integers S and E, where S is the starting time of the particular contest and E is the ending time of that contest, with S < E. The next line contains X space separated integers which are the time instances when the wormhole V can be used. The next line contains Y space separated integers which are the time instances when the wormhole W can be used.
+
+Output format
+Print a single line that contains a single integer, the minimum time needed to be spent to take part in a contest.
+
+Testdata
+All the starting and ending times of contests are distinct and no contest starts at the same time as another contest ends. The time instances when wormholes are available are all distinct, but may coincide with starting and ending times of contests. All the time instances (the contest timings and the wormhole timings) will be integers between 1 and 1000000 (inclusive).
+
+You may assume that 1 ≤ N ≤ 105, 1 ≤ X ≤ 105, and 1 ≤ Y ≤ 105.
+
+In 30% of the cases, 1 ≤ N ≤ 103, 1 ≤ X ≤ 103, and 1 ≤ Y ≤ 103.
+
+Sample Input
+3 4 2
+15 21
+5 10
+7 25
+4 14 25 2
+13 21
+Sample Output
+8
+Time and memory limits
+The time limit for this task is 1 second. The memory limit is 32MB.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 23 Sep 2012
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2013, 10 Nov 2012
+10:00 am-1:00 pm IST
+Problem 1 : Tournament
+N teams participate in a league cricket tournament on Mars, where each pair of distinct teams plays each other exactly once. Thus, there are a total of (N × (N-1))/2 matches. An expert has assigned a strength to each team, a positive integer. Strangely, the Martian crowds love one-sided matches and the advertising revenue earned from a match is the absolute value of the difference between the strengths of the two matches. Given the strengths of the N teams, find the total advertising revenue earned from all the matches.
+
+For example, suppose N is 4 and the team strengths for teams 1, 2, 3, and 4 are 3, 10, 3, and 5 respectively. Then the advertising revenues from the 6 matches are as follows:
+
+Match	Team A	Team B	Ad revenue
+1	1	2	7
+2	1	3	0
+3	1	4	2
+4	2	3	7
+5	2	4	5
+6	3	4	2
+Thus the total advertising revenue is 23.
+
+Input format
+Line 1 : A single integer, N.
+
+Line 2 : N space-separated integers, the strengths of the N teams.
+
+Output format
+A single integer, the total advertising revenue from the tournament.
+
+Sample input
+4
+3 10 3 5
+Sample output
+23
+Test data
+In all subtasks, the strength of each team is an integer between 1 and 1,000 inclusive.
+
+Subtask 1 (30 marks) : 2 ≤ N ≤ 1,000.
+
+Subtask 2 (70 marks) : 2 ≤ N ≤ 200,000.
+
+Limits
+Time limit : 3s
+
+Memory limit: 64 MB
+
+Note
+The answer might not fit in a variable of type int. We recommend that type long long be used for computing all advertising revenues. If you use printf and scanf, you can use %lld for long long.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 24 Nov 2013
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2013, 10 Nov 2012
+10:00 am-1:00 pm IST
+Problem 2: Little Red Riding Hood
+Little Red Riding Hood is carrying a basket with berries through the forest to her grandmother's house. The forest is arranged in the form of a square N × N grid of cells. The top left corner cell, where Little Red Riding Hood starts her journey, is numbered (1,1) and the bottom right corner cell, where her grandmother lives, is numbered (N,N). In each step, she can move either one position right or one position down.
+
+The forest is full of dangerous wolves and she is looking for a safe path to reach her destination. Little Red Riding Hood's fairy godmother has placed some special anti-wolf magical charms in some of the cells in the grid. Each charm has a strength. If the charm in cell (i,j) has strength k then its zone of influence is all the cells within k steps of (i,j); that is, all cells (i',j') such that |i - i'| + |j - j'| ≤ k. A cell within the zone of influence of a charm is safe from wolves. A safe path from (1,1) to (N,N) is one in which every cell along the path is safe.
+
+Little Red Riding Hood is carrying a basket with berries. In each cell, she drops some berries while pushing her way through the thick forest. However, sometimes she is also able to pick up fresh berries. Each cell is labelled with an integer that indicates the net change in the number of berries in her basket on passing through the cell; that is, the number of berries she picks up in that cell minus the number of berries she drops. You can assume that there are enough berries in her basket to start with so that the basket never becomes empty.
+
+Little Red Riding Hood knows the positions and strengths of all the magic charms and is looking for a safe path along which the number of berries she has in the basket when she reaches her grandmother's house is maximized.
+
+As an example consider the following grid:
+
+ 3  3  2  4  3 
+ 2  1 -1 -2  2  
+-1  2  4  3 -3  
+-2  2  3  2  1  
+ 3 -1  2 -1  2  
+Suppose there are 3 magic charms, at position (1,2) with strength 2, at position (4,5) with strength 2 and one at position (4,2) with strength 1. The positions within the zone of influence of these three charms are indicated in the three grids below using X's.
+
+X  X  X  X  .         .  .  .  .  .         .  .  .  .  .
+X  X  X  .  .         .  .  .  .  X         .  .  .  .  .
+.  X  .  .  .         .  .  .  X  X         .  X  .  .  .
+.  .  .  .  .         .  .  X  X  X         X  X  X  .  .
+.  .  .  .  .         .  .  .  X  X         .  X  .  .  .
+Putting these together, the cells that are under the zone of influence of at least one charm are marked with X below.
+
+X  X  X  X  .
+X  X  X  .  X
+.  X  .  X  X
+X  X  X  X  X
+.  X  .  X  X
+Here are two examples of safe paths in this grid, marked using Y's.
+
+Y  Y  X  X  .          Y  X  X  X  .
+X  Y  X  .  X          Y  Y  X  .  X
+.  Y  .  X  X          .  Y  .  X  X
+X  Y  Y  Y  Y          X  Y  Y  Y  X
+.  X  .  X  Y          .  X  .  Y  Y
+Along the first path, she accumulates 19 berries while on the second path she collects 16 berries. You can verify that among all safe paths, the maximum number of berries she can collect is 19.
+
+Your task is to help Little Red Riding Hood find out if there is at least one safe path and, if so, compute the maximum number of berries she can collect among all safe paths (which may be a negative number, in which case it is the minimum number of berries she will lose among all safe paths).
+
+Input format
+Line 1: Two space separated integers N and M, giving the dimension of the grid and the number of magic charms, respectively
+
+Lines 2 to N+1: These N lines desribe the grid. Line i+1 contains N space separated integers, describing the net change in berries in the N cells along row i of the grid.
+
+Lines N+2 to N+M+1: These M lines describe the magic charms. Each of these lines has 3 integers: the first two integers describe the position of the charm in the grid and the third integer describes its strength.
+
+Output format
+The first line of output must either consist of the word YES, if there are safe paths, or the word NO, if there are no safe paths. If the output on the first line is YES then the second line should contain a single integer giving the maximum number of berries Little Red Riding Hood can collect among all safe paths.
+
+Sample Input
+5 3
+3 3 2 4 3 
+2 1 -1 -2 2  
+-1 2 4 3 -3  
+-2 2 3 2 1  
+3 -1 2 -1 2  
+1 2 2
+4 5 2
+4 2 1
+Sample Output
+YES
+19
+Test data
+In all subtasks, you may assume that 2 ≤ N ≤ 500. Each value on the grid is guaranteed to have absolute value not more than 1000.
+
+Let K denote the maximum strength among all the magic charms.
+
+Subtask 1 (30 marks) : 1 ≤ M ≤ 10, 1 ≤ K ≤ 1,000.
+
+Subtask 2 (70 marks) : 1 ≤ M ≤ 10,000, 1 ≤ K ≤ 10.
+
+Limits
+Time limit : 3s
+
+Memory limit: 128 MB
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 23 Sep 2012
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2013, 10 Nov 2012
+2:00 pm-5:00 pm IST
+Problem 1: Chewing
+Hobbes has challenged Calvin to display his chewing skills and chew two different types of Chewing Magazine's Diabolic Jawlockers chewing gum at the same time. Being a generous sort of tiger, Hobbes allows Calvin to pick the two types of gum he will chew.
+
+Each type of chewing gum has a hardness quotient, given by a non-negative integer. If Calvin chews two pieces of gum at the same time, the total hardness quotient is the sum of the individual hardness quotients of the two pieces of gum.
+
+Calvin knows that he cannot chew any gum combination whose hardness quotient is K or more. He is given a list with the hardness quotient of each type of gum in the Diabolic Jawlockers collection. How many different pairs of chewing gum can Calvin choose from so that the total hardness quotient remains strictly below his hardness limit K?
+
+For instance, suppose there are 7 types of chewing gum as follows:
+
+ Chewing gum type 	 1 	 2 	 3 	 4 	 5 	 6 	 7 
+ Hardness quotient 	 10 	 1 	 3 	 1 	 5 	 5 	 0 
+If Calvin's hardness limit is 4, there are 4 possible pairs he can choose: type 2 and 7 (1+0 < 4), type 3 and 7 (3+0 < 4), type 2 and 4 (1+1 < 4) and type 4 and 7 (1+0 < 4).
+
+Input format
+Line 1 : Two space separated integers N and K, where N is the number of different types of chewing gum and K is Calvin's hardness limit.
+
+Line 2: N space separated non-negative integers, which are the hardness quotients of each of the N types of chewing gum.
+
+Output format
+The output consists of a single non-negative integer, the number of pairs of chewing gum with total hardness quotient strictly less than K.
+
+Sample Input
+7 4
+10 1 3 1 5 5 0
+Sample Output
+4
+Test data
+In all subtasks, you may assume that all the hardness quotients as well as the hardness limit K are between 0 and 1,000,000, inclusive.
+
+Subtask 1 (30 marks) : 2 ≤ N ≤ 2,000.
+
+Subtask 2 (70 marks) : 2 ≤ N ≤ 100,000.
+
+Limits
+Time limit : 3s
+
+Memory limit: 64 MB
+
+Note
+The answer might not fit in a variable of type int. We recommend that type long long be used for computing the answer. If you use printf and scanf, you can use %lld for long long.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 23 Sep 2012
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2013, 10 Nov 2012
+2:00 pm-5:00 pm IST
+Problem 2: Save Spaceman Spiff
+Spaceman Spiff has crash landed on Planet Quorg. He has to reach his ship quickly. But the evil Yukbarfs have stolen many Death Ray Blasters and have placed them along the way. You'll have to help him out!
+
+Spaceman Spiff is initially at the top left corner (1,1) of a rectangular N × M grid . He needs to reach the bottom right corner (N,M). He can only move down or right. He moves at the speed of 1 cell per second. He has to move every second—that is, he cannot stop and wait at any cell.
+
+There are K special cells that contain the Death Ray Blasters planted by the Yukbarfs. Each Blaster has a starting time t and a frequency f. It first fires at time t seconds, followed by another round at time t+f seconds, then at time t+2f seconds …. When a Blaster fires, it simultaneously emits four pulses, one in each of the four directions: up, down, left and right. The pulses travel at 1 cell per second.
+
+Suppose a blaster is located at (x,y) with starting time t and frequency f. At time t seconds, it shoots its first set of pulses. The pulse travelling upwards will be at the cell (x,y-s) at time t+s seconds. At this time, the pulse travelling left will be at cell (x-s,y), the pulse travelling right will be at cell (x+s,y) and the pulse travelling down will be at cell (x,y+s). It will fire next at time t+f seconds. If a pulse crosses an edge of the grid, it disappears. Pulses do not affect each other if they meet. They continue along their original path. At any time, if Spaceman Spiff and a pulse are in the same cell, he dies. That is the only way pulses interact with Spaceman Spiff. Given these, you should find the least time (in seconds) in which Spaceman Spiff can reach his ship safely.
+
+As an example consider a 4×4 grid that has only one Blaster, at (3,2), with starting time 1 and frequency 3. In the grids below, S denotes Spaceman Spiff, B denotes the blaster and P denotes a pulse. The sequence of grids describes a successful attempt to reach his ship that takes 6 seconds.
+
+   t=0                t=1                t=2                t=3  
+S  .  .  .         .  S  .  .         .  .  S  .         .  P  .  S
+.  .  .  .         .  .  .  .         .  P  .  .         .  .  .  .
+.  B  .  .         .  P  .  .         P  B  P  .         .  B  .  P
+.  .  .  .         .  .  .  .         .  P  .  .         .  .  .  .
+   t=4                t=5                t=6
+.  .  .  .         .  .  .  .         .  P  .  .
+.  .  .  S         .  P  .  .         .  .  .  .
+.  P  .  .         P  B  P  S         .  B  .  P
+.  .  .  .         .  P  .  .         .  .  .  S
+Input format
+Line 1: Three space separated integers N, M and K, describing the number of rows and columns in the grid and the number of Blasters, respectively.
+
+Lines 2 to K+1: These lines describe the K blasters. Each line has four space separated integers. The first two integers on the line denote the row and column where the Blaster is located, the third integer is its starting time, and the fourth integer is its frequency.
+
+Output format
+The first line of output must either consist of the word YES, if Spaceman Spiff can reach his ship safely, or the word NO, if he cannot do so. If the output on the first line is YES then the second line should contain a single integer giving the least time, in seconds, that it takes him to reach his ship safely.
+
+Sample Input 1
+4 4 1
+3 2 1 3
+Sample Output 1
+YES
+6
+Sample Input 2
+5 5 2
+5 1 1 2
+4 4 1 2
+Sample Output 2
+YES
+8
+Test data
+In all subtasks, you may assume that:
+
+2 ≤ N,M ≤ 2500.
+
+All the frequencies are guaranteed to be integers between 1 and 3000, inclusive.
+
+All the starting times are guaranteed to be integers between 0 and 3000, inclusive.
+
+All the coordinates of the Blasters are guaranteed to be valid cells in the N×M grid. No two Blasters will be on the same cell.
+
+Subtask 1 (30 marks) : K = 1.
+
+Subtask 2 (70 marks) : 1 ≤ K ≤ 2500.
+
+Limits
+Time limit : 3s
+
+Memory limit: 128 MB
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 23 Sep 2012
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2014, 30 Nov 2013
+10:00 am-1:00 pm IST
+Problem 1 : Video fGame
+You are playing a video game in which several stacks of boxes are lined up on the floor, with a crane on top to rearrange the boxes, as shown in the picture below.
+
+
+The crane supports the following commands:
+
+Move one position left (does nothing if already at the leftmost position)
+
+Move one position right (does nothing if already at the rightmost position)
+
+Pick up a box from the current stack (does nothing if the crane already has a box)
+
+Drop a box on the current stack (does nothing if the crane doesn't already have a box)
+
+Further, there is a limit H on the number of boxes on each stack. If a 'drop' command would result in a stack having more than H boxes, the crane ignores this drop command. If the current stack has no boxes, a 'pick up' command is ignored.
+
+You are given the initial number of boxes in each stack and the sequence of operations performed by the crane. You have to compute the final number of boxes in each stack.
+
+For example, suppose the initial configuration of the game is as shown in the figure above, with 7 stacks and H=4. Then, after the following sequence of instructions,
+
+Pick up box
+Move right
+Move right
+Move right
+Move right
+Drop box
+Move left
+Pick up box
+Move left
+Drop box
+The number of boxes in each stack from left to right would be 2,1,3,1,4,0,1.
+
+Input format
+Line 1 : The width of the game (the number of stacks of boxes), N, followed by the max height H of each stack.
+
+Line 2 : N integers, the initial number of boxes in each stack, from left to right. Each number is ≤ H.
+
+Line 3 : A sequence of integers, each encoding a commmand to the crane.
+
+The commands are encoded as follows:
+
+1 : Move left
+2 : Move right
+3 : Pick up box
+4 : Drop box
+0 : Quit
+
+The command Quit (0) appears exactly once, and is the last command.
+
+The initial position of the crane is above the leftmost stack, with the crane not holding any box.
+Output format
+A single line with N integers, the number of boxes in each stack, from left to right.
+
+Sample input 1
+>
+7 4
+3 1 2 1 4 0 1
+3 2 2 2 2 4 1 3 1 4 0
+Sample output 1
+>
+2 1 3 1 4 0 1
+Sample input 2
+>
+3 5
+2 5 2
+3 2 4 2 2 2 1 4 1 1 1 1 0
+Sample output 2
+>
+1 5 2 
+Test data
+There is only one subtask worth 100 marks. In all inputs:
+
+The number of commands is between 1 and 105, inclusive.
+1 ≤ N ≤ 105
+1 ≤ H ≤ 108.
+Live evaluation data
+There are 18 test inputs on the server during the exam.
+
+Limits
+Time limit : 1s
+
+Memory limit: 32 MB
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 05 Nov 2014
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2014, 30 Nov 2013
+10:00 am-1:00 pm IST
+Problem 2: SUPW
+In ICO School, all students have to participate regularly in SUPW. There is a different SUPW activity each day, and each activity has its own duration. The SUPW schedule for the next term has been announced, including information about the number of minutes taken by each activity.
+
+Nikhil has been designated SUPW coordinator. His task is to assign SUPW duties to students, including himself. The school's rules say that no student can go three days in a row without any SUPW duty.
+
+Nikhil wants to find an assignment of SUPW duty for himself that minimizes the number of minutes he spends overall on SUPW.
+
+Input format
+Line 1: A single integer N, the number of days in the future for which SUPW data is available.
+
+Line 2: N non-negative integers, where the integer in position i represents the number of minutes required for SUPW work on day i.
+
+Output format
+The output consists of a single non-negative integer, the minimum number of minutes that Nikhil needs to spend on SUPW duties this term.
+
+Sample Input 1
+10
+3 2 1 1 2 3 1 3 2 1
+Sample Output 1
+4
+
+(Explanation: 1+1+1+1)
+Sample Input 2
+8
+3 2 3 2 3 5 1 3
+Sample Output 2
+5
+
+(Explanation: 2+2+1)
+Test data
+There is only one subtask worth 100 marks. In all inputs:
+
+1 ≤ N ≤ 2×105
+
+The number of minutes of SUPW each day is between 0 and 104, inclusive.
+Live evaluation data
+There are 12 test inputs on the server during the exam.
+
+Limits
+Time limit : 1s
+
+Memory limit: 32 MB
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 05 Nov 2014
+
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2014, 30 Nov 2013
+2:00 pm-5:00 pm IST
+Problem 1: Smart Phone
+You are developing a smartphone app. You have a list of potential customers for your app. Each customer has a budget and will buy the app at your declared price if and only if the price is less than or equal to the customer's budget.
+
+You want to fix a price so that the revenue you earn from the app is maximized. Find this maximum possible revenue.
+
+For instance, suppose you have 4 potential customers and their budgets are 30, 20, 53 and 14. In this case, the maximum revenue you can get is 60.
+
+Input format
+Line 1 : N, the total number of potential customers.
+
+Lines 2 to N+1: Each line has the budget of a potential customer.
+
+Output format
+The output consists of a single integer, the maximum possible revenue you can earn from selling your app.
+
+Sample Input 1
+4
+30
+20
+53
+14
+Sample Output 1
+60
+Sample Input 2
+5
+40
+3
+65
+33
+21
+Sample Output 2
+99
+Test data
+Each customers' budget is between 1 and 108, inclusive.
+
+Subtask 1 (30 marks) : 1 ≤ N ≤ 5000.
+
+Subtask 2 (70 marks) : 1 ≤ N ≤ 5×105.
+
+Live evaluation data
+There are 15 test inputs on the server during the exam. The grouping into subtasks is as follows.
+
+Subtask 1: Test inputs 0,…,5
+
+Subtask 2: Test inputs 6,…,14
+
+Limits
+Time limit : 1s
+
+Memory limit: 32 MB
+
+Note
+The answer might not fit in a variable of type int. We recommend that you use variables of type long long to read the input and compute the answer. If you use printf and scanf, you can use %lld for long long.
+
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 05 Nov 2014
+
+
+
+
+
+
+
+HOME
+ACTIVITIES
+OLYMPIAD
+MEMBERS
+ABOUT
+
+Related:
+Overview
+Current
+Study Material
+Online Judge
+Archives
+
+
+
+Zonal Computing Olympiad 2014, 30 Nov 2013
+2:00 pm-5:00 pm IST
+Problem 2: IPL
+In IPL 2025, the amount that each player is paid varies from match to match. The match fee depends on the quality of opposition, the venue etc.
+
+The match fees for each match in the new season have been announced in advance. Each team has to enforce a mandatory rotation policy so that no player ever plays three matches in a row during the season.
+
+Nikhil is the captain and chooses the team for each match. He wants to allocate a playing schedule for himself to maximize his earnings through match fees during the season.
+
+Input format
+Line 1: A single integer N, the number of games in the IPL season.
+
+Line 2: N non-negative integers, where the integer in position i represents the fee for match i.
+
+Output format
+The output consists of a single non-negative integer, the maximum amount of money that Nikhil can earn during this IPL season.
+
+Sample Input 1
+5 
+10 3 5 7 3 
+Sample Output 1
+23
+
+(Explanation: 10+3+7+3)
+Sample Input 2
+8
+3 2 3 2 3 5 1 3
+Sample Output 2
+17
+
+(Explanation: 3+3+3+5+3)
+Test data
+There is only one subtask worth 100 marks. In all inputs:
+
+1 ≤ N ≤ 2×105
+
+The fee for each match is between 0 and 104, inclusive.
+Live evaluation data
+There are 12 test inputs on the server during the exam.
+
+Limits
+Time limit : 1s
+
+Memory limit: 32 MB
+
+ProductsTerms and ConditionsPrivacy PolicyRefundsContact Us
+
+
+Copyright (c) IARCS 2003-2025;   Last Updated: 05 Nov 2014
+
+
+
+
+
+
+
+
+
+ZCO 2015, Morning Session
+Problem 1 Break Up
+A sequence of positive integers is a palindrome if it reads the same in both directions. The sequences
+23, 45, 23 and 23, 45, 56, 23, 23, 56, 45, 23 are examples of palindromes. The sequence 23, 45, 56 is not
+a palindrome. The sequence 23, 32 is not a palindrome either. A sequence of length 1 is always a
+palindrome.
+A given sequence of integers can be broken up into parts such that each of them is a palindrome.
+Consider the sequence 34, 45, 34, 56, 34. This can be broken up into 3 palindrome sequences with
+34, 45, 34 constituting the first, 56 constituting the second and 34 constituting the third. It can also
+be broken in 5 palindrome sequences each containing a single number. Thus, there may be many
+different ways to break up a given sequence into palindrome sequences. We want to determine the
+smallest number C such that the given sequence can be broken up into C palindrome sequences.
+Observe that for any palindrome sequence the value of C is 1. For the sequence 34, 45, 34, 56, 34
+the answer is 3. Your aim is to write a program that computes this number for any given sequence.
+Input format
+• The first line contains N the number of values in the sequence.
+• This is followed by a line containing N positive integers separated by space giving the values
+of the sequence.
+Output format
+Output a single integer giving the smalllest number C so that the given sequence can broken up
+into C palindrome sequences.
+Test data
+You may assume that all integers in the input are in the range 1 to 108
+inclusive.
+Subtask 1 (100 Marks) 1 ≤ N ≤ 300.
+Sample input
+5
+34 45 34 56 34
+Sample output
+3
+Limits
+• Memory limit : 256MB
+• Time limit : 2s
+1
+ZCO 2015, Morning Session
+Problem 2 Variation
+We say that two integers x and y have a variation of at least K, if |x − y| ≥ K (the absolute value
+of their difference is at least K). Given a sequence of N integers a1, a2, . . . , aN and K, the total
+variation count is the number of pairs of elements in the sequence with variation at least K, i.e. it
+is the size of the set of pairs
+{(i, j) | 1 ≤ i < j ≤ N and |ai − aj | ≥ K}
+For example if K = 1 and the sequence is 3, 2, 4 the answer is 3. If K = 1 and the sequence is
+3, 1, 3 then the answer is 2.
+Your task is to write a program that takes a sequence and the value K as input and computes
+the total variation count.
+Input format
+• The first line contains two positive integers N and K, separated by a space.
+• This is followed by a line containing N integers separated by space giving the values of the
+sequence.
+Output format
+A single integer in a single line giving the total variation count.
+Test data
+You may assume that all integers in the input are in the range 0 to 108
+inclusive.
+Subtask 1 (40 Marks) 1 ≤ N ≤ 4000, 1 ≤ K ≤ 108
+.
+Subtask 2 (60 Marks) 1 ≤ N ≤ 65000, 1 ≤ K ≤ 108
+.
+Sample input
+3 1
+3 1 3
+Sample output
+2
+Limits
+• Memory limit : 256MB
+• Time limit : 2s
+1
+
+
+
+
+
+
+ZCO 2015, Afternoon Session
+Problem 1 Covering
+An interval is a pair of positive integers [a, b] with a ≤ b. It is meant to denote the set of integers
+that lie between the values a and b. For example [3, 5] denotes the set {3, 4, 5} while the interval
+[3, 3] denotes the set {3}.
+We say that an interval [a, b] is covered by an integer i, if i belongs to the set defined by [a, b].
+For example interval [3, 5] is covered by 3 and so is the interval [3, 3].
+Given a set of intervals I, and a set of integers S we say that I is covered by S if for each
+interval [a, b] in I there is an integer i in S such that [a, b] is covered by i. For example, the set
+{[3, 5], [3, 3]} is covered by the set {3}. The set of intervals {[6, 9], [3, 5], [4, 8]} is covered by the set
+{4, 5, 8}. It is also covered by the set {4, 7}.
+We would like to compute, for any set of intervals I, the size of the smallest set S that covers
+it. You can check that for the set of intervals {[6, 9], [3, 5], [4, 8]} the answer is 2 while for the set
+of intervals {[3, 5], [3, 3]} the answer is 1.
+Your program should take the set of intervals as input and output the size of the smallest set
+that covers it as the answer.
+Input format
+• The first line contains a single integer N, giving the number of intervals in the input.
+• This is followed by N lines, each containing two integers separated by a space describing an
+interval, with the first integer guaranteed to be less than or equal to the second integer.
+Output format
+Output a single integer giving the size of the smallest set of integers that covers the given set of
+intervals.
+Test data
+You may assume that all integers in the input are in the range 1 to 108
+inclusive.
+Subtask 1 (100 Marks) 1 ≤ N ≤ 5000.
+Sample input 1
+2
+3 5
+3 3
+Sample output 1
+1
+1
+Sample input 2
+3
+6 9
+3 5
+4 8
+Sample output 2
+2
+Limits
+• Memory limit : 256MB
+• Time limit : 2s
+2
+ZCO 2015, Afternoon Session
+Problem 2 Rectangle
+We have a rectangular region that is 100000 units along the X-axis and 500 units along the Y -axis.
+We assume that the origin (0, 0) is at the bottom-left corner of this region, so that the top-left
+corner is at (0, 500), the bottom-right at (100000, 0) and the top-right corner at (100000, 500). We
+are also given the coordinates of a set of N points inside this region. The points have only integer
+coordinates and do not appear along the X-axis or Y -axis.
+We would like to draw a rectangle, with its base on the X-axis, of maximum area within the
+region such that it does not contain any of the N points in its interior. More specifically, the points
+may appear on the boundary but cannot be properly inside the rectangle.
+For example, if there are 5 points: (1, 4),(2, 3),(3, 2),(5, 1) and (5, 2). Then the rectangle whose
+bottom-left and top-right corners are given by (0, 0) and (2, 3) is a possibility and its area is 6.
+Another possibility is the rectangle with bottom-left and top-right corners at (3, 0) and (5, 500)
+with area 1000. The rectangle with bottom-left at (2, 3) and top-right at (100000, 500) is not valid
+since its base does not lie on the X-axis. The largest rectangle that meets the requirements in
+this case is the one with its bottom-left corner at (5, 0) and top-right at (100000, 500) with area
+49997500.
+Your program should take a description of the N points and output the size of the maximum
+rectangle satisfying the above property that can be drawn within the 100000 × 500 region.
+Input format
+• The first line contains a single integer N, giving the number of points marked in the region.
+• This is followed by N lines, each containing two integers separated by a space describing the
+coordinates of one point.
+Output format
+Output a single integer giving the area of the largest rectangle that may be drawn with its base on
+the X-axis and which does not contain any of the given N points in its interior.
+Test data
+In both subtasks, the X-coordinate of each of the N points is in the range 1 to 99999 inclusive,
+and the Y -coordinate of each of the N points is in the range 1 to 499 inclusive.
+Subtask 1 (40 Marks) 1 ≤ N ≤ 5000.
+Subtask 2 (60 Marks) 1 ≤ N ≤ 100000.
+Sample input
+5
+1 4
+2 3
+1
+3 2
+5 1
+5 2
+Sample output
+49997500
+Limits
+• Memory limit : 256MB
+• Time limit : 2s
+2

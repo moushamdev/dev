@@ -1,0 +1,5 @@
+1. While using -=, make sure if needed to sue max(var, 0) or whatever lower_lim be
+
+2. FUNCTION                COMPARISON LOGIC                LAMBDA SIGNATURE
+   std::lower_bound        element < value                 comp(Element, Value)
+   std::upper_bound        value < element                 comp(Value, Element)
