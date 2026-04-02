@@ -223,101 +223,92 @@ https://cses.fi/problemset/task/2431/SIMULATION (6)
 
 
 
-
+SIMULATION
 
 Speeding Ticket — interval simulation + scanning; careful merging of ranges.
-
 Block Game — constructive simulation with counting / greedy placement.
-
 Shell Game — simulate possible states for uncertain start; small-case enumeration.
-
 The Bovine Shuffle — inverse permutation / simulation of repeated shuffles.
-
 Measuring Traffic — piecewise-constant interval merging and min/max tracking.
-
 Stuck in a Rut — 2D movement simulation + collision resolution (geometry+simulation).
+
+
+
 
 BASIC COMPLETE SEARCH (7)
 
 Milk Pails — bounded search over combinations; pruning on small caps.
-
 Cow Gymnastics — pairwise ordering consistency (order checks / counting).
-
 Bovine Genomics — string-window comparison; pattern elimination via sets.
-
 Triangles — O(N²) geometric search with axis-parallel constraints.
-
 Why Did the Cow Cross the Road II — crossing pairs / counting with index tracking.
-
 Load Balancing — split-point brute force with prefix/suffix precomputation.
-
 Cowntact Tracing — simulate infection propagation; iterate K and patient-zero candidates.
+Bovine Genomics (Silver)
+
+
+
 
 COMPLETE SEARCH + RECURSION (5)
 
 Air Cownditioning II — recursion/DP over small N + interval covering (starred).
-
 Printing Sequences — recursion/constructive on limited PRINT usage; pattern decomposition.
-
 Three Logos (Codeforces) — recursive / brute-force geometry / partitioning idea (starred).
-
 REP/PRINT style sequence problems (from list) — practice nested repetition decomposition (printing sequences family).
+
+
+
 
 SORTING & ORDERING (3)
 
 Why Did the Cow Cross the Road III — queue/scheduling reasoning; ordering and wait-time computation.
-
 Out of Place — minimal-change sorting trick / inversion count mindset.
-
 Kayaking (CF 863B) — greedy pairing after sorting.
+
+
+
 
 SETS & MAPS (4)
 
 Where Am I — shortest unique prefix detection with hash/set or trie.
-
 Don't Be Last! — frequency map plus tie rules; careful edge cases.
-
 Cities and States — pair counting with hashing of prefixes (stretch into Silver thought).
-
 G1-style associative array / frequency tasks (from list) — associative-array style mapping practice.
+
+
+
 
 CASEWORK (3)
 
 (USACO) casework problems — e.g., problem 915 — careful splitting into disjoint cases; exhaustive logic.
-
 (USACO) problem 1035 style — case partitioning with small constraints.
-
 (USACO) problem 1515 / 1275 family — multi-branch condition handling.
+
+
+
 
 GREEDY (3)
 
 Greedy scheduling / selection problems — e.g., cpID 1012 — prove-local optimality patterns.
-
 Photoshoot — constructive greedy placement with reasoning (starred).
-
 Race — greedy + math/ordering (harder greedy, push toward Silver).
+
+
+
 
 GRAPHS (2)
 
 Milk Factory — reachability on directed tree-like graph; find universal sink.
-
 (USACO) problem 916 family — small graph modeling and traversal.
-
 RECTANGLE / GEOMETRY (1 heavy)
-
 Blocked Billboard 2 — rectangle overlap casework; coordinate geometry edge cases (starred).
 
 
 
 
-
-ad hoc
-
+AD HOC
 
 cpid=1204
-
 cpid=892
-
 cpid=809
-
 CF 1873G

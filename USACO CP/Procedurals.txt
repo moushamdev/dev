@@ -10,3 +10,15 @@
 
 2. Position comparison (Lets say there are K ranking lists): -> (e.g. "CowGymnastics" in Bronze Basic Complete Search)
       Create pos[k][elt] = ind i.e. for k <= K, the index of elt in the kth ranking list ind = pos[k][elt]
+
+3. Interval crossing:
+      For a cow c:
+         c1 = first occurrence index
+         c2 = second occurrence index
+      For another cow x:
+         x1 = first occurrence
+         x2 = second occurrence
+      They cross iff:
+         c1 < x1 < c2 < x2     OR     x1 < c1 < x2 < c2
+      First time: Make it active, store index
+      Second time: Now interval [c1, c2] is complete, for every other cow x: If x is active -> we have seen x1 but not x2, and x1 > c1 means x started inside c => crossing then mark c inactive
