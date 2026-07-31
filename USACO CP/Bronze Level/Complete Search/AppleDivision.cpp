@@ -11,6 +11,9 @@ int main()
     int num; // Number of apples
     cin >> num;
 
+
+
+
     vector<int> weights(num);
     for (int& elt : weights)
         cin >> elt;
@@ -20,7 +23,7 @@ int main()
     for (int mask = 0; mask < (1 << num); mask++)
     {
         long long sum1 = 0;
-        long long sum2 = 0;
+        long long  sum2 = 0;
 
         for (int i = 0; i < num; i++)
         {
@@ -34,3 +37,4 @@ int main()
 
     cout << ans << '\n';
 }
+ 

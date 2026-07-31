@@ -5,7 +5,8 @@ using namespace std;
 
 #define solution_EventBasedChronologicalSimulation
 
-// DOUBT
+// DOUBT -> WON'T WORK AS WE ARE CHECKING IT IN FIXED NO. OF PASSES BUT THE CASCADING CHAIN CAN BE LONGER EFFECTIVELY MEANIGN WE NEED TO CHRONOLOGICALLY SORT THE EVENTS AND CHECK WHICH EVENTS ARE VIABLE WHICH NOT, AND THAT IS WHAT WE DO IN NEXT APPROACH
+/*
 #ifdef solutionMathematicalSimulation
 
 #define MAXN 50
@@ -91,6 +92,7 @@ int main()
 }
 
 #endif
+*/
 
 #ifdef solution_EventBasedChronologicalSimulation
 

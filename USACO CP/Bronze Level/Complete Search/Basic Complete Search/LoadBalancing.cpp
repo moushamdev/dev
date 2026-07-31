@@ -8,21 +8,42 @@ int main()
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    // freopen("balancing.in", "r", stdin);
-    // freopen("balancing.out", "r", stdout);
+    freopen("balancing.in", "r", stdin);
+    freopen("balancing.out", "w", stdout);
 
     int N, B;
     cin >> N >> B;
 
-    vector<int> pos_x(N), pos_y(N);
     vector<pair<int, int>> pos(N);
     for (int i = 0; i < N; i++)
-    {
-        cin >> pos_x[i] >> pos_y[i];
-        pos[i] = {pos_x[i], pos_y[i]};
-    }
-    sort(pos_x.begin(), pos_x.end());
-    sort(pos_y.begin(), pos_y.end());
+        cin >> pos[i].first >> pos[i].second;
 
+    int ans = INT_MAX;
+    for (int i = 0; i < N; i++)
+    {
+        int x_line = pos[i].first + 1;
+
+        for (int j = 0; j < N; j++)
+        {
+            int y_line = pos[j].second + 1;
+
+            int first_quad = 0, second_quad = 0, third_quad = 0, fourth_quad = 0;
+            for (int c = 0; c < N; c++)
+                if (pos[c].first < x_line)
+                    if (pos[c].second < y_line)
+                        third_quad++;
+                    else
+                        second_quad++;
+                else
+                    if (pos[c].second < y_line)
+                        fourth_quad++;
+                    else
+                        first_quad++;
+
+            ans = min(ans, max({first_quad, second_quad, third_quad, fourth_quad}));
+        }
+    }
+
+    cout << ans << '\n';
     return 0;
 }

@@ -1,5 +1,152 @@
+C++ LANGUAGE CHECKLIST
+
+1. FUNCTION                COMPARISON LOGIC                LAMBDA SIGNATURE
+
+* std::lower_bound        element < value                 comp(Element, Value)
+* std::upper_bound        value < element                 comp(Value, Element)
+
+2. std::sort needs strict weak ordering i.e. if 2 elements are identical, the comparator must return false
+
+3. For passing more than 2 variables into std::max use std::initializer_list i.e. make it max({a, b, c, d}) i.e. use curly braces
+
+4. bool seen[64] = {false}; // sets all elements to false
+
+5. We can't do cin >> std::Bit_reference (as in vector<bool> operator[])
+
+6. For vector<bool> used with cin, use standard loop not range based
+
+7. vector<bool> has std::Bit_reference so dont use bool& st : vec to iterate and auto& st : vec as it returns proxy object nd cant bind to non const lvalue reference (it is like saying auto &x = 5; or auto &y = string("HI"); those won't work either), so best to iterate normally
+   NOTE: if input is like 1101010 then cin >> vec[i] doesnt work for vector<bool> as it requires space separated booleans, so take input in string and iterate characters of string to give the vec[i] its value
+
+8. Don't use make_tuple or anything for custom structs, use brace initialization
+
+9. Say we need only types with values 1, 2, 3 don't make enum as its underlying type is same, so takes same space exactly, use unint8_t or something
+    unint8_t is alias for char itself, so while using in cout, it will print as char unless we do
+    +var_name or static_cast<int>(var_name)
+    best to use int simply, it avoids issues like reading char etc
+
+10. Can't assign iterator like vec.begin() or vec.begin() + k, which is also an iterator despite k being an int, to an int
+    but obv can add int or size_t to an iterator to roam across in memory
+
+11. Don't take risks on operator precedence simply use brackets
+    e.g. == has higher precdence than &
+
+12. Can't use () for array, use {}
+
+13. Note that "do" is a reserved keyword in C++
+
+14. You can safely use the standard std::sqrt() function for integers up to 1e14 without worrying about floating-point precision issues.
+    sqrtl can give till 1e18 (uses long double)
+
+15. C style arrays decompose to pointers so inside function do int arr[], int size or int *arr, int size
+    And inside th function arr[i] decomposes to object reference.
+
+16. std::begin and std::end do work on C-style array but raw array only not when passed as pointer in a function
+
+17. "not" is a reserved keyword in c++
+
+18. When using next_permutation, always sort array first to make sure it goes through all possible permutations
+
+19. Define < operator so std::sort and std::next_permutation work seamlessly
+
+20. Place a dummy empty statement ; right after the label: if there is no other statement
+
+21. While using *iterator make sure to first check iterator != vec.end() or so, even in CP often times its required (CHECK INTRODUCTION TO SORTING: ANGRY COWS FOR EXAMPLE)
+
+22. Doing iterator-- when iterator == vec.begin() is undefined behavior in C++.
+
+23. std::hash<int> x returns x itself and exists mostly cause when we do typenme T (i.e. templated function hash shoudn't crash)
+    But say for string, it uses real mathematical hashing algorithm (like MurmurHash3)
+
+24. Upto 1e6 integers is fine to store (20-30 MB)
+
+25. string_view to string is not implicit in C++ so you must make sure to use correct function parameter types
+    (string_view s better than const string_view &s as strin_view unlike string is a tinywrapper conataining pointer to character data and size, so makign reference forces CPU to create a pointer to string_view struct requiring an extra memory lookup)
+    (unordered_map<string_view, int, stringHash> is perfect valid i.e. can use string_view)
+
+26. Note that map remebers only 1 unique key
+
+27. Multimap doesnt have operator[], need to use insert or emplace
+
+28. Lookups using [] is not valid in const unordered_map as [] creates element... Use at() instead or remove const
+
+29. The standard library requires custom hash structs to have a const member function so that internal hash table operations can call it without mutating the hash object itself.
+
+30. You can't do a = --max(b, c);
+    Gotta do a = max(b, c) - 1;
+
+31. When input is 00010010010 you can't take bool s; cin >> s for each character....
+    Take string s; cin >> s then loop through characters of string or use char c; cin >> c; status = (c == '1')
+
+33. When we need max/min of more than 2 vars use with {} not just () as in max({v1, v2, v3})
+
+
+
+
+IMPLEMENTATION CHECKLIST
+
 1. While using -=, make sure if needed to sue max(var, 0) or whatever lower_lim be
 
-2. FUNCTION                COMPARISON LOGIC                LAMBDA SIGNATURE
-   std::lower_bound        element < value                 comp(Element, Value)
-   std::upper_bound        value < element                 comp(Value, Element)
+2. Read input in order dont do such absolute bs silly mistakes
+
+3. Simply use {} and ; not ,
+
+4. While using l and r intervals in accessing vectors make sure r = l + sz - 1 or soemthign and l <= N - sz not < N
+   basically make sure indices don't overflow
+
+5. For big statements like std::equal make them multiliner so that easy to read and hard to cause bug
+
+6. Don't always pass array or vector by reference or pointer think if the code fails when passed y ref, then use passign by copying
+
+7. Write down invariants and a brief structure of implementation in copy during thinking before coding
+
+IMP:8. Make sure to understand and properly code for 2nd min of a array or smthin considerign descneding, ascending as well as random case
+
+9. NOTE that in case of vector inside unordered_map, if time complexity fails it mgiht require unordered_map inside unordered_map
+
+10. Read and note down question contraints carefully especially for seemingly complicated by language problem unless u have complete and full intuition of what to do and even then writing down often helps
+
+11. Don't focus too much on optimizing space such that it becomes overcomplicated, use storage
+
+12. When changing part of code make sure you stay consistent with what you assumed writing the first code in first place and that you don't violate it (See SocialDistancing from Casework - Additional Bronze)
+
+13. Sometimes we calculate as ans something which is convenient to program but then make sure when outputting u do necessary changes to the passive ans (See SocialDistancing from Casework - Additional Bronze)
+
+14. When doing v - 1 make sure v ain't ever 0 for natural number based problems or so..... (See SocialDistancing from Casework - Additional Bronze)
+
+
+
+
+ALGORITHM / PROBLEM SOLVING
+
+1. Sometimes we overlook simple brute force in order to find a creative solution, make sure to understand and check if brute force holds on constraints
+
+2. Don't always try to find elegance, simply think algorithmically even if it feels complicated
+   e.g. if u found an algorithm for a part of problem maybe brute force loop through some parameter to find whole solution and its alryt (if obv fits the constraints in space and time complexity)
+
+3. O(1) << O(log N) << O(N) << O(N log N) << O(N^k) << O(N^(log N)) << O(a^N)
+
+4. Note that allocating memory is quite time consuming
+
+5. Note that sometimes making simple loops better than using built in functions like if we want sum of all elements of a vector - max elemeent of vector
+
+a. Use std::accumulate(v.begin(), v.end(), -(*max_element(v.begin(), v.end()))); -> But this makes 2 passes first to get max element then to accumulat
+
+b. Use manual loop:
+
+```
+int sum = 0;
+int max_val = INT_MIN;
+for (const int &n : v)
+    sum += n, max_val = max(max_val, n);
+res = sum - max_val;
+```
+
+NOTE: Whatever you use make sure that array ain't empty (USE: if (!v.empty()){...})
+
+
+
+
+RANGE/ITERATOR HANDLING
+
+1. While checking values in range, dont use incremeent decrement from pole, find range beginning and ending using lower bound on begin and upper bound on end, then run frm beginning to end (CHECK ANGRY COWS (BRONZE - INTRODUCTION TO SORTING))

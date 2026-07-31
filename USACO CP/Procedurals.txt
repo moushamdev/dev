@@ -1,4 +1,4 @@
-1. Key Procedure for diphantine eqn (find max k s.t. Xx + Yy = k and k <= M for non negative integer x and y): -> NOTE: For just integer x, y we have k = floor(M / gcd(X, Y)) * gcd(X, Y)
+1. Key Procedure for diophantine eqn (find max k s.t. Xx + Yy = k and k <= M for non negative integer x and y): -> NOTE: For just integer x, y we have k = floor(M / gcd(X, Y)) * gcd(X, Y)
     a. Any value of form Xy + Yy must be multiple of g
     b. So best possible ans is k = floor(M/g) * g
     c. Now we need to check if this k can be written as: Xx + Yy = k with x, y >= 0
@@ -22,3 +22,183 @@
          c1 < x1 < c2 < x2     OR     x1 < c1 < x2 < c2
       First time: Make it active, store index
       Second time: Now interval [c1, c2] is complete, for every other cow x: If x is active -> we have seen x1 but not x2, and x1 > c1 means x started inside c => crossing then mark c inactive
+
+4. Encoding methods used:
+      - encode function
+      - mapping aray
+      - enum (kinda complicated for competitive programming)
+
+5. Revise operator overloading for structs and all.....
+
+6. Revise binary system
+
+7. No. of subsets of consecutive elements froma set of n elements is n(n+1)/2 + 1
+   we have n+1 bars select 2 of them, elements between them form the subset i.e. n+1 choose 2, and add 1 for empty
+
+8. -fsanitize=address
+   -fsanitize=undefined
+   -Wall -Wextra
+   (USE FOR WARNINGS, SPOTTING ERRORS, ETC)
+
+9. CHECK IF PERFECT SQUARE:
+      a. Use precomputation
+      b. Use std::sqrt as in,
+         int n = sqrt(num);
+         if (num * num == n) return true;
+         else return false;
+
+10. Lets say we have a vector or array of pair<int, int> or something and we wanna process it for all 2^size combinations of the array i.e. each of the elemnents of the array can be swapped among themselves or not
+    Use BITMASK, i.e. use loop on mask = 0 to 1 << size so that each bit being 0 or 1 says to swap or not -> Uses temp_array
+    Or use IN-PLACE GRAY CODE (A way to traverse throuhg all 2^n possible combinations, not counting) : (Makes sure just 1 bit changes unlike bitmasking where each step may change any no. of bits)
+         process(...);
+         int last_grey = 0
+         for (int i = 1, end = 1 << size; i < end; i++) // start frm 1 as 0 base case handled earlier
+         {
+            int current_grey = i ^ (i >> 1); // Gives equivalent grey for numbery i
+            int changed_bit = last_grey ^ current_grey; // Gives the single bit which changes, this is random so needs to be checked with last grey
+            int index_to_flip = __builtin_ctz(changed_bit); // removes trailing 0s usig optimized cpu algorithm to get the index physically to swap or operate with
+
+            swap(...);
+            process(...);
+            
+            last_grey = current_grey; // Update last_grey
+         }
+
+         // Cleanup -> the last grey has the currently flipped bits so flip them again so that we have the original array
+         for (int i = 0; i < size; i++)
+            if ((last_gray >> i) & 1)
+               swap(arr[i].first, arr[i].second);
+
+11. EXAMPLE PROBLEM: PlayingInCasino (Introduction to Sorting -> Bronze)
+      a. Brute Force -> Not fit for constraints
+      b. Using sorting then prefix sum
+      c. Using direct contribution coefficent calculation
+    NOTE: For both approaches b and c, used "Swap dimensions" first
+
+    If problem instead involves computing differences between all elements of vector A against all elements of vector B then Sorting + Prefix sum can be sued again as:
+    (Not particularly helpful exactly but the idea of binary search here can be useful later)
+      STEP-1: Sort B in ascending order: b(1) <= b(2) <= ..... <= b(m)
+      STEP-2: Compute the rpefix sums of B = P(k) = summation (b(j)) from j = 1 to k
+      STEP-3: For each ai, use binary search to find the index k where b(k) <= a(i) < b(k+1)
+      STEP-4: Split the absolute valye sum into two parts (where b(j) <= a(i) and where b(j) > a(i))
+
+12. To get the largest element in a vector we used std::max_element and to get its index we use std::distance from vec.begin()
+    NOTE: To find small fixed ranks like 1st, 2nd or 3rd largest we use manual loop which is O(N) guaranteed tiem complexity and O(1) auxiliary space compleity
+          To find karge or dynamic ranks (e.g., finding the 50th largest) we use std::nth_element on either temp_array (which changes ordering of temporary array) or on the main array itself which may cause reordering but note that this is O(N) average, O(N^2) worst-case
+    
+    
+    MANUAL LOOP CODE (Optimal Single-Pass Solution): 
+
+         pair<int, int> max_idx = {-1, INT_MIN}; // {idx, val}
+         pair<int, int> sec_max = {-1, INT_MIN}; // {idx, val}
+         for (int i = 0; i < len_diff; i++) {
+            if (diff[i] > max_idx.second) {
+               sec_max = max_idx;          // Old max becomes second max
+               max_idx = {i, diff[i]};     // Update new max
+            } 
+            else if (diff[i] > sec_max.second) {
+               // If it's not bigger than max, check if it beats second max
+               // NOTE: Add "&& diff[i] < max_idx.second" if you want a STRICTLY DISTINCT second max
+               sec_max = {i, diff[i]};
+            }
+         }
+
+13. Generating conseutive element subsets from a set of n elements is O(n^2) by simply choosign one stratign point and end point and looping
+
+14. General template structure for writing customHash
+    ```
+    struct MyHash {
+      size_t operator()(KeyType key) const {
+         // Step 1: Obtain or generate a random seed (optional but protects against hacks)
+         // Step 2: Convert/Mix the key into a size_t number
+         // Step 3: Return the hashed value
+      }
+    }
+    ```
+
+15. Writing custom hash:
+    (Without "magic no. constant") -> Codeforces, etc
+
+    a. For integers and characters (int, long long, char, etc)
+       ```
+       struct IntHash {
+         size_t operator()(unint64_t x) const {
+            // Rnadom seed generated ONCE when the program runs
+            static const unint64_t RAND = chrono::steady_clock::now().time_since_epoch().count();
+
+            // SplitMix64 mixin logic
+            x += RAND;
+            x = (x ^ (x >> 30)) * 0xbf58476d1ce4e5b9ULL;
+            x = (x ^ (x >> 27)) * 0x94d049bb133111ebULL;
+            return x ^ (x >> 31);
+         }
+       };
+       ```
+
+   b. Strings (std::string)
+      ```
+      struct StringHash {
+         size_t operator()(const string& s) const {
+            static const size_t RAND = chrono::steady_clock::now().time_since_epoch().count();
+
+            // Combine with C++ standard string hashing with a random seed
+            return hash<string>{}(s) ^ RAND;
+         }
+      };
+      ```
+
+   c. Pairs (std::pair<T1, T2>)
+      ```
+      struct PairHash {
+         size_t operator()(const pair<int, int>& p) const {
+            static const size_t RAND = chrono::stead_clock::now().time_since_epoch().count();
+
+            size_t h1 = hash<int>{}(p.first); // For int one can simply do size_t h1 = p.first
+            size_t h2 = hash<int>{}(p.second); // But people use std::hash to be type agnostic
+
+            // Bit-shift trick to combine 2 hashes safely without high collision rates
+            return h1 ^ (h2 + 0x9e3779b9 + (h1 >> 2)) ^ RAND;
+         }
+      };
+      ```
+
+16. Writing custom hash
+    (Without "magic no. constant) -> INOI, ZCO, etc
+
+    a. Integer
+       ```
+       struct SimpleHash {
+          size_t operator()(unint64_t x) const {
+             static const unint64_t RAND = chrono::stead_clock::now().time_since_epoch().count();
+             // Just XOR with RAND, then multiply by a large number
+             return (x ^ RAND) * 1000000007ULL;
+          }
+       };
+       ```
+
+    b. Pair of int
+       ```
+       struct PairHash {
+         size_t operator()(const pair<int, int>& p) const {
+            static const size_t RAND = chrono::steady_clock::now().time_since_epoch().count();
+            // Hash both numbers using your simple prime multiplicstion pattern, then XOR the together
+            size_t h1 = (p.first ^ RAND) * 1000000007ULL;
+            size_t h2 = (p.second ^ RAND) * 1000000007ULL;
+
+            // Shift h2 slightly so (1, 2) and (2, 1) don't produce exact same hash as with jst h1 ^ h2 we would have (h1, h2) and (h2, h1) give same output as XOR is commutative
+            return h1 ^ (h2 << 1);
+         }
+       };
+       ```
+
+17. String view example usage
+    ```
+    string seq(N);
+    cin >> seq;
+    string_view seq_v = seq;
+
+    for (int l = 0; l < N; l++)
+        for (int r = l; r < N; r++)
+            // [l, r]
+            pre_comp[seq_v.substr(l, r - l + 1)]++;
+    ```

@@ -128,7 +128,7 @@ http://www.usaco.org/index.php?page=viewproblem2&cpid=1084
 http://www.usaco.org/index.php?page=viewproblem2&cpid=785 (Out of place - Starred by USACO) 
 https://usaco.org/index.php?page=viewproblem2&cpid=1467
 http://www.usaco.org/index.php?page=viewproblem2&cpid=832 
-http://usaco.org/index.php?page=viewproblem2&cpid=1227 ((Photoshoot - Starred by USACO) 
+http://usaco.org/index.php?page=viewproblem2&cpid=1227 (Photoshoot - Starred by USACO) 
 http://www.usaco.org/index.php?page=viewproblem2&cpid=1323
 http://www.usaco.org/index.php?page=viewproblem2&cpid=989 (Race - Starred by USACO)
 
@@ -254,16 +254,19 @@ COMPLETE SEARCH + RECURSION (5)
 Air Cownditioning II — recursion/DP over small N + interval covering (starred).
 Printing Sequences — recursion/constructive on limited PRINT usage; pattern decomposition.
 Three Logos (Codeforces) — recursive / brute-force geometry / partitioning idea (starred).
-REP/PRINT style sequence problems (from list) — practice nested repetition decomposition (printing sequences family).
+
+DIDNT UNDERSAND WHAT THIS LINE MEANS - REP/PRINT style sequence problems (from list) — practice nested repetition decomposition (printing sequences family).
 
 
 
 
 SORTING & ORDERING (3)
 
-Why Did the Cow Cross the Road III — queue/scheduling reasoning; ordering and wait-time computation.
-Out of Place — minimal-change sorting trick / inversion count mindset.
+Distinct Numbers
+Playing in casino
 Kayaking (CF 863B) — greedy pairing after sorting.
+Why Did the Cow Cross the Road III — queue/scheduling reasoning; ordering and wait-time computation.
+Angry Cows
 
 
 
@@ -273,8 +276,7 @@ SETS & MAPS (4)
 Where Am I — shortest unique prefix detection with hash/set or trie.
 Don't Be Last! — frequency map plus tie rules; careful edge cases.
 Cities and States — pair counting with hashing of prefixes (stretch into Silver thought).
-G1-style associative array / frequency tasks (from list) — associative-array style mapping practice.
-
+Year of the cow
 
 
 
@@ -289,6 +291,7 @@ CASEWORK (3)
 
 GREEDY (3)
 
+Out of place
 Greedy scheduling / selection problems — e.g., cpID 1012 — prove-local optimality patterns.
 Photoshoot — constructive greedy placement with reasoning (starred).
 Race — greedy + math/ordering (harder greedy, push toward Silver).
@@ -300,6 +303,7 @@ GRAPHS (2)
 
 Milk Factory — reachability on directed tree-like graph; find universal sink.
 (USACO) problem 916 family — small graph modeling and traversal.
+
 RECTANGLE / GEOMETRY (1 heavy)
 Blocked Billboard 2 — rectangle overlap casework; coordinate geometry edge cases (starred).
 
