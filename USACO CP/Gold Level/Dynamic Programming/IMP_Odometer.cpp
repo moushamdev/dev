@@ -135,6 +135,9 @@ int main()
     ios::sync_with_stdio(0);
     cin.tie(0);
 
+    freopen("odometer.in", "r", stdin);
+    freopen("odometer.out", "w", stdout);
+
     long long X, Y;
     cin >> X >> Y;
 

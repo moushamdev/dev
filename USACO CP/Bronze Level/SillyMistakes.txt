@@ -80,6 +80,23 @@ C++ LANGUAGE CHECKLIST
 
 33. When we need max/min of more than 2 vars use with {} not just () as in max({v1, v2, v3})
 
+34. In case of vectors we have emplace(position, val) and emplace_back(val) but case data structures like stack has emplace(val)
+
+35. Unlike dynamic vector, static array doesn't allow vector<array<int, 3>> v(N + 1, array<int, 3>(-1)); so either use loop and array::fill or do vector<array<int, 3>> v(N + 1, {-1, -1, -1});
+
+36. If we have
+     ```
+     int color = 1;
+     string s(3, ' ');
+     s[1] = color;
+     ```
+    This makes s[1] equal to the character with ascii value 1 not visual 1 so instead do,
+     ```
+     int color = 1;
+     string s(3, ' ');
+     s[1] = color + '0';
+     ```
+
 
 
 
@@ -114,6 +131,20 @@ IMP:8. Make sure to understand and properly code for 2nd min of a array or smthi
 
 14. When doing v - 1 make sure v ain't ever 0 for natural number based problems or so..... (See SocialDistancing from Casework - Additional Bronze)
 
+15. Make sure to verify in inequalities if it is strict or not like < or <=
+
+16. When yiu get some special edge case or exception kinda thing in a rule when making invariant or constructing the idea, note it down even if u think it is not exception, later form test case with that exception if code fails
+
+17. Irrelevants in an algorithm should not be kept simply remove so that its easy to reason abt
+
+18. Understand the thin line between using mathematics then also using computing (loops etc), and going too mathematical... The later not being the best strategy for cp problems generally
+
+19. For loops (generally in case of for loop) make sure indexing is correct
+
+20. Check problem may state to get lexicographically smallest or smthin
+
+21. When we have 2 conditions and we want only 1 to be true we can't use && or || and C++ doesn't having logical XOR so we use cond1 != cond2
+
 
 
 
@@ -143,6 +174,8 @@ res = sum - max_val;
 ```
 
 NOTE: Whatever you use make sure that array ain't empty (USE: if (!v.empty()){...})
+
+6. For many problems you gotta think in states not simulation
 
 
 

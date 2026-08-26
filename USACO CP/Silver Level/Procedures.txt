@@ -1,0 +1,99 @@
+1. Finding mathematical modulo:
+   ```
+   int mod = (pref % n + n) % n;
+   ```
+   As 2 % -5 = 2 and -2 % 5 = -2 i.e. this is a remainder operator not true modulo operator so we use that formula
+
+2. Finding remainder of a string based big number (thousands of digits):
+   ```
+   long long stringModulo(const string &str, long long divisor)
+   {
+      long long rem = 0;
+      for (const char &c : str)
+         rem = (rem * 10 + (c - '0')) % divisor;
+
+      return rem;
+   }
+   ```
+   **NOTE: If in any problem we need to check from right to left, then use powered_base variable
+   ```
+   long long stringModulo(const string &str, long long divisor)
+   {
+      long long rem = 0;
+      long long powered_10 = 1; // 10^i = powered_10
+      for (int i = str.size() - 1; i >= 0; i--, powered_10 = (powered_10 * 10) % divisor)
+         rem = (rem + (str[i] - '0') * powered_10) % divisor;
+
+      return rem;
+   }
+   ```
+
+3. If there exists only one path to go from one vertex to another then the graph is a tree (each cvocnnected component), and collection of trees is a forest (whole graph)
+   In forests,
+      # connected components = #V - #E
+
+4. Overloading operators
+      
+      a. Overlaoding operator + for std::pair<int, int>
+         ```
+         pair<int, int> operator+(const pair<int, int> &lhs, const pair<int, int> &rhs)
+         { return {lhs.first + rhs.first, lhs.second + rhs.second}; }
+         ```
+
+      b. Overloading << operator to print stdd::pair<int, int>
+         ```
+         ostream& operator<<(ostream& os, const pair<int, int> &p)
+         {
+            os << "(" << p.first << ", " << p.second << ")";
+            return os;
+         }
+         ```
+         NOTE: Unlike += here, if we do
+         ```
+         void operator<<(ostream& os, const pair<int, int> &p)
+         { os << "(" << p.first << ", " << p.second << ")"; }
+         ```
+         then we break CHAINING
+         i.e.
+         ```
+         cout << p1; // works fine
+         cout << p1 << " and " << p2 << endl; // COMPILE ERROR as frm evaluatign left to right, cout << p1 returns void, expression becomes void i.e. void << "and" << .... so fails
+         ```
+
+      c. Overloading unary minus then subtraction (Overloading + doesn't overload - or even +=) for std::pair<int, int>
+         ```
+         pair<int, int> operator-(const pair<int, int> &p)
+         { return {-p.first, -p.second}; }
+
+         pair<int, int> operator-(const pair<int, int> &lhs, const pair<int, int> &rhs)
+         { return lhs + (-rhs); }
+         ```
+
+      d. Overloading += (reference)
+         ```
+         pair<int, int>& operator+=(pair<int, int> &lhs, const pair<int, int> &rhs)
+         {
+            lhs.first += rhs.first;
+            lhs.second += rhs.second;
+            return lhs;
+         }
+         ```
+         NOTE: If operator+ is oevrloaded we can also do,
+         ```
+         pair<int, int>& operator+=(pair<int, int> &lhs, const pair<int, int> &rhs)
+         {
+            lhs = lhs + rhs;
+            return lhs; // Not directly return lhs + rhs; as operator+ creates a temp obj only
+         }
+         ```
+         NOTE: Best practice is this, tho in many cases, we can do
+         ```
+         void operator+=(pair<int, int> &lhs, const pair<int, int> &rhs)
+         {
+            lhs.first += rhs.first;
+            lhs.second += rhs.second;
+         }
+         ```
+
+   NOTE: in operator+, the temp var dies so we can't return std::pair<int, int> by reference
+         but we return std::ostream by reference becuase std::ostream can't be copied

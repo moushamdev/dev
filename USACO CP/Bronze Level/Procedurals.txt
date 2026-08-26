@@ -117,7 +117,7 @@
     ```
 
 15. Writing custom hash:
-    (Without "magic no. constant") -> Codeforces, etc
+    (With "magic no. constant") -> Codeforces, etc
 
     a. For integers and characters (int, long long, char, etc)
        ```
@@ -202,3 +202,121 @@
             // [l, r]
             pre_comp[seq_v.substr(l, r - l + 1)]++;
     ```
+
+18. Checking if two vectors have any same elements:
+
+    a. For sorted vector get all common elements [O(N + M)] + Sorting [O(NlogN + MlogM)]
+       ```
+       sort(a.begin(), a.end());
+       sort(b.begin(), b.end());
+
+       vector<int> intersection;
+       set_intersection(a.begin(), a.end(),
+                        b.begin(), .bend(),
+                        back_inserter(intersection));
+
+    b. For sorted vector get no. of common elements [O(NlogM)] + Sorting [O(NlogN)]
+       ```
+       sort(b.begin(), b.end());
+
+       int count = count_if(a.begin(), a.end(), [&b](int x) {
+         return binary_search(b.begin(), b.end(), x);
+       }); // *****NOTE: std::count_if counts in a range no. of elements satisfying a certain property in a range and here the lambda is binary search the element in a to check i its in b
+       ```
+
+    c. For unsorted vector get no. of common elements [O(N * M)]
+       ```
+       int count = count_if(a.begin(), a.end(), [&b](int x) {
+         return find(b.begin(), b.end(), x) != b.end();
+       });
+       ```
+
+19. Finding integer sqrt
+
+   a. std::sqrt Manipulation - O(1)
+
+      ```
+      long long x = sqrt(n);
+
+      while (x+1 <= n / (x+1)) // (x + 1) * (x + 1) <= n -> If one too small then x+1 whole squared becomes <= n cz if it is greater than n then x is alryt
+         x++;
+      while (x > n / x) // x * x <= n -> If one too large then x^2 becomes > n thus reduce
+         x--;
+      ```
+
+   b. Binary Search - O(log N)
+
+      ```
+      long long isqrt(long long n)
+      {
+         long long lo = 0, hi = n;
+
+         while (lo <= hi)
+         {
+            long long mid = lo + ((hi - lo) >> 1);
+
+            if (mid <= n / mid)
+               lo = mid + 1;
+            else
+               hi = mid - 1;
+         }
+      }
+      ```
+
+   c. Newton's method - O(log log N)
+
+      --> IDEA IN CALCULUS: Let xn be our current close approximation (guess) for the root of eqn f(x) = 0
+                            Draw tangent to the curve at xn, the slope m = f'(xn)
+                            Find x intercept of the tangent line down until it crosses the x axis call this new point x(n+1), at this intercept y-value is 0
+                            So m = f'(xn) = (f(xn) - 0) / (xn - x(n+1))
+                             i.e. x(n+1) = xn - f(xn)/f'(xn)
+
+      --> IDEA IN CP (INTEGER TRUNCATION ADOPTED)
+            Assumptions:
+               f(x) > 0 and f'(x) > 0
+               f''(x) > 0
+            Intuition:
+               Because it bends upwards the step size can never be large enough to throw over to other side
+               In real maths it would go like 2.0001 to 2.0000001 and so on, but in integer, ti truncates to 2
+
+      --> IDEA FOR SQRT
+            f(x) = x^2 - N;
+            f'(X) = 2x
+            x(n+1) = xn - (xn^2 - N)/2xn = (xn + N/xn) / 2
+
+      ```
+      long long isqrt(long long n)
+      {
+         if (n <= 1)
+            return n;
+
+         long long x = n; // initial guess
+
+         while (true)
+         {
+            long long q = n / x;
+
+            // y = (x + n/x) / 2
+            long long y =
+                          (x >> 1) + 
+                          (q >> 1) + 
+                          ((x & 1) && (q & 1));
+
+            if (y >= x)
+               return x;
+
+            x = y;
+         }
+      }
+      ```
+
+20. To ensure not overflow use subtraction and division instead of multiplication and addition (manipulate expressions)
+    
+   a. Average:
+        (a + b) / 2 can overflow
+        a + (b - a) / 2
+
+   b. Average
+        (a + b) / 2 for positive integers can be written as,
+        (a >> 1) + (b >> 1) + ((a & 1) && (b & 1))
+        // One 1 is added if both are odd i.e. adding to the even or else the odd anyways would truncate

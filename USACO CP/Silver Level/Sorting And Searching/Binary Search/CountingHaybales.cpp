@@ -7,6 +7,9 @@ int main()
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    freopen("haybales.in", "r", stdin);
+    freopen("haybales.out", "w", stdout);
+
     int N, Q;
     cin >> N >> Q;
 

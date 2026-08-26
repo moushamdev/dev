@@ -15,6 +15,9 @@ int main()
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    freopen("lineup.in", "r", stdin);
+    freopen("lineup.out", "w", stdout);
+
     for (int i = 0; i < CNT; i++)
         cow_inds[COWS[i]] = i;
 

@@ -1,0 +1,1095 @@
+DIVISIBLITY
+
+https://cses.fi/problemset/view/1713/ (Done previously)
+https://www.spoj.com/problems/ETF/
+https://www.spoj.com/problems/GCDEX/ (Done previously)
+https://atcoder.jp/contests/abc169/tasks/abc169_d
+https://codeforces.com/problemset/problem/1514/C
+https://codeforces.com/contest/1225/problem/D
+https://codeforces.com/problemset/problem/1536/C
+https://cses.fi/problemset/task/3398 (Starred)
+https://www.spoj.com/problems/NAJPWG/ (Starred)
+https://cses.fi/problemset/task/1081 (Starred)
+https://codeforces.com/contest/1349/problem/A
+https://www.codechef.com/problems/KSIZEGCD (Starred)
+https://cses.fi/problemset/task/1082
+https://www.spoj.com/problems/LCMSUM/
+https://codeforces.com/contest/1499/problem/D
+https://atcoder.jp/contests/abc420/tasks/abc420_g
+
+
+
+MODULAR ARITHMETIC
+
+https://cses.fi/problemset/task/1095 (Done previously)
+https://cses.fi/problemset/task/1712 (Starred)
+https://codeforces.com/contest/1279/problem/D
+https://kilonova.ro/problems/127 (Starred)
+https://judge.yosupo.jp/problem/queue_operate_all_composite (Starred)
+https://cses.fi/problemset/task/2182 (Starred)
+https://usaco.org/index.php?page=viewproblem2&cpid=1498 (Starred)
+
+
+
+COMBINATORICS
+
+https://cses.fi/problemset/task/1079 (Done previously)
+https://judge.yosupo.jp/problem/montmort_number_mod (Done previously)
+https://www.spoj.com/problems/MARBLES/ (Done previously)
+https://cses.fi/problemset/task/1727
+https://atcoder.jp/contests/agc049/tasks/agc049_a
+https://cses.fi/problemset/task/1715 (Starred)
+https://cses.fi/problemset/task/1716
+https://codeforces.com/problemset/problem/888/D
+https://codeforces.com/contest/1462/problem/E2
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1085
+https://dmoj.ca/problem/bbc08h
+https://cses.fi/problemset/task/2419
+https://codeforces.com/gym/104520/problem/K
+https://atcoder.jp/contests/abc171/tasks/abc171_f
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1283
+http://www.usaco.org/index.php?page=viewproblem2&cpid=862
+https://codeforces.com/problemset/problem/1606/E
+http://usaco.org/index.php?page=viewproblem2&cpid=1018 (Starred)
+https://codeforces.com/problemset/problem/1666/F
+http://usaco.org/index.php?page=viewproblem2&cpid=1210
+
+
+
+INTRODUCTION TO DP
+
+https://atcoder.jp/contests/dp/tasks/dp_a (Done previously)
+https://codeforces.com/problemset/problem/1418/C
+https://codeforces.com/problemset/problem/1082/E
+http://www.usaco.org/index.php?page=viewproblem2&cpid=694
+http://www.usaco.org/index.php?page=viewproblem2&cpid=993 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=863
+http://www.usaco.org/index.php?page=viewproblem2&cpid=945
+https://dmoj.ca/problem/ioi04p4
+https://codeforces.com/contest/1472/problem/G
+http://www.usaco.org/index.php?page=viewproblem2&cpid=622 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=815
+http://usaco.org/index.php?page=viewproblem2&cpid=1185
+http://www.usaco.org/index.php?page=viewproblem2&cpid=971
+http://www.usaco.org/index.php?page=viewproblem2&cpid=673
+http://www.usaco.org/index.php?page=viewproblem2&cpid=791
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1066
+https://usaco.org/index.php?page=viewproblem2&cpid=1450
+
+
+
+KNAPSACK DP
+
+https://cses.fi/problemset/task/1633 (Done previously)
+https://cses.fi/problemset/task/1634 (Starred)
+https://cses.fi/problemset/task/1635 (Starred)
+https://cses.fi/problemset/task/1636 (Starred)
+https://atcoder.jp/contests/abc321/tasks/abc321_f
+https://cses.fi/problemset/task/1158
+https://cses.fi/problemset/task/1745
+https://cses.fi/problemset/task/1093
+https://codeforces.com/contest/687/problem/C
+https://oj.uz/problem/view/NOI18_knapsack
+https://cses.fi/problemset/task/1665
+http://www.usaco.org/index.php?page=viewproblem2&cpid=574
+http://www.usaco.org/index.php?page=viewproblem2&cpid=839
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1257
+http://www.usaco.org/index.php?page=viewproblem2&cpid=925
+http://codeforces.com/contest/837/problem/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=897
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1043
+https://szkopul.edu.pl/problemset/problem/lGqKS9urITMjTXhpdaHqyoEL/site/?key=statement
+https://oj.uz/problem/view/CEOI18_clo
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1045
+
+
+
+PATH ON GRIDS
+
+https://cses.fi/problemset/task/1638 (Done previously)
+https://leetcode.com/problems/longest-common-subsequence/ (Done previously)
+https://cses.fi/problemset/task/1746
+https://cses.fi/problemset/task/1639 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=670
+http://www.usaco.org/index.php?page=viewproblem2&cpid=598
+http://www.usaco.org/index.php?page=viewproblem2&cpid=718
+https://cses.fi/problemset/task/3359/
+http://usaco.org/index.php?page=viewproblem2&cpid=265
+https://atcoder.jp/contests/abc227/tasks/abc227_e
+http://www.usaco.org/index.php?page=viewproblem2&cpid=553
+http://usaco.org/index.php?page=viewproblem2&cpid=1234
+https://oj.uz/problem/view/IZhO13_rowords
+
+
+
+LONGEST INCREASING SUBSEQUENCE
+
+https://cses.fi/problemset/task/1145
+https://qoj.ac/contest/3027/problem/16693 (Done previously)
+https://cses.fi/problemset/task/1073
+https://codeforces.com/contest/977/problem/F
+https://atcoder.jp/contests/abc360/tasks/abc360_g
+https://atcoder.jp/contests/abc439/tasks/abc439_e
+https://codeforces.com/gym/102951/problem/C (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=496
+https://codeforces.com/problemset/problem/10/D
+https://oj.uz/problem/view/LMIO19_triusis
+https://codeforces.com/problemset/problem/1582/F1
+https://qoj.ac/problem/16240 (Starred)
+https://oj.uz/problem/view/CEOI18_glo
+https://qoj.ac/problem/402
+
+
+
+BITMASK DP
+
+https://cses.fi/problemset/task/1690 (Done previously)
+https://atcoder.jp/contests/abc187/tasks/abc187_f (Done previously)
+https://atcoder.jp/contests/dp/tasks/dp_o?lang=en
+https://atcoder.jp/contests/dp/tasks/dp_u
+https://codeforces.com/contest/1316/problem/E
+http://www.usaco.org/index.php?page=viewproblem2&cpid=494
+http://www.usaco.org/index.php?page=viewproblem2&cpid=515
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1089
+https://cses.fi/problemset/task/1653
+https://oj.uz/problem/view/IZhO14_bank
+https://open.kattis.com/problems/catandmice
+https://usaco.org/index.php?page=viewproblem2&cpid=1499
+https://judge.yosupo.jp/problem/maximum_independent_set
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1282
+https://oj.uz/problem/view/IZhO17_subsequence
+http://usaco.org/index.php?page=viewproblem2&cpid=1209
+https://oj.uz/problem/view/COCI16_burza (Starred)
+https://oj.uz/problem/view/CEOI19_amusementpark
+https://oj.uz/problem/view/IOI07_training (Starred)
+https://codeforces.com/contest/1043/problem/F
+https://codeforces.com/contest/1103/problem/D
+https://codeforces.com/contest/1148/problem/G
+https://codeforces.com/contest/1292/problem/F
+
+
+
+RANGE DP
+
+https://saco-evaluator.org.za/cms/sapo2015z?next=%2Fsapo2015z%2Ftasks%2Fjazz%2Fdescription (Done previously)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1114
+http://www.usaco.org/index.php?page=viewproblem2&cpid=647
+https://codeforces.com/problemset/problem/607/B
+https://cses.fi/problemset/task/1080
+https://saco-evaluator.org.za/cms/sapo2014z/tasks/genghis/description
+https://www.codechef.com/practice/course/zco-inoi-problems/INOIPRAC/problems/INOI1602
+http://www.usaco.org/index.php?page=viewproblem2&cpid=972
+https://qoj.ac/problem/14466
+
+
+
+DIGIT DP
+
+https://usaco.org/index.php?page=viewproblem2&cpid=435 (Done previously)
+https://codeforces.com/gym/100886/problem/G
+https://www.spoj.com/problems/PR003004/ (Starred)
+https://codeforces.com/contest/628/problem/D
+https://usaco.org/index.php?page=viewproblem2&cpid=1307 (Starred)
+https://usaco.org/index.php?page=viewproblem2&cpid=1115
+
+
+
+SHORTEST PATHS WITH UNQEIGHTED EDGES
+
+https://cses.fi/problemset/task/1667 (Done previously)
+https://oj.uz/problem/view/BOI13_tracks (Done previously)
+https://cses.fi/problemset/task/1193 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=491
+https://cses.fi/problemset/task/1194
+http://www.usaco.org/index.php?page=viewproblem2&cpid=620
+https://cses.fi/problemset/task/1707 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=671 (Starred)
+https://atcoder.jp/contests/abc197/tasks/abc197_f (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=790
+https://oj.uz/problem/view/IOI09_mecho
+https://cses.fi/problemset/task/1670/
+https://dmoj.ca/problem/ioi00p4
+https://codeforces.com/contest/2109/problem/D
+https://atcoder.jp/contests/arc084/tasks/arc084_b (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1065
+http://www.usaco.org/index.php?page=viewproblem2&cpid=765
+
+
+
+DISJOINT SET UNION
+
+https://judge.yosupo.jp/problem/unionfind (Done previously)
+https://cses.fi/problemset/task/1676
+http://www.usaco.org/index.php?page=viewproblem2&cpid=646
+http://www.usaco.org/index.php?page=viewproblem2&cpid=789 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=992 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=669
+http://www.usaco.org/index.php?page=viewproblem2&cpid=245
+https://csacademy.com/contest/archive/task/mountain-time
+https://codeforces.com/contest/468/problem/B
+https://usaco.org/index.php?page=viewproblem2&cpid=1474
+https://cses.fi/problemset/task/2101/
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1259
+http://www.usaco.org/index.php?page=viewproblem2&cpid=384
+https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&category=0&problem=1099
+https://oj.uz/problem/view/BOI16_park
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1042 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=950
+
+
+
+TOPOLOGICAL SORT
+
+https://cses.fi/problemset/task/1679 (Done previously)
+https://cses.fi/problemset/task/1678 (Done previously)
+https://cses.fi/problemset/task/1680 (Done previously)
+https://cses.fi/problemset/task/1681 (Starred)
+https://open.kattis.com/problems/quantumsuperposition (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1017
+https://codeforces.com/contest/919/problem/D
+https://codeforces.com/problemset/problem/510/C
+https://codeforces.com/contest/1385/problem/E
+http://www.usaco.org/index.php?page=viewproblem2&cpid=838
+https://codeforces.com/problemset/problem/1476/E
+https://cses.fi/problemset/task/1757 (Starred)
+https://atcoder.jp/contests/abc304/tasks/abc304_h (Starred)
+
+
+
+SHORTEST PATHS WITH NON-NGEATIVE EDGE WEIGHTS
+
+https://cses.fi/problemset/task/1672 (Done previously)
+https://usaco.org/index.php?page=viewproblem2&cpid=971
+https://cses.fi/problemset/task/1671 (Done previously)
+https://cses.fi/problemset/task/1195
+http://www.usaco.org/index.php?page=viewproblem2&cpid=969
+http://www.usaco.org/index.php?page=viewproblem2&cpid=717
+http://www.usaco.org/index.php?page=viewproblem2&cpid=861
+http://www.usaco.org/index.php?page=viewproblem2&cpid=899
+https://usaco.org/index.php?page=viewproblem2&cpid=1090
+https://codeforces.com/contest/1627/problem/E
+https://cses.fi/problemset/task/1202 (Starred)
+https://open.kattis.com/problems/robotturtles
+https://cses.fi/problemset/task/1196
+https://atcoder.jp/contests/agc022/tasks/agc022_c
+https://oj.uz/problem/view/IOI11_crocodile
+https://oj.uz/problem/view/JOI18_commuter_pass (Starred)
+https://oj.uz/problem/view/JOI21_ho_t4 (Starred)
+https://dmoj.ca/problem/apio11p2
+https://vjudge.net/problem/%E6%B4%9B%E8%B0%B7-P8063 (Starred)
+https://oj.uz/problem/view/Balkan15_CIRCUS
+
+
+
+MINIMUM SPANNING TREES
+
+https://cses.fi/problemset/task/1675 (Done previously)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=531
+http://www.usaco.org/index.php?page=viewproblem2&cpid=623
+https://codeforces.com/contest/472/problem/D
+https://codeforces.com/problemset/problem/1513/D
+https://atcoder.jp/contests/abc282/tasks/abc282_e
+http://www.usaco.org/index.php?page=viewproblem2&cpid=946
+https://www.hackerrank.com/contests/w31/challenges/spanning-tree-fraction/problem
+http://usaco.org/index.php?page=viewproblem2&cpid=1211
+https://qoj.ac/problem/1213
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1138
+http://www.usaco.org/index.php?page=viewproblem2&cpid=625
+https://oj.uz/problem/view/COCI17_sirni
+https://zibada.guru/gcj/ks2021a/problems/#D
+https://dmoj.ca/problem/apio13p2
+
+
+
+MORE OPERATIONS ON SORTED SETS
+
+https://cses.fi/problemset/task/1091
+https://judge.yosupo.jp/problem/double_ended_priority_queue
+https://cses.fi/problemset/task/1163 (Starred)
+https://cses.fi/problemset/task/1073 (Starred)
+https://cses.fi/problemset/task/1188
+http://www.usaco.org/index.php?page=viewproblem2&cpid=763
+https://codeforces.com/problemset/problem/1474/C
+https://cses.fi/problemset/task/1632 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=813 (Starred)
+https://codeforces.com/contest/1802/problem/D
+https://codeforces.com/contest/878/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1475
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1233
+
+
+
+SORTED SETS WITH CUSTOM COMPARATORS
+
+No problems in the module specifically (obv other moduels may have problems which also uses this topic)
+
+
+
+STACKS
+
+https://cses.fi/problemset/task/1645 (Done previously)
+https://cses.fi/problemset/task/1142/
+https://codeforces.com/contest/547/problem/B (Starred)
+https://oj.uz/problem/view/CEOI11_bal
+https://oj.uz/problem/view/BOI12_mobile
+http://www.usaco.org/index.php?page=viewproblem2&cpid=743
+http://www.usaco.org/index.php?page=viewproblem2&cpid=922
+https://cses.fi/problemset/task/1147
+https://codeforces.com/contest/1402/problem/A
+https://codeforces.com/gym/101102/problem/D
+http://usaco.org/index.php?page=viewproblem2&cpid=1162
+https://cses.fi/problemset/task/2416
+https://codeforces.com/contest/1483/problem/C (Starred)
+https://dmoj.ca/problem/ioi04p6
+https://kilonova.ro/problems/1976
+https://cses.fi/problemset/task/1148
+https://oj.uz/problem/view/COI15_zarulje
+
+
+
+SLIDING WINDOW
+
+https://leetcode.com/problems/sliding-window-maximum/ (Done previously)
+https://cses.fi/problemset/task/1644
+https://cses.fi/problemset/task/1076
+https://cses.fi/problemset/task/1077
+https://cses.fi/problemset/task/1141 (Done previously)
+https://codeforces.com/contest/616/problem/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=767
+https://atcoder.jp/contests/abc194/tasks/abc194_e
+https://cses.fi/problemset/task/2428
+https://oj.uz/problem/view/APIO15_bridge
+http://www.usaco.org/index.php?page=viewproblem2&cpid=923 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=600
+https://cses.fi/poi/task/527
+https://dmoj.ca/problem/apio09p1
+https://dmoj.ca/problem/ioi05p1
+https://dmoj.ca/problem/ioi06p2
+https://dmoj.ca/problem/coci12c4p4
+https://judge.yosupo.jp/problem/queue_operate_all_composite (Starred)
+https://oj.uz/problem/view/BOI15_hac
+https://szkopul.edu.pl/problemset/problem/lcU5m2RAICwNHsdzydb8JTQw/site/
+https://www.codechef.com/problems/BINLAND
+
+
+
+POINT UPDATE RANGE SUM
+
+https://cses.fi/problemset/task/1649 (Done previously)
+https://cses.fi/problemset/task/1648 (Done previously)
+https://www.spoj.com/problems/INVCNT (Done previously)
+https://cses.fi/problemset/task/1651 (Starred)
+https://open.kattis.com/problems/megainversions
+https://cses.fi/problemset/task/1749
+https://cses.fi/problemset/task/1144
+https://codeforces.com/contest/1181/problem/D
+https://cses.fi/problemset/task/1748
+https://cses.fi/problemset/task/1734 (Starred)
+https://cses.fi/problemset/task/1747
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1041 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=693
+http://www.usaco.org/index.php?page=viewproblem2&cpid=719
+http://www.usaco.org/index.php?page=viewproblem2&cpid=898
+http://www.usaco.org/index.php?page=viewproblem2&cpid=720
+http://www.usaco.org/index.php?page=viewproblem2&cpid=532
+
+
+
+EULER TOUR TECHNIQUE
+
+https://cses.fi/problemset/task/1137 (Done previously)
+https://cses.fi/problemset/task/1688 (Done previously)
+https://cses.fi/problemset/task/1135 (Done previously)
+https://judge.yosupo.jp/problem/staticrmq (Done previously)
+https://cses.fi/problemset/task/1139
+https://cses.fi/problemset/task/1138
+http://www.usaco.org/index.php?page=viewproblem2&cpid=921
+http://www.usaco.org/index.php?page=viewproblem2&cpid=970
+http://www.usaco.org/index.php?page=viewproblem2&cpid=696
+https://atcoder.jp/contests/abc267/tasks/abc267_f
+https://codeforces.com/contest/1051/problem/F
+https://atcoder.jp/contests/abc202/tasks/abc202_e
+https://atcoder.jp/contests/abc294/tasks/abc294_g (Starred)
+https://oj.uz/problem/view/IOI09_regions
+http://www.usaco.org/index.php?page=viewproblem2&cpid=973
+https://dmoj.ca/problem/dmopc20c1p5
+
+
+
+DP ON TREES - INTRODUCTION
+
+https://cses.fi/problemset/task/1130 (Tried previously but couldn't solve full)
+https://atcoder.jp/contests/dp/tasks/dp_p (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=766
+http://codeforces.com/contest/1689/problem/C
+https://codeforces.com/contest/161/problem/D
+https://codeforces.com/contest/1387/problem/B1
+https://codeforces.com/contest/1521/problem/D
+https://szkopul.edu.pl/problemset/problem/1QaUWE_ePAmitZjgAszOVD1U/site/?key=statement
+https://codeforces.com/problemset/problem/440/D
+https://codeforces.com/problemset/problem/1528/A
+https://atcoder.jp/contests/abc259/tasks/abc259_f
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1019
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1020
+https://usaco.org/index.php?page=viewproblem2&cpid=1497
+https://szkopul.edu.pl/problemset/problem/r6tMTfvQFPAEfQioYMCQndQe/site/?key=statement
+https://open.kattis.com/problems/gcdharmony
+https://szkopul.edu.pl/problemset/problem/w3YAoAT3ej27YeiaNWjK57_G/site/?key=statement
+https://oj.uz/problem/view/COI16_torrent
+https://codeforces.com/contest/1394/problem/D
+https://oj.uz/problem/view/IOI07_training (Starred)
+https://cses.fi/problemset/task/1752
+https://oj.uz/problem/view/BOI16_swap
+
+
+
+DP ON TREES - SOLVING FOR ALL ROOTS
+
+https://cses.fi/problemset/task/1132 (Done previously)
+https://codeforces.com/contest/1187/problem/E
+https://atcoder.jp/contests/dp/tasks/dp_v (Starred)
+https://csacademy.com/contest/archive/task/city-attractions/statement/
+http://www.usaco.org/index.php?page=viewproblem2&cpid=814
+https://dmoj.ca/problem/apio10p2 (Starred)
+https://oj.uz/problem/view/IZhO17_road
+https://oj.uz/problem/view/APIO14_beads
+https://codeforces.com/contest/1402/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=793
+
+
+
+HASHING
+
+https://dmoj.ca/problem/ccc20s3
+https://cses.fi/problemset/task/1733/
+http://www.usaco.org/index.php?page=viewproblem2&cpid=529
+https://qoj.ac/problem/793/
+https://codeforces.com/problemset/problem/1056/E
+https://codeforces.com/gym/104048/problem/K
+http://www.usaco.org/index.php?page=viewproblem2&cpid=741
+http://www.usaco.org/index.php?page=viewproblem2&cpid=599
+https://csacademy.com/contest/rmi-2017-day-1/task/hangman2/
+https://oj.uz/problem/view/COCI17_osmosmjerka
+https://oj.uz/problem/view/COCI20_satellti (Starred)
+https://codeforces.com/contest/822/problem/E
+https://open.kattis.com/problems/genetics2 (Starred)
+https://oj.uz/problem/view/COCI16_zamjene
+https://oj.uz/problem/view/COI16_palinilap
+https://atcoder.jp/contests/abc250/tasks/abc250_e
+https://codeforces.com/contest/1418/problem/G
+https://codeforces.com/contest/1830/problem/C
+https://qoj.ac/problem/72
+
+
+
+HASHMAPS
+
+https://usaco.org/index.php?page=viewproblem2&cpid=994
+https://cses.fi/problemset/task/1642
+
+
+
+MEET IN THE MIDDLE
+
+https://cses.fi/problemset/task/1628/
+https://codeforces.com/contest/888/problem/E
+http://usaco.org/index.php?page=viewproblem2&cpid=1207
+https://codeforces.com/contest/1006/problem/F (Starred)
+https://judge.yosupo.jp/problem/maximum_independent_set
+https://codeforces.com/problemset/problem/585/D
+https://codeforces.com/contest/912/problem/E
+https://open.kattis.com/problems/playlist
+
+
+
+OPTIMIZING UNIMODAL FUNCTIONS
+
+https://usaco.org/index.php?page=viewproblem2&cpid=1355
+https://www.spoj.com/problems/KOPC12A/ (Starred)
+https://codeforces.com/problemset/problem/427/E
+https://codeforces.com/contest/1355/problem/E
+https://codeforces.com/problemset/problem/2063/D
+https://atcoder.jp/contests/abc279/tasks/abc279_d
+https://codeforces.com/problemset/problem/626/E
+https://oj.uz/problem/view/BOI22_passes
+
+
+
+ADDITIONAL PRACTICE FOR USACO GOLD
+
+https://codeforces.com/problemset/problem/1842/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=230
+https://codeforces.com/contest/1904/problem/D2
+https://codeforces.com/problemset/problem/1525/C
+https://atcoder.jp/contests/abc363/tasks/abc363_e
+http://www.usaco.org/index.php?page=viewproblem2&cpid=401
+https://codeforces.com/contest/1509/problem/C
+https://codeforces.com/contest/1970/problem/C3
+https://atcoder.jp/contests/abc425/tasks/abc425_e
+https://codeforces.com/gym/103886/problem/E
+https://codeforces.com/contest/1637/problem/D
+https://codeforces.com/gym/103886/problem/L
+https://codeforces.com/contest/1783/problem/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=282
+https://codeforces.com/contest/835/problem/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=695
+http://www.usaco.org/index.php?page=viewproblem2&cpid=575
+https://codeforces.com/contest/1114/problem/D
+https://codeforces.com/contest/1108/problem/F
+https://orac2.info/problem/aio24backpacking/
+https://open.kattis.com/problems/studentsko?tab=submissions
+https://codeforces.com/contest/1810/problem/E
+https://kilonova.ro/problems/2890
+https://codeforces.com/contest/2027/problem/D2
+https://atcoder.jp/contests/abc364/tasks/abc364_e
+https://codeforces.com/contest/1918/problem/D
+https://codeforces.com/contest/1945/problem/G
+https://codeforces.com/problemset/problem/2064/E
+https://codeforces.com/contest/2041/problem/C
+https://atcoder.jp/contests/abc319/tasks/abc319_e
+https://atcoder.jp/contests/abc352/tasks/abc352_e
+https://cses.fi/problemset/task/2220
+https://codeforces.com/contest/2021/problem/E2
+https://codeforces.com/problemset/problem/1713/E
+https://training.olinfo.it/#/task/preoii_allenamento/statement
+https://atcoder.jp/contests/abc238/tasks/abc238_g
+https://qoj.ac/contest/2077/problem/11910
+https://www.codechef.com/practice/course/zco-inoi-problems/INOIPRAC/problems/INOI26P1
+https://qoj.ac/problem/8116
+https://atcoder.jp/contests/abc470/tasks/abc470_e
+https://codeforces.com/problemset/problem/906/D
+https://szkopul.edu.pl/problemset/problem/ROXsaseQWYR11jbNvCgM19Er/site/?key=statement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Yes. I treated **only the problems in the lists you gave**, excluded all “Done previously” from the main TODO, and used the starred problems as a signal but not as an automatic requirement.
+
+The goal here is **not to solve every Gold problem**. It is to hit the different ideas within every Gold topic deeply enough that you can move on to harder material.
+
+# GOLD — MAIN TODO
+
+## 1. Divisibility — **6**
+
+1. SPOJ — **ETF**
+2. AtCoder ABC169 D — **Div Game**
+3. Codeforces 1514C — **AND 0, Sum Big**
+4. Codeforces 1225D — **Power Products**
+5. CSES 1081 — **Common Divisors** ⭐
+6. Codeforces 1349A — **Orac and LCM**
+
+**Skip:** 1536C, 3398, NAJPWG, KSIZEGCD, 1082, LCMSUM, 1499D, 420G for now.
+
+---
+
+## 2. Modular Arithmetic — **4**
+
+1. CSES 1712 — **Exponential II** ⭐
+2. Codeforces 1279D — **Santa's Bot**
+3. CSES 2182 — **Divisor Analysis** ⭐
+4. USACO 1498 ⭐
+
+**Done previously:** CSES 1095 → don't redo now.
+
+---
+
+## 3. Combinatorics — **6**
+
+1. CSES 1715 — **Creating Strings II** ⭐
+2. CSES 1716 — **Distributing Apples**
+3. Codeforces 888D — **Almost Identity Permutations**
+4. Codeforces 1462E2 — **Close Tuples (hard version)**
+5. USACO 1085
+6. Codeforces 1606E — **Arena**
+
+**Done previously:** 1079, Montmort, MARBLES → revision only.
+
+---
+
+# DP
+
+## 4. Introduction to DP — **7**
+
+1. CF 1418C — **Buying Torches**
+2. USACO 694
+3. USACO 993 ⭐
+4. USACO 863
+5. USACO 945
+6. CF 1472G
+7. USACO 622 ⭐
+
+This is an important section. Don't rush through it.
+
+---
+
+## 5. Knapsack DP — **6**
+
+1. CSES 1634 — **Minimizing Coins** ⭐
+2. CSES 1635 — **Coin Combinations I** ⭐
+3. CSES 1636 — **Coin Combinations II** ⭐
+4. CSES 1158 — **Book Shop**
+5. CSES 1745 — **Money Sums**
+6. CF 687C — **The Values You Can Make**
+
+**Done previously:** 1633 → revision only.
+
+---
+
+## 6. Path on Grids — **5**
+
+1. CSES 1746 — **Array Description**
+2. CSES 1639 — **Edit Distance** ⭐
+3. USACO 670
+4. USACO 598
+5. USACO 718
+
+**Done previously:** CSES 1638 + LCS → revision only.
+
+---
+
+## 7. Longest Increasing Subsequence — **5**
+
+1. CSES 1145 — **Increasing Subsequence**
+2. CSES 1073 — **Towers**
+3. CF 977F — **Consecutive Subsequence**
+4. USACO 496
+5. CF 10D — **LCIS**
+
+This gives you both the standard LIS and variations.
+
+---
+
+## 8. Bitmask DP — **6**
+
+1. AtCoder DP O — **Matching**
+2. AtCoder DP U — **Grouping**
+3. CF 1316E — **Team-Building**
+4. USACO 494
+5. CSES 1653 — **Elevator Rides**
+6. IZhO14 Bank
+
+**Done previously:** CSES 1690 + ABC187F → revision only.
+
+---
+
+## 9. Range DP — **4**
+
+1. USACO 1114
+2. USACO 647
+3. CF 607B — **Zuma**
+4. CSES 1080 — **Palindrome Queries**
+
+The INOI1602 problem is also worth keeping in your **INOI-specific revision/practice pool**, but don't need it in the first pass if you're trying to move quickly.
+
+---
+
+## 10. Digit DP — **4**
+
+1. Codeforces Gym 100886 G
+2. SPOJ PR003004
+3. CF 628D — **Magic Numbers** ⭐
+4. USACO 1307 ⭐
+
+**Done previously:** USACO 435 → revision only.
+
+---
+
+# GRAPHS
+
+## 11. Shortest Paths — Unweighted — **6**
+
+1. CSES 1193 — **Labyrinth** ⭐
+2. CSES 1194 — **Monsters**
+3. CSES 1707 — **Graph Girth** ⭐
+4. USACO 671 ⭐
+5. AtCoder ABC197F ⭐
+6. CSES 1670 — **Swap Game**
+
+**Done previously:** CSES 1667 + BOI13 Tracks → revision only.
+
+---
+
+## 12. DSU — **5**
+
+1. CSES 1676 — **Road Construction**
+2. USACO 789 ⭐
+3. USACO 992 ⭐
+4. CF 468B — **Two Sets**
+5. USACO 1042 ⭐
+
+The other DSU problems are useful, but these give you the important progression.
+
+**Done previously:** Yosupo Union Find → revision only.
+
+---
+
+## 13. Topological Sort — **5**
+
+1. CSES 1681 ⭐
+2. Kattis Quantum Superposition ⭐
+3. USACO 1017
+4. CF 919D — **Substrings**
+5. CF 1385E — **Directing Edges**
+
+**Done previously:** CSES 1679, 1678, 1680 → revision only.
+
+---
+
+## 14. Shortest Paths — Non-negative Weights — **6**
+
+1. CSES 1195 — **Flight Discount**
+2. USACO 969
+3. USACO 717
+4. USACO 861
+5. CSES 1202 — **Investigation** ⭐
+6. JOI18 Commuter Pass ⭐
+
+This is one of the places where you should become very comfortable with **Dijkstra + state modification / multiple runs / derived graphs**.
+
+**Done previously:** CSES 1671 + 1672 → revision only.
+
+---
+
+## 15. Minimum Spanning Trees — **5**
+
+1. USACO 531
+2. USACO 623
+3. CF 472D
+4. AtCoder ABC282E
+5. USACO 946
+
+**Done previously:** CSES 1675 → revision only.
+
+---
+
+# DATA STRUCTURES
+
+## 16. More Operations on Sorted Sets — **5**
+
+1. CSES 1091 — **Concert Tickets**
+2. CSES 1163 — **Traffic Lights** ⭐
+3. CSES 1188 — **Bit Inversions**
+4. CSES 1632 — **Movie Festival II** ⭐
+5. USACO 813 ⭐
+
+**CSES 1073** is already selected under LIS, so don't count it twice.
+
+---
+
+## 17. Sorted Sets with Custom Comparators — **1**
+
+No dedicated problem in the module.
+
+**Learn the technique while solving the other sorted-set problems.**
+
+Don't create extra work here.
+
+---
+
+## 18. Stacks — **5**
+
+1. CSES 1142 — **Largest Rectangle in a Histogram**
+2. CF 547B — **Mike and Feet** ⭐
+3. USACO 743
+4. USACO 922
+5. CSES 1147 — **Maximum Subrectangle**
+
+**Done previously:** CSES 1645 → revision only.
+
+---
+
+## 19. Sliding Window — **5**
+
+1. CSES 1644 — **Maximum Subarray Sum II**
+2. CSES 1076 — **Sliding Median**
+3. AtCoder ABC194E — **Mex Min**
+4. CSES 2428 — **Subarray Distinct Values**
+5. USACO 923 ⭐
+
+**Done previously:** LeetCode Sliding Window Maximum + CSES 1141 → revision only.
+
+---
+
+## 20. Point Update Range Sum — **6**
+
+1. CSES 1651 ⭐
+2. Kattis Mega Inversions
+3. CSES 1749 — **List Removals**
+4. CSES 1144 — **Hotel Queries**
+5. CSES 1734 — **Distinct Values Queries** ⭐
+6. USACO 1041 ⭐
+
+**Done previously:** CSES 1648, 1649, SPOJ INVCNT → revision only.
+
+This is an important Gold data-structure section.
+
+---
+
+# TREES
+
+## 21. Euler Tour Technique — **5**
+
+1. CSES 1139 — **Distinct Colors**
+2. CSES 1138 — **Path Queries**
+3. USACO 921
+4. AtCoder ABC202E
+5. AtCoder ABC294G ⭐
+
+**Done previously:** 1137, 1688, 1135, Yosupo Static RMQ → revision only.
+
+---
+
+## 22. DP on Trees — Introduction — **7**
+
+1. CSES 1130 — **Tree Matching**
+   **Important because you previously couldn't fully solve it.**
+2. AtCoder DP P — **Independent Set** ⭐
+3. USACO 766
+4. CF 1689C
+5. CF 161D — **Distance in Tree**
+6. CF 1528A
+7. AtCoder ABC259F
+
+This deserves serious time.
+
+---
+
+## 23. DP on Trees — All Roots — **4**
+
+1. CSES 1132 — done previously → **revision only**
+2. CF 1187E — **Tree Painting**
+3. AtCoder DP V ⭐
+4. USACO 814
+
+The remaining problems are more specialized. These three fresh ones are enough for first-pass mastery.
+
+---
+
+# STRINGS / HASHING
+
+## 24. Hashing — **5**
+
+1. CSES 1733 — **Finding Periods**
+2. USACO 529
+3. DMOJ CCC20S3 — **Searching for Strings**
+4. CF 1056E
+5. AtCoder ABC250E
+
+This is enough to establish polynomial rolling hash and actual applications.
+
+---
+
+## 25. Hashmaps — **2**
+
+1. USACO 994
+2. CSES 1642 — **Sum of Four Values**
+
+That's literally enough. Don't spend disproportionate time on this tiny topic.
+
+---
+
+# ADVANCED DP TECHNIQUES
+
+## 26. Meet in the Middle — **4**
+
+1. CSES 1628 — **Meet in the Middle**
+2. CF 888E — **Maximum Subsequence**
+3. USACO 1207
+4. CF 1006F ⭐
+
+These cover the important MITM patterns.
+
+---
+
+## 27. Optimizing Unimodal Functions — **4**
+
+1. USACO 1355
+2. SPOJ KOPC12A ⭐
+3. CF 427E
+4. AtCoder ABC279D
+
+Enough to understand ternary-search/unimodal optimization and its applications.
+
+---
+
+# Additional Practice for USACO Gold — **8**
+
+This section is deliberately **not** supposed to be another 40-problem module. It's for exposing yourself to mixed Gold problems after you've learned the techniques.
+
+Do:
+
+1. CF 1842C
+2. USACO 230
+3. CF 1525C
+4. AtCoder ABC363E
+5. USACO 401
+6. CF 1509C
+7. CF 1114D
+8. CF 1108F
+
+Then stop and move toward **INOI problems** rather than grinding the entire additional-practice list.
+
+---
+
+# Total
+
+That gives you approximately:
+
+| Section             | Problems |
+| ------------------- | -------: |
+| Number theory       |       16 |
+| DP                  |       37 |
+| Graphs              |       28 |
+| Data structures     |       22 |
+| Trees               |       20 |
+| Strings             |        7 |
+| Advanced techniques |        8 |
+| Mixed Gold          |        8 |
+| **Total**           | **~146** |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RE-SOLVE
+
+CSES 1713
+SPOJ GCDEX
+CSES 1095
+CSES 1079
+MARBLES
+QOJ 16693
+CSES 1690
+ABC187 F
+SAPO Jazz
+USACO CPID 435
+BOI13 Tracks
+CSES 1678
+CSES 1680
+CSES 1671
+CSES 1672
+SPOJ INVCNT
+CSES 1137
+CSES 1135
+CSES 1132
+
+
+
+REVISE
+
+CSES 1633
+CSES 1638
+CSES 1667
+Yosupo Union Find
+CSES 1679
+CSES 1645
+CSES 1141
+CSES 1649
+CSES 1688
+Yosupo Static RMQ
+
+
+
+PROBABLE NEW APPROACHES
+
+AtCoder DP A - Frog 1
+LeetCode Longest Common Subsequence
+CSES 1675 — Road Reparation
+LeetCode Sliding Window Maximum
+CSES 1648 — Dynamic Range Sum Queries

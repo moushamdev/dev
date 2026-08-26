@@ -1,0 +1,69 @@
+PREFIX SUM
+
+Prefix Sum Cancellation - Mathematically express the notations
+Availability (1 and 0) and more As than Bs (+1, -1)
+Monotonicity
+Difference array - 1-indexed for (r + 1)
+2D Prefix sum (Inclusion Exclusion Principle)
+2D Difference Array
+Maximum subarray - minimum prefix OR kadane's algorithm
+
+
+
+TWO POINTERS
+
+Towards each other
+1. while (l < r) version: // Common for 2 SUM type problems
+   ```
+   sort(arr.begin(), arr.end());
+   int l = 0, r = n-1;
+   while (l<r) {
+      // process a[l], a[r]
+      if (/* need larger val */)
+        l++;
+      else if (/* need smaller val */)
+        r--;
+      else
+        // found ans.
+    }
+   ```
+2. for + while version: // Common for 3 SUM type problems
+   ```
+   sort(arr.begin(), arr.end());
+   for (int i = 0; i < n; i++) {
+    int l = i + 1, r = n - 1;
+    while (l < r)
+    { ... }
+   }
+   ```
+
+Sliding Window
+1. [l, r) using while:
+   ```
+   int l = 0, r = 0;
+   while (r < n) {
+       //add a[r]
+       r++;
+       while (/* window is invalid */) {
+           remove a[l]
+           l++;
+       }
+       // [l, r) is now valid
+       // process ans
+   }
+   ```
+2. for loop version:
+   ```
+   int r = 0;
+   long long sum = 0;
+   for (int l = 0; l < n; l++) {
+       while (r < n && sum + a[r] <= x) {
+           sum += a[r];
+           r++;
+       }
+       ans = max(ans, r-l);
+       sum -= a[l];
+   }
+   ```
+
+Monotonocity

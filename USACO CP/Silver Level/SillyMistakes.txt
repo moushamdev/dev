@@ -1,0 +1,19 @@
+C++ SYNTAX
+
+1. Pass std::max({a, b, c, ...}) not std::max(a, b, c, ...)
+
+2. Comma operator (,) always works left to right so in for loop say we do for (int i = 0; i < 10; i = 2, i = 3) it will do i = 2 then i = 3
+
+3. Its array<int, 3> not array<3, int>
+
+
+
+
+
+IMPLEMENTATION
+
+1. Always make sure to see for subtle constraints liek negative elements etc
+
+2. Check beginnign endign etc of prefix sum invariant
+
+3. Always check properly differenecs between points and cells in grids, off by 1 indexing etc (Silver Painting the Barn - More on Prefix Sums)

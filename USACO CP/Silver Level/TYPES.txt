@@ -1,2 +1,0 @@
-1. Brute force - complete search
-2. Recursion - generating permutations, dfs, backtracking

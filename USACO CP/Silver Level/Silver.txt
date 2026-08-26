@@ -1,0 +1,669 @@
+INTRODUCTION TO PREFIX SUM:
+
+https://judge.yosupo.jp/problem/static_range_sum
+http://www.usaco.org/index.php?page=viewproblem2&cpid=572
+http://www.usaco.org/index.php?page=viewproblem2&cpid=691
+https://atcoder.jp/contests/abc125/tasks/abc125_c
+https://codeforces.com/contest/1398/problem/C (Starred)
+https://cses.fi/problemset/task/1662
+https://cses.fi/problemset/task/1661
+http://www.usaco.org/index.php?page=viewproblem2&cpid=595
+https://codeforces.com/contest/2008/problem/E
+https://atcoder.jp/contests/abc164/tasks/abc164_d
+https://codeforces.com/contest/1826/problem/D (Starred)
+https://usaco.org/index.php?page=viewproblem2&cpid=1471 (Starred)
+https://codeforces.com/contest/1291/problem/D
+https://codeforces.com/contest/2026/problem/D
+
+
+
+MORE ON PREFIX SUM
+
+https://cses.fi/problemset/task/1643/
+https://cses.fi/problemset/task/1652
+https://codeforces.com/gym/104114/problem/N
+https://codeforces.com/contest/245/problem/H
+https://atcoder.jp/contests/abc465/tasks/abc465_f
+http://www.usaco.org/index.php?page=viewproblem2&cpid=416
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1063 (Done previously)
+https://atcoder.jp/contests/agc015/tasks/agc015_c (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=744
+https://codeforces.com/contest/295/problem/A (Done previously)
+https://codeforces.com/contest/816/problem/B
+https://codeforces.com/contest/276/problem/C
+https://codeforces.com/contest/2030/problem/D
+https://www.spoj.com/problems/HAYBALE/ (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=919
+http://www.usaco.org/index.php?page=viewproblem2&cpid=923 (Starred)
+
+
+
+TWO POINTERS
+https://cses.fi/problemset/task/1640
+https://codeforces.com/contest/279/problem/B (Done previously)
+https://cses.fi/problemset/task/1660
+https://cses.fi/problemset/task/1641 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=738
+https://codeforces.com/contest/702/problem/C
+https://codeforces.com/problemset/problem/701/C
+https://codeforces.com/contest/1777/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=643 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=918
+https://codeforces.com/problemset/problem/814/C
+https://usaco.org/index.php?page=viewproblem2&cpid=1470
+https://oj.uz/problem/view/CEOI10_tower
+https://codeforces.com/contest/1744/problem/F
+
+
+
+BINARY SEARCH ON A SORTED ARRAY
+
+https://usaco.org/index.php?page=viewproblem2&cpid=666 (Done previously)
+https://codeforces.com/contest/702/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1303
+https://leetcode.com/problems/online-majority-element-in-subarray/
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1377
+
+
+
+BINARY SEARCH
+
+https://codeforces.com/contest/1201/problem/C (Done previously)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=690
+http://www.usaco.org/index.php?page=viewproblem2&cpid=858
+http://www.usaco.org/index.php?page=viewproblem2&cpid=594
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1038
+http://www.usaco.org/index.php?page=viewproblem2&cpid=597 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=991
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1302
+https://usaco.org/index.php?page=viewproblem2&cpid=1449
+http://www.usaco.org/index.php?page=viewproblem2&cpid=624
+https://cses.fi/problemset/task/1620
+https://cses.fi/problemset/task/1085 (Starred)
+https://codeforces.com/contest/1520/problem/F1
+https://codeforces.com/contest/862/problem/E
+https://www.codechef.com/problems/TRPTSTIC
+https://cses.fi/problemset/task/2422
+https://codeforces.com/problemset/problem/1117/C (Starred)
+https://codeforces.com/contest/782/problem/B (Starred)
+https://codeforces.com/contest/847/problem/B
+https://codeforces.com/contest/1244/problem/E
+https://codeforces.com/gym/104468/problem/H
+https://codeforces.com/contest/847/problem/E
+https://atcoder.jp/contests/abc149/tasks/abc149_e
+https://codeforces.com/problemset/problem/1486/D
+https://codeforces.com/contest/1866/problem/G
+https://codeforces.com/problemset/problem/818/F
+https://oj.uz/problem/view/BOI12_mobile
+
+
+
+CUSTOM COMPARATORS AND COORDINATE COMPRESSION
+
+https://usaco.org/index.php?page=viewproblem2&cpid=1063 (Done previously)
+https://codeforces.com/gym/102951/problem/D (Done previously)
+https://cses.fi/problemset/task/1619
+https://codeforces.com/problemset/problem/1000/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=786
+http://www.usaco.org/index.php?page=viewproblem2&cpid=787 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=896 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1064
+http://www.usaco.org/index.php?page=viewproblem2&cpid=645 (Starred)
+https://codeforces.com/problemset/problem/632/C
+https://codeforces.com/problemset/problem/1478/C
+https://codeforces.com/problemset/problem/1472/E
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1015
+http://www.usaco.org/index.php?page=viewproblem2&cpid=834
+http://www.usaco.org/index.php?page=viewproblem2&cpid=967
+
+
+
+GREEDY ALGORITHMS WITH SORTING
+
+https://codeforces.com/gym/102951/problem/B (Done previously)
+https://cses.fi/problemset/task/1629 (Done previously)
+https://cses.fi/problemset/task/1074
+https://cses.fi/problemset/task/1084
+https://cses.fi/problemset/task/1090
+https://cses.fi/problemset/task/1630 (Starred)
+https://codeforces.com/contest/762/problem/B
+http://www.usaco.org/index.php?page=viewproblem2&cpid=835
+http://www.usaco.org/index.php?page=viewproblem2&cpid=571
+http://www.usaco.org/index.php?page=viewproblem2&cpid=573 (Starred)
+https://codeforces.com/problemset/problem/1158/A
+http://www.usaco.org/index.php?page=viewproblem2&cpid=810
+https://usaco.org/index.php?page=viewproblem2&cpid=1350
+http://www.usaco.org/index.php?page=viewproblem2&cpid=990
+https://codeforces.com/contest/321/problem/B
+https://codeforces.com/contest/1783/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1158
+
+
+
+PRIORITY QUEUE
+
+https://cses.fi/problemset/task/1164 (Done previously)
+https://leetcode.com/problems/ipo
+http://www.usaco.org/index.php?page=viewproblem2&cpid=859 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=763
+https://codeforces.com/gym/104002/problem/E
+https://atcoder.jp/contests/abc214/tasks/abc214_e (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=714
+https://cses.fi/problemset/task/3152/
+https://cses.fi/problemset/task/1161
+https://usaco.org/index.php?page=viewproblem2&cpid=1447 (Starred)
+https://usaco.org/index.php?page=viewproblem2&cpid=1451
+https://codeforces.com/problemset/problem/1805/F1 (Starred)
+https://codeforces.com/contest/2085/problem/D (Starred)
+
+
+
+GRAPH TRAVERSAL
+
+https://cses.fi/problemset/task/1666 (Done previously)
+https://cses.fi/problemset/task/1668 (Done previously)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=644
+http://www.usaco.org/index.php?page=viewproblem2&cpid=668 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=944 (Starred)
+https://open.kattis.com/problems/birthday
+https://dmoj.ca/problem/acsl1p4
+https://cses.fi/problemset/task/1682 (Starred)
+https://csacademy.com/contest/archive/task/bfs-dfs
+http://www.usaco.org/index.php?page=viewproblem2&cpid=669
+http://www.usaco.org/index.php?page=viewproblem2&cpid=992 (Starred)
+https://usaco.org/index.php?page=viewproblem2&cpid=1304
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1159
+http://usaco.org/index.php?page=viewproblem2&cpid=1206
+https://codeforces.com/contest/1833/problem/E
+https://cses.fi/problemset/task/3294
+https://codeforces.com/problemset/problem/920/E
+https://open.kattis.com/problems/laneswitching
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1184
+https://codeforces.com/contest/862/problem/B
+http://www.usaco.org/index.php?page=viewproblem2&cpid=920 (Starred)
+https://codeforces.com/problemset/problem/1176/E
+https://codeforces.com/contest/1387/problem/A
+https://www.codechef.com/INOIPRAC/problems/AMONGUS2
+https://codeforces.com/contest/1991/problem/E
+https://codeforces.com/contest/2154/problem/D
+https://dmoj.ca/problem/apio11p1
+
+
+
+FLOOD FILL
+
+https://cses.fi/problemset/task/1192 (Done previously)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=895 (Starred)
+https://codeforces.com/contest/1365/problem/D
+https://open.kattis.com/problems/sverigekartan
+http://www.usaco.org/index.php?page=viewproblem2&cpid=380 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=570
+http://www.usaco.org/index.php?page=viewproblem2&cpid=596
+http://www.usaco.org/index.php?page=viewproblem2&cpid=620
+http://www.usaco.org/index.php?page=viewproblem2&cpid=740 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=716 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=860
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1110
+http://www.usaco.org/index.php?page=viewproblem2&cpid=811
+https://usaco.org/index.php?page=viewproblem2&cpid=1448
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1134
+http://www.usaco.org/index.php?page=viewproblem2&cpid=836
+
+
+
+INTRODUCTION TO TREE ALGORITHMS
+
+https://cses.fi/problemset/task/1674 (Done previously)
+https://codeforces.com/contest/755/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=788 (Starred)
+https://codeforces.com/contest/839/problem/C
+http://www.usaco.org/index.php?page=viewproblem2&cpid=968 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1062
+http://www.usaco.org/index.php?page=viewproblem2&cpid=894 (Starred)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=833
+https://cses.fi/problemset/task/1131 (Starred)
+https://codeforces.com/gym/104536/problem/F
+https://cses.fi/problemset/task/1132
+https://cses.fi/problemset/task/1133
+https://usaco.org/index.php?page=viewproblem2&cpid=1520
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1016
+https://szkopul.edu.pl/problemset/problem/gDw3iFkeVm7ZA3j_16-XR7jI/site/?key=statement
+https://cses.fi/problemset/task/2179 (Starred)
+https://codeforces.com/contest/860/problem/D
+
+
+
+INTRODUCTION TO FUNCTIONAL GRAPHS
+
+https://codeforces.com/contest/1020/problem/B (Done previously)
+https://codeforces.com/contest/1137/problem/D (Tried previously but wasn't able to solve)
+http://www.usaco.org/index.php?page=viewproblem2&cpid=764
+https://cses.fi/problemset/task/1751 (Starred)
+http://usaco.org/index.php?page=viewproblem2&cpid=1230
+http://usaco.org/index.php?page=viewproblem2&cpid=284
+https://oj.uz/problem/view/IOI11_garden
+
+
+
+INTRO TO BITWISE OPERATORS
+
+https://codeforces.com/contest/1556/problem/D (Done previously)
+https://atcoder.jp/contests/abc365/tasks/abc365_e (Tried previously but couldn't solve)
+https://codeforces.com/contest/1338/problem/A
+https://codeforces.com/contest/1872/problem/E
+https://codeforces.com/contest/1017/problem/D
+https://atcoder.jp/contests/abc295/tasks/abc295_d (Starred)
+https://codeforces.com/contest/1851/problem/F
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1182
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1327
+https://codeforces.com/problemset/problem/1732/C1
+https://codeforces.com/contest/1879/problem/D
+https://cses.fi/problemset/task/2185 (Starred)
+https://codeforces.com/contest/1368/problem/D
+https://usaco.org/index.php?page=viewproblem2&cpid=1518
+http://usaco.org/index.php?page=viewproblem2&cpid=1544
+https://codeforces.com/contest/1088/problem/D
+
+
+
+ADDITIONAL USACO SILVER
+
+https://cses.fi/problemset/task/1650
+https://codeforces.com/problemset/problem/1359/C
+https://oj.uz/problem/view/CEOI12_jobs
+https://codeforces.com/contest/803/problem/D
+https://codeforces.com/contest/1077/problem/D
+https://codeforces.com/contest/2060/problem/E
+https://codeforces.com/contest/404/problem/C
+https://codeforces.com/contest/1873/problem/E
+https://cses.fi/problemset/task/3411
+https://codeforces.com/gym/105822/problem/B
+https://oj.uz/problem/view/IOI10_traffic
+https://codeforces.com/contest/1557/problem/B
+https://cses.fi/problemset/task/3410/
+https://codeforces.com/problemset/problem/1223/C
+https://atcoder.jp/contests/abc203/tasks/abc203_d?lang=en
+https://dmoj.ca/problem/ccc10s3
+http://usaco.org/index.php?page=viewproblem2&cpid=1255
+http://usaco.org/index.php?page=viewproblem2&cpid=419
+https://codeforces.com/contest/1468/problem/D
+http://www.usaco.org/index.php?page=viewproblem2&cpid=1112
+https://codeforces.com/contest/1792/problem/C
+https://codeforces.com/contest/51/problem/C
+https://codeforces.com/contest/1856/problem/C
+https://codeforces.com/contest/1638/problem/D
+https://codeforces.com/contest/1620/problem/E
+https://codeforces.com/contest/1775/problem/D
+https://codeforces.com/problemset/problem/1722/E
+https://codeforces.com/problemset/problem/1690/G
+https://codeforces.com/contest/1108/problem/E2
+https://codeforces.com/contest/1622/problem/C
+https://codeforces.com/problemset/problem/2021/C2
+https://codeforces.com/contest/2044/problem/G1
+https://codeforces.com/contest/2044/problem/G2
+https://codeforces.com/contest/2181/problem/M
+https://codeforces.com/contest/1251/problem/D
+https://dmoj.ca/problem/ccc20s2
+https://dmoj.ca/problem/ccc16s3
+https://szkopul.edu.pl/problemset/problem/CUjJDGGSEZmO7HvdZU4FKrL6/site/?key=statement
+https://codeforces.com/contest/1702/problem/E
+https://codeforces.com/contest/412/problem/D
+https://codeforces.com/contest/700/problem/B
+https://codeforces.com/contest/1288/problem/D
+https://atcoder.jp/contests/arc078/tasks/arc078_b
+https://codeforces.com/problemset/problem/2064/D
+https://oj.uz/problem/view/IOI13_dreaming
+https://usaco.org/index.php?page=viewproblem2&cpid=1523
+https://codeforces.com/contest/1943/problem/C
+https://codeforces.com/contest/1428/problem/E
+
+
+
+
+
+
+TO REVISE:
+
+cpid 1063
+CF 295A
+CSES/CF 279B
+cpid 666
+CF 1201C
+CSES 1164
+CSES 1666
+CSES 1668
+CSES 1674
+CF 1020B
+CF 1556D
+
+
+
+MARKED IMP:
+
+CF 102951D
+CSES 1629 — Movie Festival
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Yes. I went through the lists with the criterion you specified: **cover the distinct ideas needed for Silver → Gold/INOI, while cutting repetition aggressively**. I am also excluding your previously completed problems from the main list, and I am **not adding anything outside the lists you gave me**.
+
+## 1. Introduction to Prefix Sum
+
+Do:
+
+1. **Breed Counting** — cpid 572
+2. **Hoof, Paper, Scissors** — cpid 691
+3. **ABC125 C — GCD on Blackboard**
+4. **CF 1398C — Good Subarrays**
+5. **CSES 1662 — Subarray Divisibility**
+6. **CSES 1661 — Subarray Sums II**
+7. **Subsequences Summing to Sevens** — cpid 595
+8. **ABC164 D — Multiple of 2019**
+
+This gives you ordinary range sums, prefix/suffix combination, prefix GCD, transformed-prefix counting, modulo-prefix counting, and frequency-map prefix techniques. The USACO book itself highlights Breed Counting, Div7, My Cow Ate My Homework, HPS and 2D Painting the Barn as the core prefix-sum progression. ([darren yao][1])
+
+---
+
+## 2. More on Prefix Sum
+
+Do:
+
+1. **CSES 1643 — Maximum Subarray Sum**
+2. **CSES 1652 — Forest Queries**
+3. Nusret Gokce - CF
+4. **The Lazy Cow** — cpid 416
+5. **AGC015 C — Nuske's Maze**
+6. **CF 816B — Karen and Coffee**
+7. **CF 276C — Little Girl and Problem on Trees**
+8. **Painting the Barn** — cpid 919
+
+This is deliberately more 2D/range-update oriented than the first module. Painting the Barn is the important USACO 2D prefix-sum problem here. ([USACO][2])
+
+---
+
+# 3. Two Pointers
+
+Do:
+
+1. **CSES 1660 — Subarray Sums I**
+2. **CSES 1641 — Sum of Three Values**
+3. **CF 701C — They Are Everywhere**
+4. **CF 1777C — Quiz Master**
+5. **Diamond Collector** — cpid 643
+6. **Sleepy Cow Herding** — cpid 918
+
+Diamond Collector is particularly valuable because it combines sorting + sliding/two-pointer reasoning rather than being a completely mechanical window problem. ([USACO Forum][3])
+
+---
+
+# 4. Binary Search on a Sorted Array
+
+Do:
+
+1. **Counting Haybales** — cpid 666
+2. **CF 702C — Cellular Network**
+3. **LeetCode — Online Majority Element in Subarray**
+
+That's enough. This module is primarily about being fluent with `lower_bound`, `upper_bound`, and searching a sorted structure. Counting Haybales is the canonical USACO problem for this. ([szkopul.edu.pl][4])
+
+---
+
+# 5. Binary Search
+
+Do:
+
+1. **Cow Dance Show** — cpid 690
+2. **Convention** — cpid 858
+3. **Angry Cows** — cpid 594
+4. **Social Distancing** — cpid 1038
+5. **CSES 1085 — Array Division**
+6. **CF 1117C — Magic Ship**
+7. **CF 1486D — Max Median**
+
+This is the important binary-search module. The key progression is:
+
+**simple feasibility → simulation inside `check()` → optimization inside `check()` → binary searching a transformed mathematical quantity.**
+
+Cow Dance Show explicitly combines binary search on the answer with a priority queue in its feasibility check. ([USACO Guide][5])
+
+---
+
+# 6. Custom Comparators & Coordinate Compression
+
+Do:
+
+1. **CSES 1619 — Restaurant Customers**
+2. **CF 1000C — Covered Points Count**
+3. **Rental Service** — cpid 787
+4. **Mountain View** — cpid 896
+5. **CF 632C — The Smallest String Concatenation**
+6. **CF 1472E — Correct Placement**
+
+This gives you:
+
+* sorting events
+* coordinate compression
+* custom ordering
+* sorting objects by multiple criteria
+* interval/event processing
+* nontrivial comparator design
+
+Rental Service is especially useful because it forces sorting/comparator reasoning rather than merely teaching comparator syntax. ([USACO Forum][6])
+
+---
+
+# 7. Greedy Algorithms with Sorting
+
+Do:
+
+1. **CSES 1074 — Stick Lengths**
+2. **CSES 1084 — Apartments**
+3. **CSES 1090 — Ferris Wheel**
+4. **CSES 1630 — Tasks**
+5. **USACO High Card Low Card** — cpid 573
+6. **CF 1783C — Yet Another Tournament**
+
+These cover substantially different greedy structures:
+
+* median optimization
+* greedy matching
+* two-pointer pairing
+* ordering by deadlines
+* splitting/using two greedy phases
+* maximizing under resource constraints
+
+---
+
+# 8. Priority Queue
+
+Do:
+
+1. **Convention II** — cpid 859
+2. **Help Cross** — cpid 714
+3. **CSES 1161 — Stick Divisions**
+4. **ABC214 E — Packing Optimization**
+5. **CF 1805 F1 — We Need the Zero**
+
+Convention II is the important scheduling/PQ problem: arrival order and priority among currently waiting objects are separate orderings. ([USACO Forum][7])
+
+---
+
+# 9. Graph Traversal
+
+You already did CSES 1666 and 1668, so don't repeat them.
+
+Do:
+
+1. **Closing the Farm** — cpid 644
+2. **Moocast** — cpid 668
+3. **Fence Plan** — cpid 944
+4. **CSES 1682 — Flight Routes Check**
+5. **CSES 3294**
+6. **CF 1833E — Round Dance**
+7. **CF 862B — Mahmoud and Ehab and the bipartiteness problem**
+
+Closing the Farm gives you dynamic connectivity thinking; Moocast gives the basic graph-modeling/DFS pattern; the later ones broaden this into directed connectivity, functional-ish graph structure, and bipartiteness. Moocast is explicitly a DFS graph problem in the supplied module. ([oki.org.pl][8])
+
+---
+
+# 10. Flood Fill
+
+You already did CSES 1192.
+
+Do:
+
+1. **cpid 895**
+2. **CF 1365D — Solve The Maze**
+3. **cpid 380**
+4. **cpid 570**
+5. **cpid 596**
+6. **cpid 740**
+
+This is enough to make flood fill automatic, including grids where the flood fill is used as a **constraint/validity mechanism**, rather than merely counting components.
+
+---
+
+# 11. Introduction to Tree Algorithms
+
+You already did CSES 1674.
+
+Do:
+
+1. **CF 755C — PolandBall and Forests**
+2. **MooTube** — cpid 788
+3. **Milk Visits** — cpid 968
+4. **CF 839C — Journey**
+5. **CSES 1131 — Tree Diameter**
+6. **CSES 1132 — Tree Distances I**
+7. **CSES 1133 — Tree Distances II**
+
+This is one module where I deliberately want a few more problems because trees become extremely important later.
+
+MooTube is particularly useful because it bridges plain graph traversal and the later DSU/offline-query mindset. ([darren yao][1])
+
+---
+
+# 12. Introduction to Functional Graphs
+
+Do:
+
+1. **CF 1137D — Co-Growing Sequence**
+2. **The Bovine Shuffle** — cpid 764
+3. **CSES 1751 — Planets Cycles**
+4. **Luxury River Cruise** — cpid 284
+
+I specifically want **1137D again** because you tried it before and couldn't solve it. This is exactly the kind of failed exposure worth revisiting rather than replacing with an easier problem.
+
+The Bovine Shuffle is genuinely a functional-graph problem rather than just ordinary simulation. ([USACO Forum][9])
+
+---
+
+# 13. Introduction to Bitwise Operators
+
+You already did CF 1556D, so exclude it from the main list.
+
+Do:
+
+1. **ABC365E — Xor Subarray**
+2. **CF 1338A — Powered Addition**
+3. **CF 1872E — Data Structures**
+4. **ABC295D — Three Days Grace**
+5. **CF 1879D — Sum of XOR Functions**
+6. **CF 1368D — AND 0, Sum Big**
+
+I deliberately included **ABC365E again** because you previously failed it. It is much more valuable to come back to a bitwise problem you couldn't solve than to replace it with another easy XOR exercise.
+
+---
+
+# 14. Additional USACO Silver
+
+This section is where I am being **especially aggressive about avoiding repetition**, because many of these overlap the preceding modules.
+
+Do:
+
+1. **CF 1359C — Mixing Water**
+2. **CF 803D — Magazine Ad**
+3. **CF 2060E — Graph Composition**
+4. **CF 1873E — Building an Aquarium**
+5. **CF 1620E — Replace the Numbers**
+6. **CF 1775D — Friendly Spiders**
+7. **CF 1288D — Minimax Problem**
+8. **CF 1251D — Salary Changing**
+9. **CF 1792C — Min Max**
+10. **CF 1690G — Count the Trains**
+
+These are deliberately varied: mathematical optimization, binary-search-on-answer, DSU, graph modeling, offline processing, and non-obvious search/greedy reasoning.
+
+---
+
+# Final count
+
+| Module                        | Problems |
+| ----------------------------- | -------: |
+| Prefix Sum                    |        8 |
+| More Prefix Sum               |        7 |
+| Two Pointers                  |        6 |
+| Binary Search on Sorted Array |        3 |
+| Binary Search                 |        7 |
+| Comparators / Compression     |        6 |
+| Greedy + Sorting              |        6 |
+| Priority Queue                |        5 |
+| Graph Traversal               |        7 |
+| Flood Fill                    |        6 |
+| Trees                         |        7 |
+| Functional Graphs             |        4 |
+| Bitwise                       |        6 |
+| Additional Silver             |       10 |
+| **Total**                     |   **88** |
