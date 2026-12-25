@@ -17,3 +17,21 @@ IMPLEMENTATION
 2. Check beginnign endign etc of prefix sum invariant
 
 3. Always check properly differenecs between points and cells in grids, off by 1 indexing etc (Silver Painting the Barn - More on Prefix Sums)
+
+4. Use unordered_set to check no. of distinct elements
+
+5. Whenever using some helping loop check if u cn optimize using some covered/counter variable (especially in 2 pointer type problem)
+
+
+
+
+
+
+QUESTION READING
+
+1. For questions having T test cases and it says sum of N over all test cases does not exceeed some const C
+   Then if per test case complexity is O(f(N)) then the total compelxity ain't O(Tf(N)) it is O(summation f(N)) with bound summation N <= C
+
+   e.g. for n log n and summation n <= 1e5 over all test cases then summation is <= (1e5)(log (1e5))
+
+   IMP: For f(N) = N * g(N) and g(N) is increasing then if summation N <= C then summation f(N) <= C * g(C)

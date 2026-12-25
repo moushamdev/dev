@@ -123,7 +123,7 @@
        ```
        struct IntHash {
          size_t operator()(unint64_t x) const {
-            // Rnadom seed generated ONCE when the program runs
+            // Random seed generated ONCE when the program runs
             static const unint64_t RAND = chrono::steady_clock::now().time_since_epoch().count();
 
             // SplitMix64 mixin logic
@@ -164,6 +164,7 @@
 
 16. Writing custom hash
     (Without "magic no. constant) -> INOI, ZCO, etc
+    NOTE: For char since the range is so small in standard ASCII, hash collisions are virtually non existent, so not required for char
 
     a. Integer
        ```

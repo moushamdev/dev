@@ -1,0 +1,12 @@
+ADJACENCY LIST
+
+BFS
+
+DFS
+
+SCC PROBLEMS:
+1. 2 pass DFS -> (1st pass original, 2nd pass reverse) => Check if SCC -> (O(V+E))
+2. 2 pass DFS -> SCC Containing vertex V (1st pass on original to find all vertices reachable frm V and 2nd pass on transpose to find all vertices from which 2 is reachable) -> O(K(V+E)) for all SCCs and O(V+E) for one SCC (containign vertex V) for K is no. of SCCs
+3. Kosaraju -> Used for getting all SCCs -> Easy to implement -> O(V+E) time and O(V+E) space
+4. Trarjan -> Lower space complexity, harder implementation complexity -> Used for getting all SCCs -> O(V+E) and O(V) space
+5. Gabow -> Used for getting all SCCs -> Moderate Implementation complexity -> O(V+E) and O(V) space
